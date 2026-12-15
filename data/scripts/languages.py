@@ -173,6 +173,45 @@ def add_translations(rows):
                     rows["tr", source_key, to + ":" + words[0]] = len(LOCALES) - priority
 
 
+def add_shortforms(rows):
+    """Exact keys only. Keep original casing, expansion and translations in author order."""
+    seen = set()
+    # Reverse lookup may collect two senses. Reuse each target once.
+    index = collections.defaultdict(dict)
+    for row in read_tsv(own("shortforms.tsv")):
+        if len(row) not in (4, 9):
+            raise ValueError(f"shortforms.tsv: expected four or nine fields: {row}")
+        codes = row[0].split("|")
+        translations = []
+        for lang, field in zip(("zh", "ja", "ko", *WORDS), row[2:]):
+            translations.extend((lang, text) for text in field.split("|"))
+        for text in [row[1], *(v for _, v in translations)]:
+            if not text.isprintable() or text.strip() != text or not 1 <= len(text) <= 125 or len(text.encode()) > 240:
+                raise ValueError(f"shortforms.tsv: invalid text for {row[0]!r}: {text!r}")
+        for code in codes:
+            key = code.lower()
+            if not re.fullmatch("[a-zA-Z]{3,64}", code) or key in seen:
+                raise ValueError(f"shortforms.tsv: invalid or repeated abbreviation: {code!r}")
+            seen.add(key)
+            targets = [("en", code), ("en", row[1]), *translations]
+            index["en:" + key].update(dict.fromkeys(targets))
+        # Only Chinese and Japanese words need a reverse lookup. Do not
+        # introduce abbreviations for ordinary English keys such as "today".
+        for lang, text in translations:
+            if lang in ("zh", "ja") and len(text) >= 2:
+                reverse = index[lang + ":" + text.lower()]
+                reverse.setdefault(("en", codes[0]))
+                reverse.setdefault(("en", row[1]))
+                for to, value in translations:
+                    if to in ("zh", "ja") and to != lang and value != text:
+                        reverse.setdefault((to, value))
+    for key, targets in index.items():
+        if len(targets) > 100:
+            raise ValueError(f"shortforms.tsv: too many alternatives for {key!r}")
+        for rank, (lang, text) in enumerate(targets):
+            rows["short", key, lang + ":" + text] = 100 - rank
+
+
 def build_languages():
     rows = {}
 
@@ -207,11 +246,13 @@ def build_languages():
     for group, text, weight in catalog_names():
         add(group, text, weight, skip_known=known)
     add_translations(rows)
-    header = source_header("multilingual", "aosp-latinime", "wikidata", "proper-names",
+    add_shortforms(rows)
+    header = source_header("shortforms", "multilingual", "aosp-latinime", "wikidata", "proper-names",
                            "simple-icons", "cldr", "natural-earth")
     header.append("# language/name group, letters, text, relative weight")
     header.append("# ko, unspaced Hangul, phrase with spaces and punctuation, priority")
     header.append("# tr, source-language:lowercase spelling, target-language:display spelling, priority")
+    header.append("# short, source-language:exact spelling, target-language:abbreviation/expansion/translation, priority")
     return write_tsv("languages.tsv", header,
                      ((*row, str(weight)) for row, weight in sorted(rows.items())))
 
@@ -231,6 +272,10 @@ def check_languages(check):
     samples.update({("ko", "안녕히가세요", "안녕히 가세요"), ("fr", "abientot", "À bientôt !"),
                     ("de", "schoenentag", "Schönen Tag!"), ("es", "comoestas", "¿Cómo estás?"),
                     ("it", "dovelastazione", "Dov’è la stazione?")})
+    short = {("en:tmr", "en:tmr", "100"), ("en:tmrw", "en:tomorrow", "99"),
+             ("en:tmr", "zh:明天", "98"), ("en:tmr", "zh:聽日", "97"),
+             ("en:asap", "ja:なるはや", "96"), ("ja:なるはや", "en:ASAP", "100"),
+             ("zh:盡快", "en:ASAP", "100")}
     previous = None
     valid = True
     for row in read_tsv(os.path.join(TSV, "languages.tsv")):
@@ -238,12 +283,17 @@ def check_languages(check):
             valid = False
             continue
         group, key, text, score = row
-        if group == "tr":
+        if group in ("tr", "short"):
             source, _, base = key.partition(":")
             to, _, value = text.partition(":")
-            valid &= bool(source in LOCALES and to in LOCALES and source != to and base and value
-                          and len(key.encode()) <= 252 and key.isprintable())
-            probes.discard((key, text))
+            valid &= bool(source in LOCALES and to in LOCALES and base and value and key.isprintable()
+                          and len(f"{group}:{key}".encode()) <= 255)
+            if group == "tr":
+                valid &= source != to
+                probes.discard((key, text))
+            else:
+                valid &= source in ORIGINAL and (source == "en" or source != to)
+                short.discard((key, text, score))
         elif group == "ko":
             valid &= bool(re.fullmatch("[가-힣]{2,64}", key)) and re.sub(r"[ .!?]", "", text) == key
         else:
@@ -256,7 +306,8 @@ def check_languages(check):
     check(not samples, f"languages.tsv 缺少專名：{sorted(samples)}")
     check(valid, "languages.tsv 含無效、重複或未排序的詞條")
     check(not probes, f"languages.tsv 缺少翻譯：{sorted(probes)}")
-    check(counts.keys() == set(WORDS) | set(NAMES.values()) | {"tr", "ko"}, "languages.tsv 的類別不完整")
+    check(not short, f"languages.tsv 缺少縮寫、展開或反查：{sorted(short)}")
+    check(counts.keys() == set(WORDS) | set(NAMES.values()) | {"tr", "ko", "short"}, "languages.tsv 的類別不完整")
     for group in WORDS:
         check(counts[group] >= 10000, f"languages.tsv {group} 的詞條不足一萬個")
     for group in set(NAMES.values()):

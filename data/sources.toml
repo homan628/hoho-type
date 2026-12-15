@@ -1229,6 +1229,16 @@ save_as = "it-annotations.json"
 sha256 = "4333f166919774b795429eab5c747ef020837f9e635b83eed1cab35aac8f6d9c"
 
 [[source]]
+id = "shortforms"
+name = "英文縮寫及日常訊息對照"
+url = "data/own/shortforms.tsv"
+version = "2026-12-16"
+license = "hoho type 自己的"
+used_for = ["languages.tsv"]
+attribution = "按使用者提出的縮寫和日常用法自行編寫，沒有匯入其他詞表。"
+note = "完整英文縮寫列出全寫和各語言對照。中文及日文詞語可反查英文縮寫。"
+
+[[source]]
 id = "multilingual"
 name = "日常多語詞彙對照"
 url = "data/own/multilingual.tsv"
@@ -1282,7 +1292,7 @@ sha256 = "4ca749b3bbd907cca9de26fadcc3e2bfbb6f247d310ac9a2c6acc72fa636d79b"
 id = "ja-slang"
 name = "日語網絡用語"
 url = "data/own/ja-slang.tsv"
-version = "2026-12-13"
+version = "2026-12-16"
 license = "hoho type 自己的"
 used_for = ["ja_words.tsv"]
 attribution = "按使用者的例子和常用說法自行編寫讀音、表記及成本。"
@@ -1330,6 +1340,7 @@ note = "按最長詞優先轉換，沿用原詞的輸入碼和學習記錄。"
 "inflections.tsv" = "速成 Pro 2.1 的英文詞形存檔，已用 ecdict 指定版本核對，現行建置不讀取。"
 "ja-slang.tsv" = "ja-slang"
 "multilingual.tsv" = "multilingual"
+"shortforms.tsv" = "shortforms"
 "places.tsv" = "速成 Pro 2.2 的香港及日本地名、車站名和輸入碼，編寫方式見 local_origin。"
 "proper-names.tsv" = "proper-names"
 "translation-fixes.tsv" = "自行整理的翻譯更正及補充。"

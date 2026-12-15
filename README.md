@@ -2,15 +2,15 @@
 
 HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
 
-| 系統 | Beta 1 下載 | 校驗檔 |
+| 系統 | Beta 2 下載 | 校驗檔 |
 | --- | --- | --- |
-| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.1/hoho-type-0.1.0-beta.1-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.1/hoho-type-0.1.0-beta.1-macos-arm64.pkg.sha256) |
-| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.1/hoho-type-0.1.0-beta.1-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.1/hoho-type-0.1.0-beta.1-windows-x64.zip.sha256) |
+| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-macos-arm64.pkg.sha256) |
+| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-windows-x64.zip.sha256) |
 
-- **Mac**　Build 3 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
+- **Mac**　Build 4 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
 - **Windows**　安裝包未簽署，尚未在 Windows 實機驗證安裝、輸入及移除。請保留原有鍵盤，在可還原的環境試用。
 
-[原始碼與建置](#原始碼與建置) · [授權](#授權) · [安裝與首次設定](#安裝與首次設定) · [基本操作](#基本操作) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
+[原始碼與建置](#原始碼與建置) · [授權](#授權) · [安裝與首次設定](#安裝與首次設定) · [快捷鍵總表](#快捷鍵總表) · [中文日期](#中文日期) · [常用縮寫](#常用縮寫) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
 
 [中文](#中文輸入) · [英文](#英文輸入) · [日文](#日文輸入) · [韓文](#韓文輸入) · [德文](#德文輸入) · [法文](#法文輸入) · [西班牙文](#西班牙文輸入) · [意大利文](#意大利文輸入)
 
@@ -67,7 +67,7 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 
 ### 兩個版本的差異
 
-| 功能 | macOS | Windows Beta 1 |
+| 功能 | macOS | Windows Beta 2 |
 | --- | --- | --- |
 | 選字 | 鍵盤或滑鼠 | 鍵盤 |
 | 設定 | 選單列的 HoHo Type → 設定 | 用 `settings.ps1` 開啟設定視窗 |
@@ -76,22 +76,69 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 
 下方截圖均來自 macOS。輸入方式、語言及候選來源可在兩個版本各自選擇。
 
-## 基本操作
+## 快捷鍵總表
 
-「中」是混合輸入模式，會顯示已啟用的各種候選。「英」直接輸入英文字母。左右 Shift 的切換方式可分別設定。選用「單按切換中英文」時，輕按一下 Shift 即可切換。按住 Shift 打大寫字母或符號不會切換模式。
+「中」是混合輸入，會列出已啟用的各種候選。「英」直接輸入英文。以下選字操作適用於「中」模式。Mac 的 **Ctrl** 是 Control（⌃），**Backspace** 是 ⌫，**Enter** 是 Return。
+
+### 基本操作
 
 | 按鍵 | 操作 |
 | --- | --- |
-| Space 或 `1` 至 `9` | 確認目前候選，或按編號選字 |
-| ↑ ↓、← → | 直排時用 ↑ ↓ 選字、← → 翻頁。Mac 橫排時方向相反 |
-| `[`、`]` 或 Page Up、Page Down | 上一頁、下一頁 |
-| Return / Enter | 直接輸入原來的字母 |
-| Backspace / ⌫ | 刪去最後一個輸入碼 |
-| Esc | 退出目前的子選單，或取消輸入 |
-| Ctrl + Backspace | 剛選字後收回重選，需能確認游標位置及原文 |
-| Caps Lock | 直接輸入英文，隱藏候選窗 |
+| Space | 確認目前候選。只選了部分字詞時，剩下的輸入碼可繼續選字 |
+| `1` 至 `9` | 按本頁編號選字。若數字會接在英文字母後組成型號，可停頓約一秒再按 |
+| ↑ ↓、← → | 直排時用 ↑ ↓ 選字、← → 翻頁。Mac 橫排時用 ← → 選字、↑ ↓ 翻頁 |
+| Page Up、Page Down 或 `[`、`]` | 上一頁、下一頁。Mac 可把方括號改為 `-`、`=` |
+| Enter | 直接輸入原來的字母 |
+| Backspace | 刪去最後一個字母。剛選了部分字詞時，退回該段重選 |
+| Esc | 取消輸入。在子選單內先退回上一層 |
+| Ctrl + Backspace | 剛確認字詞後收回重選。輸入框須能核對游標位置及原文 |
 
-只選了前半個詞時，餘下的輸入碼會留在候選窗。以下示例需啟用相應的輸入方式或語言，候選次序會隨設定及上下文而變。
+### 查詞與繁簡轉換
+
+| 按鍵 | 操作 |
+| --- | --- |
+| Shift + Space | 確認前，選中單個漢字[查同音字](#查同音字)。再按一次、Esc 或 Backspace 返回 |
+| Ctrl + T | 確認前，選中完整字詞[查翻譯](#查翻譯)。再按一次、Esc 或 Backspace 返回 |
+| Ctrl + Shift + F | 確認輸入後，將選取的文字[繁簡互轉](#繁簡轉換)。未選取時轉換本行開頭至游標前的文字。Mac 保持游標及原文不變，30 秒內再按一次可還原 |
+| Ctrl + 點按（Mac） | 在完整候選上開啟右鍵選單，調整排名或查看輸入碼 |
+
+### 逐段選字
+
+| 按鍵 | 操作 |
+| --- | --- |
+| Tab、Shift + Tab | 拼句時按 Tab 進入[逐段改字](#逐段改字)。再按 Tab 前進，Shift + Tab 返回上一段 |
+| Shift + ←、Shift + → | 將目前一段縮短或加長一個字母 |
+| Space 或 `1` 至 `9` | 確認目前一段並移至下一段。選完最後一段即輸入整句 |
+| Enter | 一次確認整句 |
+| Esc 或 Backspace | 退出逐段選字，返回輸入碼 |
+
+### 切換模式與標點
+
+| 按鍵 | 操作 |
+| --- | --- |
+| Win + Space（Windows） | 在已安裝的輸入法之間切換，選用 HoHo Type |
+| 左 Shift、右 Shift | 可分別設定單按切換中英文、連按同一側兩下切換、單按輪換模式或不切換 |
+| Shift + 字母 | 按住 Shift 打首個字母，優先輸入英文。按住 Shift 配合其他鍵不會切換模式 |
+| Caps Lock | 開啟時直接輸入英文，隱藏候選窗 |
+| Ctrl + . | 依次切換自動、半形、全形標點 |
+| 標點鍵 | 確認目前的完整候選並加上標點。選字時，翻頁鍵仍用於翻頁 |
+| `\` | 自動或全形模式下，在漢字後輸入日文頓號「、」 |
+| `[`、`{`、`(`、`<`（Mac） | 啟用自動配對及全形標點後，在沒有候選時分別輸入「」、『』、（）、《》 |
+| Tab、→ 或右側符號（Mac） | 確認文字後跳出配對。按 Esc 取消右側符號，配對內沒有文字時按 Backspace 可刪除整對符號 |
+
+### 日期、縮寫、地址、短語與 Emoji
+
+| 輸入 | 操作 |
+| --- | --- |
+| 今日、今天、下個月、来月等日期詞 | 用已啟用的輸入方式打完整個詞，再選原詞或[對應日期](#中文日期) |
+| `tmr`、`asap` 等[常用縮寫](#常用縮寫) | 選原文、全寫或譯詞。按 Ctrl + T 查譯詞 |
+| `today`、`date`、`time`、`now` | 從候選中選取[日期或時間](#日期與時間)。按 Enter 可保留原文 |
+| `;date`、`;time` 或自訂簡碼 | 看到[快捷短語](#快捷短語)後，按 Space、Enter 或 `1` 展開，按 Esc 取消。自訂簡碼限 Mac |
+| `1000005` 或 `100-0005` | 啟用日文後查[日本地址](#郵便番号)。按 Space 選第一個地址，↑ ↓ 改選，Page Up、Page Down 翻頁。按 Esc 保留號碼，數字鍵可繼續輸入 |
+| `;1000005` | 輸入框無法讀取前文時，用分號查址。按 Space 或 Enter 插入地址，按 Esc 取消 |
+| `emoji` | 開啟 [Emoji](#emoji) 選單，按 `]` 翻頁，用數字鍵選取 |
+
+以下示例需啟用相應的輸入方式或語言，候選次序會隨設定及上下文而變。
 
 ## 中文輸入
 
@@ -108,6 +155,26 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 | 香港地名 | `kwuntong` | 觀塘、Kwun Tong、觀塘站 |
 
 輸入碼有遺漏或次序顛倒時，「中文錯碼建議」會列出可能的字詞，例如 `zhognwen` → 中文。Mac 可另行開啟「寬鬆粵拼」或「模糊拼音」，用 `leihou` 找「你好」、`zongguo` 找「中國」。
+
+### 中文日期
+
+用速成、倉頡、粵拼或拼音輸入完整日期詞，候選窗會同時列出原詞和對應日期。要保留「今日」，選原詞。要寫出年月日，選標示「日期」的候選。
+
+以下示例以 **2026 年 12 月 15 日（星期二）** 為準。實際結果按電腦的本地日期計算。
+
+| 詞語 | 輸入示例 | 日期候選 |
+| --- | --- | --- |
+| 今日 | 速成 `ona`、倉頡 `oina`、粵拼 `gamjat` | 2026年12月15日（星期二） |
+| 今天 | 速成 `onmk`、倉頡 `oinmk`、拼音 `jintian` | 2026年12月15日（星期二） |
+| 聽日、明天 | `tingjat`、`mingtian` | 2026年12月16日（星期三） |
+| 下週 | 速成 `myyr` | 2026年12月21日～2026年12月27日 |
+| 下星期一 | 速成 `myamtbm` | 2026年12月21日（星期一） |
+| 下個月 | 速成 `myorb`、拼音 `xiageyue` | 2027年1月 |
+| 明年 | 速成 `aboq` | 2027年 |
+
+<img src="docs/images/date-quick.png" width="334" alt="輸入速成碼 ona，選擇今日或完整日期">
+
+每週由星期一開始。單打「星期五」指本週的星期五。若多個日期詞重碼，例如 `myamtbmm` 可對應「下星期二」「下星期三」「下星期五」，各自會列出相應日期。
 
 ### 速成拼句
 
@@ -143,7 +210,7 @@ Mac 也可從輸入法選單選擇「繁簡轉換」。輸入框須允許讀取�
 
 <img src="docs/images/homophones.png" width="334" alt="按 Shift + Space 查找「陳」的同音字">
 
-Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Windows Beta 1 使用粵語。
+Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Windows Beta 2 使用粵語。
 
 ### 碼提示與候選來源
 
@@ -168,6 +235,26 @@ Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉
 
 開啟英文連續輸入優先排序後，連續輸入兩個英文單字，接下來的英文候選會排前。例如輸入 It is 後再打 `a`，首選是 a。
 
+### 常用縮寫
+
+輸入完整縮寫後，可選縮寫本身、英文全寫或已啟用語言的譯詞。按 **Enter** 保留輸入時的大小寫。只在按鍵時顯示翻譯的話，選中縮寫後按 **Ctrl + T** 查譯詞。
+
+| 輸入 | 英文全寫 | 中文示例 | 日文示例 |
+| --- | --- | --- | --- |
+| `tmr`、`tmrw`、`tmw` | tomorrow | 明天、聽日 | 明日、あした |
+| `asap` | as soon as possible | 盡快、儘快 | なるはや、なるべく早く |
+| `fyi` | for your information | 供參考 | ご参考までに |
+| `btw` | by the way | 順帶一提 | ところで |
+| `brb` | be right back | 馬上回來、陣間返 | すぐ戻ります |
+| `eta` | estimated time of arrival | 預計到達時間 | 到着予定時刻 |
+| `wfh` | work from home | 在家工作 | 在宅勤務 |
+
+| `tmr` 同時列出明天的日期 | `asap` 的全寫和譯詞 |
+| --- | --- |
+| <img src="docs/images/short-tmr.png" width="334" alt="tmr、明天的日期、tomorrow、明天、聽日及明日"> | <img src="docs/images/short-asap.png" width="334" alt="ASAP、as soon as possible、盡快及なるはや"> |
+
+[查看全部 163 個縮寫及對照詞](data/own/shortforms.tsv)
+
 ### 英數混打與網址
 
 連續輸入 `iphone16`、`mp4`、`A21`、`3pm`、`hkd1280`，可選 iPhone 16、MP4、A21、3pm、HKD 1280。要用數字選字，可停頓約一秒再按編號。
@@ -176,13 +263,15 @@ Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉
 
 ### 日期與時間
 
+輸入 `nextweek`、`nextmonday`、`nextmonth` 或 `nextyear` 可分別選取下週的日期範圍、下週一的日期、下個月的年月或明年的年份。
+
 輸入 `today` 或 `date`，從候選中選擇當天日期。`yesterday`、`today`、`tomorrow` 亦有英文月份的日期，例如 15 December 2026。輸入 `time` 可選目前時間，`now` 可選日期連時間。
 
 <img src="docs/images/today.png" width="334" alt="today 提供中文日期、年-月-日及日/月/年格式">
 
 ## 日文輸入
 
-[語尾變化](#語尾變化) · [連續輸入與標點](#連續輸入與標點) · [日期與數字](#日期與數字) · [郵便番号](#郵便番号)
+[語尾變化](#語尾變化) · [口語及縮寫](#日文口語及縮寫) · [連續輸入與標點](#連續輸入與標點) · [日期與數字](#日期與數字) · [郵便番号](#郵便番号)
 
 用羅馬字輸入漢字、平假名和片假名。`nihongo` 可選「日本語」「にほんご」「ニホンゴ」，`toukyou` 可選「東京」。
 
@@ -196,6 +285,10 @@ Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉
 
 `taberu` 可選「食べる」「食べます」「食べた」「食べて」「食べない」。`tabetai` 可選「食べたいです」「食べたかった」「食べたくない」。
 
+### 日文口語及縮寫
+
+輸入 `naruhaya` 可選「なるはや」，是「なるべく早く」的口語簡稱。候選停在「なるはや」時按 **Ctrl + T**，可選「ASAP」「as soon as possible」或「盡快」。輸入 `narubekuhayaku` 也可以從完整說法查譯詞。
+
 ### 連續輸入與標點
 
 開啟日文連續輸入優先排序後，剛選過日文詞或游標前是假名時，下一個輸入碼會優先顯示日文。例如 `nihongo` 選「日本語」後，再打 `ha`，首選是「は」。關閉優先排序仍可輸入日文。
@@ -207,6 +300,10 @@ Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉
 `kinou`、`kyou`、`ashita` 可選昨天、今天和明天的日期，附日文星期。`yonjuugo` 可選「四十五」或「45」，Mac 可在「設定 → 打字」調整次序。
 
 <img src="docs/images/japanese-date.png" width="337" alt="輸入 kyou，可選今日或 2026年12月15日（火）">
+
+輸入 `raigetsu`，可以選「来月」或下個月的年月。例如在 2026 年 12 月輸入，日期候選是「2027年1月」。`raishuu`（来週）會列出下週的起訖日期，`raishuugetsuyoubi`（来週月曜日）會列出下週一的日期。`rainen`（来年）可選下一年。
+
+<img src="docs/images/date-nextmonth.png" width="334" alt="輸入 raigetsu，選取来月或下個月的年月">
 
 ### 郵便番号
 

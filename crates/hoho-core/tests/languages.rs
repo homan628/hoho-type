@@ -18,6 +18,11 @@ fn engine() -> Engine {
         ("brands:alange", "A. Lange & Söhne"),
         ("fr:cafe", "café"),
         ("es:cafe", "café"),
+        ("short:en:tmr", "en:tmr"),
+        ("short:en:tmr", "en:tomorrow"),
+        ("short:en:tmr", "zh:明天"),
+        ("short:en:tmr", "zh:聽日"),
+        ("short:en:tmr", "ja:明日"),
         ("de:munchen", "München"),
         ("it:citta", "città"),
         ("places:dalat", "Đà Lạt"),
@@ -172,4 +177,90 @@ fn an_old_brand_pick_below_the_new_completion_limit_obeys_the_switch() {
         .iter()
         .any(|i| i.text == old));
     assert_eq!(engine.learning().count("digital", old), 1);
+}
+
+#[test]
+fn short_forms_are_whole_keys_and_hidden_translations_do_not_resurface_after_learning() {
+    let mut engine = engine();
+    for key in ["tm", "tmrx"] {
+        assert!(!typed(&mut engine, key)
+            .menu()
+            .iter()
+            .any(|row| row.text == "聽日"));
+    }
+    let mut session = typed(&mut engine, "tmr");
+    let rows = session.menu();
+    let position = rows.iter().position(|row| row.text == "聽日").unwrap();
+    assert!(position < 9);
+    assert_eq!(
+        session
+            .choose(&mut engine, position, 150, Some("你"))
+            .commit,
+        "聽日"
+    );
+    assert_eq!(engine.learning().count("tmr", "聽日"), 1);
+    engine
+        .set_settings_json(r#"{"translation":"manual"}"#)
+        .unwrap();
+    let manual = typed(&mut engine, "tmr").menu();
+    assert!(!manual
+        .iter()
+        .any(|row| matches!(row.text.as_str(), "明天" | "聽日" | "明日")));
+    assert!(manual.iter().any(|row| row.text == "tomorrow"));
+    engine
+        .set_settings_json(r#"{"translation":"follow","readings":{"english":false}}"#)
+        .unwrap();
+    let off = typed(&mut engine, "tmr").menu();
+    assert!(!off
+        .iter()
+        .any(|row| matches!(row.text.as_str(), "聽日" | "tomorrow" | "明日")));
+    engine
+        .set_settings_json(r#"{"readings":{"english":true}}"#)
+        .unwrap();
+    assert!(typed(&mut engine, "tmr")
+        .menu()
+        .iter()
+        .any(|row| row.text == "聽日"));
+}
+
+#[test]
+fn date_selection_is_transient_and_never_learns_the_formatted_day() {
+    let mut engine = engine();
+    for _ in 0..7 {
+        let mut session = typed(&mut engine, "onmk");
+        let rows = session.menu();
+        assert_eq!(rows[0].text, "今天");
+        assert_eq!(rows[1].text, "1970年1月1日（星期四）");
+        assert_eq!(
+            session.choose(&mut engine, 1, 150, Some("你")).commit,
+            rows[1].text
+        );
+    }
+    assert!(engine.learning().picks("onmk").is_empty());
+    let mut session = Session::new(&mut engine, Mode::Mixed);
+    for key in "onmk".chars() {
+        session.key(
+            &mut engine,
+            &KeyEvent::new(Key::Character(key), 86_400_100, Some("你")),
+        );
+    }
+    let rows = session.menu();
+    assert_eq!(rows[0].text, "今天");
+    assert_eq!(rows[1].text, "1970年1月2日（星期五）");
+}
+
+#[test]
+fn sentence_initial_short_codes_keep_the_dictionary_case() {
+    let mut engine = engine();
+    let mut session = Session::new(&mut engine, Mode::Mixed);
+    for key in "tmr".chars() {
+        session.key(
+            &mut engine,
+            &KeyEvent::new(Key::Character(key), 125, Some("")),
+        );
+    }
+    let menu = session.menu();
+    assert!(menu.iter().any(|row| row.text == "tmr"));
+    assert!(menu.iter().any(|row| row.text == "tomorrow"));
+    assert!(!menu.iter().any(|row| row.text == "Tmr"));
 }

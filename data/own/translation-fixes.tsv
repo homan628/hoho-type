@@ -5164,3 +5164,64 @@ en2ja	well	=	よく	元気	さて
 en2ja	cant	-
 en2ja	wont	-
 en2ja	non	-
+
+# 日常訊息和職場口語
+ja2zh	なるはや	=	盡快	儘快
+ja2en	なるはや	=	ASAP	as soon as possible
+ja2zh	なる早	=	盡快	儘快
+ja2en	なる早	=	ASAP	as soon as possible
+ja2zh	なるはやで	=	請盡快
+ja2en	なるはやで	=	ASAP
+ja2zh	なる早で	=	請盡快
+ja2en	なる早で	=	ASAP
+ja2zh	なるべく早く	+	盡快
+ja2en	なるべく早く	+	as soon as possible	ASAP
+ja2zh	できるだけ早く	+	盡快
+ja2en	できるだけ早く	+	as soon as possible	ASAP
+ja2zh	ご参考までに	=	供參考
+ja2en	ご参考までに	=	FYI	for your information
+ja2zh	参考までに	=	供參考
+ja2en	参考までに	=	FYI	for your information
+ja2zh	返信不要	=	無需回覆
+ja2en	返信不要	=	no reply necessary
+ja2zh	了解です	=	明白	收到
+ja2en	了解です	=	got it
+ja2zh	了解しました	=	明白了	收到
+ja2en	了解しました	=	understood
+ja2zh	承知しました	=	明白了	知道了
+ja2en	承知しました	=	understood
+ja2zh	かしこまりました	=	明白了
+ja2en	かしこまりました	=	certainly
+ja2zh	おつです	=	辛苦了
+ja2en	おつです	=	good work
+ja2zh	お疲れ様です	=	辛苦了
+ja2en	お疲れ様です	=	thanks for your work
+ja2zh	よろしくお願いします	=	請多多指教	麻煩你了
+ja2zh	あざす	=	多謝	謝謝
+ja2en	あざす	=	thanks
+ja2zh	あざっす	=	多謝	謝謝
+ja2en	あざっす	=	thanks
+ja2zh	あとで連絡します	=	稍後聯絡
+ja2en	あとで連絡します	=	I'll be in touch
+ja2zh	今向かってる	=	正在路上	而家過嚟
+ja2en	今向かってる	=	on my way
+ja2zh	今向かっています	=	正在路上
+ja2en	今向かっています	=	on my way
+ja2zh	すぐ戻ります	=	馬上回來
+ja2en	すぐ戻ります	=	be right back
+ja2zh	ちょい待ち	=	等一下	等陣
+ja2en	ちょい待ち	=	hold on
+ja2zh	ちょっと待って	=	等一下
+ja2en	ちょっと待って	=	wait a moment
+ja2zh	また後で	=	待會見	陣間見
+ja2en	また後で	=	see you later
+ja2zh	また明日	=	明天見	聽日見
+ja2en	また明日	=	see you tomorrow
+ja2zh	それな	=	就是嘛	咪就係
+ja2en	それな	=	exactly
+ja2zh	マジか	=	真的嗎	唔係嘛
+ja2en	マジか	=	seriously
+ja2zh	お大事に	=	早日康復	保重
+ja2en	お大事に	=	get well soon
+ja2zh	お先に失礼します	=	我先走了
+ja2en	お先に失礼します	=	I'm heading out

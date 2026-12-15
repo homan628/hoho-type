@@ -77,7 +77,7 @@ Wikidata 是活的資料，重取的內容每次不同：把印出的 sha256 和
 | `tones.tsv` | 粵拼及拼音單字表、Unihan、rime-cantonese 詞表、HKCanCor、`own/hk-title-tones.tsv` | 單字、類別、帶調讀音、份額。供同音搜尋使用 |
 | `freq.tsv` | AOSP PinyinIME 詞表、jieba 大詞典、HKCanCor、Common Voice 的句子、rime-cantonese 詞表、Wikidata、`own/hk-words.tsv` | 見「詞頻」 |
 | `english.tsv` | AOSP LatinIME 的 en_US 詞表 | 只收英文字母的字，字裏可以有撇號；保留上游的大小寫和撇號（Monday、iPhone、I、don't、I'm、women's）。有連字號（e-mail）、重音字母或數字的不收。鍵由 `hoho-dictc` 產生：小寫字母，撇號不算，所以打 dont 出 don't、打 im 出 I'm。同一個鍵有幾個寫法（apple 和 Apple、its 和 it's、well 和 we'll）各佔一行，各有自己的次數，常用的先。例外：普通名詞和縮寫的所有格（band's、TV's）和沒有撇號的寫法（bands、TVs）同鍵時，次數壓到那個寫法之下，因為上游給所有格的 `f` 往往高過複數；it's、let's 這類縮寫和大楷開頭的名字（McDonald's）照上游的 `f`。不收上游標為 `f=0`、offensive、nonword 的字。上游的 `f` 是對數刻度，換算成大約每百萬字的次數（the 當作 60000，每級相差 e^0.075 倍），只保證次序。`translations.tsv` 的字最少當作 `f=80`：詞表已有這個字就調高它最常用的寫法，沒有才補上小寫的 |
-| `languages.tsv` | AOSP LatinIME、Wikidata、Simple Icons、Natural Earth、Unicode CLDR、`own/proper-names.tsv`、`own/multilingual.tsv` | 德、法、西、意詞表、韓文短句的分詞、品牌、人名、地名和八種語言的補充譯詞。每行是一組類別、輸入碼、原文及權重。同一名稱可有多個輸入碼 |
+| `languages.tsv` | AOSP LatinIME、Wikidata、Simple Icons、Natural Earth、Unicode CLDR、`own/proper-names.tsv`、`own/multilingual.tsv`、`own/shortforms.tsv` | 英文縮寫及展開、德、法、西、意詞表、韓文短句的分詞、品牌、人名、地名和八種語言的補充譯詞。每行是一組類別、輸入碼、原文及權重。同一名稱可有多個輸入碼 |
 | `postal.tsv` | [日本郵便全國表](https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html) | 七位郵遞區號後每欄一個日文地址，按原次序去重 |
 | `en2zh.tsv` | `own/translations.tsv`、`own/places.tsv`、Wikidata | 見「專有名詞」。「-」的不寫；同一個鍵：譯詞先、地名後，然後是 Wikidata 的名字，合共最多三個 |
 | `emoji.tsv` | `own/emoji.tsv`、`own/emoji-common.tsv` | 每個 emoji 一欄；另加 `emoji` 一行，是打 emoji 時的選單：`emoji-common.tsv` 的次序，再接 `emoji.tsv` 其他的 emoji（照表的次序），每個只出一次 |
@@ -93,6 +93,10 @@ Wikidata 是活的資料，重取的內容每次不同：把印出的 sha256 和
 `scripts/postal.py` 保留七位數字及前導零，合併都道府縣、市區町村和町域。沒有指定町域時只列行政區。省略番地範圍及例外說明，保留大樓專用的指定樓層，不推算門牌。
 
 更新時從日本郵便下載全國 ZIP，替換 [原始快照](snapshots/japan-post/utf_ken_all.zip) 及 `data/raw/japan-post/` 的工作副本，更新 `sources.toml` 的日期和 SHA-256，再按「重跑」步驟驗證。
+
+## 日期詞
+
+`scripts/lexicon.py` 組合常用的週次、星期幾與月份詞，例如「下週日」「下個星期二」和「再下個月」。只有原詞庫缺少的組合才使用一般詞頻下限，再按現有字形及讀音生成輸入碼。「下下星期」的第一個「下」沿用「下星期」的讀音。
 
 ## 香港簡碼和台灣用詞
 
@@ -211,6 +215,10 @@ Wikidata 是活的資料，重取的內容每次不同：把印出的 sha256 和
 ## 翻譯
 
 `scripts/languages.py` 以相同的 CLDR 識別碼和 [常用詞對照](own/multilingual.tsv) 產生八種語言之間的譯詞。每行依次為 `tr`、來源語言及詞形、目標語言及譯詞、優先次序，存入 `languages.tsv`。同一個詞未必有七種譯文。
+
+[日常縮寫表](own/shortforms.tsv)每行記錄一個意思。前四欄依次為英文縮寫、英文全寫、中文及日文，可再附韓、德、法、西班牙、意大利文五欄。縮寫可用 `|` 列出別碼，例如 `tmr|tmrw|tmw`。譯詞可用 `|` 分隔不同寫法。只收 3 至 64 個英文字母組成的完整縮寫。
+
+`scripts/languages.py` 把這些對照存入 `languages.tsv` 的 `short` 組。每個縮寫先列本身及英文全寫，再按欄位次序排列譯詞。兩字或以上的中文及日文可反查首個英文縮寫、英文全寫和另一語言的譯詞。一般英文字如 `tomorrow` 不會反過來加入縮寫。日文口語的讀音另見 [日語補充詞表](own/ja-slang.tsv)，例如 `なるはや`。
 
 中、英、日文的五張基本翻譯表由 `scripts/translation.py` 產生，格式和 `en2zh.tsv` 一樣：第一欄是詞，第二欄起是翻譯，最好的先，最多 5 個。中文的詞要在 `freq.tsv`（打得出），日文的詞要是 `ja_words.tsv` 的表記，英文的鍵要是 `english.tsv` 或 `en2zh.tsv` 的鍵（小寫字母，撇號不算）。中文一律是繁體香港用字，日文是日本的字形，英文保留大小寫（Tokyo、MTR）。
 

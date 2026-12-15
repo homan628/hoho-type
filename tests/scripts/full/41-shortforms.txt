@@ -1,0 +1,167 @@
+規則：完整英文縮寫保留原拼法及展開，按已選語言提供譯詞，原詞也能反查縮寫。
+字典：完整
+設定：primary=quick english_space=off english_auto_capital=false extra_languages=[]
+
+【明天的常用寫法】
+打 tmr
+選單有 tmr
+選單有 tomorrow
+選單有 明天
+選單有 聽日
+選單有 明日
+只有一個 tomorrow 明天 聽日 明日
+按 Esc
+打 tmrw
+選單有 tmrw
+選單有 tomorrow
+選單有 聽日
+按 Esc
+打 tmw
+選單有 明天
+
+【工作上的催辦】
+打 asap
+選單有 ASAP
+選單有 as␣soon␣as␣possible
+選單有 盡快
+選單有 儘快
+選單有 なるはや
+選單有 なるべく早く
+只有一個 ASAP なるはや
+按 Return
+上屏 asap
+
+【日文簡稱及完整說法可反查】
+打 naruhaya
+見到 なるはや
+選單有 盡快
+選單有 ASAP
+按 Control+t
+選單有 ASAP
+選單有 盡快
+按 Esc
+按 Esc
+打 narubekuhayaku
+見到 なるべく早く
+按 Control+t
+選單有 ASAP
+
+【中文可反查，保留原本的常用詞】
+打 jinkuai
+見到 儘快
+按 Control+t
+選單有 ASAP
+選單有 なるはや
+按 Esc
+按 Esc
+打 tingjat
+見到 聽日
+按 Control+t
+選單有 tmr
+選單有 tomorrow
+
+【日常訊息、工作和交通】
+打 brb
+選單有 be␣right␣back
+選單有 馬上回來
+按 Esc
+打 btw
+選單有 by␣the␣way
+選單有 ところで
+按 Esc
+打 fyi
+選單有 for␣your␣information
+選單有 供參考
+按 Esc
+打 wfh
+選單有 work␣from␣home
+只有一個 在家工作
+按 Esc
+打 eta
+選單有 estimated␣time␣of␣arrival
+選單有 預計到達時間
+
+【手動翻譯不自動加入外語】
+設定 translation=manual
+打 asap
+選單有 ASAP
+選單有 as␣soon␣as␣possible
+選單沒有 なるはや 盡快
+按 Control+t
+選單有 なるはや
+選單有 盡快
+
+【停用某語言及長碼不誤觸】
+設定 readings.japanese=false translation=follow
+打 asap
+選單有 盡快
+選單沒有 なるはや なるべく早く
+按 Esc
+打 asapx
+選單沒有 as␣soon␣as␣possible 盡快
+按 Esc
+設定 readings.english=false
+打 tmr
+選單沒有 tomorrow
+
+【簡體字形】
+設定 script=simplified
+打 asap
+選單有 尽快
+只有一個 尽快
+選單沒有 盡快 儘快
+
+【擴充語言同時啟用或停用】
+設定 extra_languages=["ko","de","fr","es","it"]
+打 tmr
+選單有 내일
+選單有 morgen
+選單有 demain
+選單有 mañana
+選單有 domani
+按 Esc
+設定 extra_languages=["fr"]
+打 tmr
+選單有 demain
+選單沒有 내일 morgen mañana domani
+
+【日文口語按讀音輸入及翻譯】
+打 gosankoumadeni
+選單有 ご参考までに
+選單有 FYI
+按 Esc
+打 otsukaresamadesu
+選單有 お疲れ様です
+選單有 辛苦了
+
+【句首不改縮寫的大小寫，也不重複全寫】
+設定 english_auto_capital=true
+打 tmr
+見不到 Tmr
+選單有 tmr
+選單有 tomorrow
+選單沒有 Tomorrow
+按 Esc
+打 tmrw
+只有一個 tomorrow
+選單沒有 Tomorrow
+
+【日期縮寫優先於罕見重碼，仍可手動指定選字】
+打 tmr
+見到 tmr 14␣November␣2026 tomorrow 明天 聽日 明日
+第2位來源 日期
+按 Esc
+新增詞 tmr 行程表
+打 tmr
+見到 行程表
+選單有 明天 聽日
+
+【縮寫只保留自己和全寫的大小寫，其他英文字仍跟隨句首設定】
+設定 english_auto_capital=true
+打 api
+選單有 API
+選單有 Apiece
+按 Esc
+打 coo
+選單有 Coo coo
+選單有 COO

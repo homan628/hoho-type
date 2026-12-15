@@ -99,6 +99,23 @@ def read_hkcancor():
     return tokens
 
 
+def calendar_words():
+    """補齊常用的完整日期詞，按一般詞表規則產生字形碼與讀音。"""
+    yield from ("大前天", "大前日", "大後天", "大後日", "今月", "來月", "上上年", "下下年")
+    modifiers = ("上上", "上", "本", "今", "這", "下", "下下", "再上", "再下")
+    counted = ("上上個", "上個", "今個", "這個", "呢個", "下個", "下下個", "再上個", "再下個")
+    for prefix in modifiers + counted:
+        yield prefix + "月"
+    for unit in ("週", "星期", "禮拜"):
+        prefixes = modifiers if unit == "週" else modifiers + counted
+        for prefix in ("", *prefixes):
+            stem = prefix + unit
+            if prefix:
+                yield stem
+            for day in ("一二三四五六日" if unit == "週" else "一二三四五六日天"):
+                yield stem + day
+
+
 def read_hk_words(script):
     """data/own/hk-words.tsv：詞 → (估計的次數, 寫明的粵拼，可以沒有或有幾個)。用字照 variants.tsv 統一。"""
     words = {}
@@ -672,6 +689,10 @@ def build_lexicon(own_chars, name_prior=None):
     slang = read_slang(script)
     vocab.update(w for w in slang if is_han_word(w))
     stats["詞表：港台網絡用語"] = len(slang)
+    # 在分詞用的 cv_vocab 之外增補，不改現有詞頻。缺乏語料的組合沿用 FLOOR。
+    calendar = {script.norm(word) for word in calendar_words()} - vocab
+    stats["詞表：增補的日期詞"] = len(calendar)
+    vocab.update(calendar)
     # 寫明的粵拼當作真實讀音，rime-cantonese 已有這個詞時加在它的讀音旁邊
     hk_readings = 0
     for word, (_, readings) in hk_words.items():
@@ -834,6 +855,10 @@ def build_lexicon(own_chars, name_prior=None):
     stats["粵拼：由單字讀音砌出來的詞"] = composed
     stats["粵拼：砌的時候有拼音可以參考的詞"] = hinted_jp
     stats["粵拼：砌不出讀音的詞"] = missing_jp
+    # 「下下」單獨成詞時指每次。日期中的「下下星期」則沿用「下星期」的下字讀音。
+    for word in calendar:
+        if word.startswith("下下") and word[1:] in jp_table:
+            jp_table[word] = [((reading[0], *reading), share) for reading, share in jp_table[word[1:]]]
     add_slang_readings(jp_table, slang, "hk")
     n_jp = write_tsv(
         "jyutping.tsv",

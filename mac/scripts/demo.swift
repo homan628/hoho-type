@@ -184,6 +184,21 @@ let sound = Capture()
 let same = type("nw", in: sound, homophones: true)
 try sound.save("homophones", expected: "塵")
 
+// The clock above fixes the baseline for relative dates to 15 December 2026.
+for (name, keys, first, expected, size) in [
+    ("date-quick", "ona", "今日", ["2026年12月15日（星期二）"], 2),
+    ("date-nextmonth", "raigetsu", "来月", ["2027年1月"], 2),
+    ("short-tmr", "tmr", "tmr", ["明天", "聽日", "tomorrow"], 6),
+    ("short-asap", "asap", "ASAP", ["as soon as possible", "盡快", "なるはや"], 6),
+] {
+    precondition(engine.setSettings(["translation":"follow", "page_size":size]))
+    let field = Capture()
+    let session = type(keys, in: field)
+    precondition(expected.allSatisfy { text in field.menu.list.items.contains { $0.text == text } })
+    try field.save(name, expected: first)
+    withExtendedLifetime(session) {}
+}
+
 // Isolated native examples of the same letter sequence and keyboard shortcuts
 // used in the language guide. Capture the menu before making a choice.
 precondition(engine.setSettings(["translation":"follow"]))

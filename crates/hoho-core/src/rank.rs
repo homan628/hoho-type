@@ -272,7 +272,7 @@ struct Menu<'a> {
     seen: HashMap<(String, usize), usize>,
 }
 
-impl Menu<'_> {
+impl<'a> Menu<'a> {
     fn push(&mut self, item: Item) {
         use std::collections::hash_map::Entry;
         match self.seen.entry((item.text.clone(), item.consumed)) {
@@ -364,6 +364,82 @@ impl Menu<'_> {
         }
     }
 
+    /// Insert exact short forms before applying learning and manual preferences.
+    /// The dictionary is optional so an older language pack still works.
+    fn add_short_forms(
+        &mut self,
+        key: &str,
+        settings: &Settings,
+        tail: &mut Vec<Item>,
+        date_key: bool,
+    ) -> Vec<&'a str> {
+        if key.len() < 3 || !settings.reading_enabled(Reading::English) {
+            return Vec::new();
+        }
+        let Some(dict) = self.lexicon.table(DictKind::Languages) else {
+            return Vec::new();
+        };
+        let mut added = Vec::new();
+        let mut keep_case = Vec::new();
+        let mut slot = None;
+        for (language, value) in crate::languages::short_forms(dict, Language::English, key) {
+            let english = language == Language::English;
+            if !english
+                && (!translation_target(settings, language)
+                    || (language == Language::Chinese
+                        && !settings.reading_enabled(Reading::EnglishZh)))
+            {
+                continue;
+            }
+            if english {
+                keep_case.push(value);
+            }
+            let same = |item: &Item| item.base == value && item.consumed == key.len();
+            if added.iter().any(same) {
+                continue;
+            }
+            if let Some(index) = self.items.iter().position(same) {
+                slot.get_or_insert(index);
+                let existing = self.items.remove(index);
+                if existing.source != Source::Letters && existing.category == Category::Exact {
+                    added.push(existing);
+                    continue;
+                }
+            }
+            tail.retain(|item| !same(item));
+            let source = if english {
+                Source::Reading(Reading::English)
+            } else {
+                Source::Translation(language)
+            };
+            let mut row = self.plain(value, source, Category::Exact, key.len());
+            row.key = key.into();
+            if english {
+                row.readings = reading_bit(Reading::English);
+            }
+            added.push(row);
+        }
+        if added.is_empty() {
+            return Vec::new();
+        }
+        // Keep an existing literal first, except for dedicated calendar
+        // shortcuts like tmr. Learned choices and user pins still apply later.
+        let at = if date_key
+            || slot == Some(0)
+            || self
+                .items
+                .first()
+                .is_none_or(|i| i.source == Source::Letters || i.category != Category::Exact)
+        {
+            0
+        } else {
+            1
+        };
+        let at = at.min(self.items.len());
+        self.items.splice(at..at, added);
+        keep_case
+    }
+
     /// The translations of an item into every other language the user
     /// wants, from whichever tables are loaded: each language that can be
     /// typed is translated into each of the others, see
@@ -390,6 +466,20 @@ impl Menu<'_> {
             _ => item.base.clone(),
         };
         let mut found = Vec::new();
+        if explicit {
+            if let Some(dict) = self.lexicon.table(DictKind::Languages) {
+                for (to, text) in crate::languages::short_forms(dict, from, &item.base) {
+                    if to != from {
+                        found.push(self.plain(
+                            text,
+                            Source::Translation(to),
+                            Category::Exact,
+                            item.consumed,
+                        ));
+                    }
+                }
+            }
+        }
         let mut missing = false;
         for to in [Language::Chinese, Language::English, Language::Japanese] {
             if to == from || !wanted.shows(to) || (!explicit && !translation_target(settings, to)) {
@@ -1450,6 +1540,16 @@ pub(crate) fn rank_automatic(
         &mut tail,
     );
 
+    let local_date = query
+        .time_ms
+        .and_then(|ms| datetime::local_date(&lowered, ms, settings));
+    let keep_case = menu.add_short_forms(
+        &lowered,
+        settings,
+        &mut tail,
+        matches!(local_date, Some((Language::English, _))),
+    );
+
     // 1. The current first choice, then the other choices by weighted count.
     // A code may have both a literal character and longer Chinese
     // completions. Preserve the dictionary's slots for the other group.
@@ -1881,26 +1981,19 @@ pub(crate) fn rank_automatic(
             item.key = lowered.clone();
         }
     }
-    let localized_date = query
-        .time_ms
-        .and_then(|ms| datetime::local_date(&lowered, ms, settings))
-        .map(|(language, date)| {
-            (
-                language,
-                menu.plain(&date, Source::Date, Category::Exact, len),
-            )
-        });
-    let mut items = menu.items;
+    let mut items = std::mem::take(&mut menu.items);
 
     // English at the start of a sentence gets a capital; the lower-case
     // spelling of the first such word stays right after it.
+    // Keep the spelling of short forms (tmr, FYI) and their expansions.
     if query.capitalize {
         let mut kept_lower = false;
         let mut i = 0;
         while i < items.len() {
             let english = items[i].source == Source::Reading(Reading::English)
                 && items[i].consumed == len
-                && is_lower_word(&items[i].text);
+                && is_lower_word(&items[i].text)
+                && !keep_case.contains(&items[i].base.as_str());
             if english {
                 let lower = items[i].clone();
                 items[i].text = capitalized(&lower.text);
@@ -1969,41 +2062,87 @@ pub(crate) fn rank_automatic(
                 _ => continue,
             };
         }
-        if settings.script == Script::Taiwan {
-            let mut seen = std::collections::HashSet::new();
-            items.retain(|i| seen.insert((i.text.clone(), i.consumed)));
+        // Localized variants such as 盡快 and 儘快 can now be identical.
+        let mut seen = std::collections::HashSet::new();
+        items.retain(|i| seen.insert((i.text.clone(), i.consumed)));
+    }
+    if let Some(ms) = query.time_ms {
+        // Transient dates have no learning key. Insert from the end so
+        // each spelling retains its own date even when several share a code.
+        for (index, value) in calendar_choices(&items, &lowered, ms, settings, local_date)
+            .into_iter()
+            .rev()
+        {
+            let date = menu.plain(&value, Source::Date, Category::Exact, len);
+            items.insert(index, date);
         }
     }
-    // Preserve the normal word and the learned first choice. These are
-    // transient results: a date must never turn into tomorrow's learned pick.
-    if let Some((language, date)) = localized_date {
+    items
+}
+
+/// A complete source word identifies the date independently of the input method.
+/// Never infer a date from a prefix, completion or translation. A spelling-specific
+/// rule (e.g. Japanese kyou) takes priority over a homograph in another language.
+fn calendar_choices(
+    items: &[Item],
+    key: &str,
+    ms: u64,
+    settings: &Settings,
+    local_date: Option<(Language, String)>,
+) -> Vec<(usize, String)> {
+    let full_word = |item: &Item| {
+        item.consumed == key.len()
+            && matches!(item.category, Category::Exact | Category::Sentence)
+            && item.source != Source::Reading(Reading::EnglishZh)
+    };
+    if let Some((language, date)) = local_date {
         let after = items
             .iter()
-            .position(|item| match language {
-                Language::Chinese => {
-                    matches!(item.source, Source::Reading(reading) if reading.is_chinese())
-                }
-                Language::Japanese => matches!(item.text.as_str(), "昨日" | "今日" | "明日"),
-                Language::Korean => item.source == Source::Korean,
-                Language::English => {
-                    item.source == Source::Reading(Reading::English) && item.text == lowered
-                }
-                _ => {
-                    let label = crate::languages::label(language.name());
-                    item.category == Category::Exact
-                        && (item.note == label || item.other_sources.contains(&label))
-                        // German "Morgen" is the morning, "morgen" is tomorrow.
-                        && (language != Language::German || item.text == lowered)
-                }
+            .position(|item| {
+                full_word(item)
+                    && match language {
+                        Language::Chinese | Language::Japanese => {
+                            Menu::language_of(item) == Some(language)
+                                && datetime::candidate_date(&item.base, language, ms, settings)
+                                    .as_ref()
+                                    == Some(&date)
+                        }
+                        Language::Korean => item.source == Source::Korean,
+                        Language::English => {
+                            item.source == Source::Reading(Reading::English) && item.text == key
+                        }
+                        _ => {
+                            let label = crate::languages::label(language.name());
+                            (item.note == label || item.other_sources.contains(&label))
+                                && (language != Language::German || item.text == key)
+                        }
+                    }
             })
             .map_or(1, |i| i + 1);
         let block = items
             .iter()
             .rposition(|item| item.source == Source::Date)
             .map_or(0, |i| i + 1);
-        items.insert(after.max(block).min(items.len()), date);
+        return vec![(after.max(block).min(items.len()), date)];
     }
-    items
+    let mut dates = Vec::new();
+    // Inspect the top nine words even when a short page is configured.
+    // A lower-ranked completion or unrelated translated word is not a trigger.
+    for (index, item) in items.iter().take(settings.page_size.max(9)).enumerate() {
+        if !full_word(item) {
+            continue;
+        }
+        let Some(language @ (Language::Chinese | Language::Japanese)) = Menu::language_of(item)
+        else {
+            continue;
+        };
+        if let Some(date) = datetime::candidate_date(&item.base, language, ms, settings) {
+            if !dates.iter().any(|(_, existing)| *existing == date) {
+                dates.push((index + 1, date));
+            }
+        }
+    }
+    dates
 }
 
 pub(crate) fn is_han(c: char) -> bool {

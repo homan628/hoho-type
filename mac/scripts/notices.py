@@ -106,6 +106,14 @@ def crate_notices(platform="aarch64-apple-darwin", crate="hoho-ffi"):
                 linked.add(dep["pkg"])
                 todo.append(dep["pkg"])
     notices = []
+    # The public desktop workspace identifies its own code as MIT.
+    if packages[start].get("license") == "MIT":
+        notices.append({
+            "kind": "code", "name": "HoHo Type",
+            "url": "https://opensource.org/license/mit",
+            "version": packages[start]["version"], "license": "MIT",
+            "attribution": "", "text": (ROOT / "LICENSE").read_text(encoding="utf-8"),
+        })
     for package_id in sorted(linked - members, key=lambda i: packages[i]["name"]):
         package = packages[package_id]
         folder = pathlib.Path(package["manifest_path"]).parent

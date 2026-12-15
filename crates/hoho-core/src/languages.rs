@@ -31,14 +31,33 @@ pub(crate) fn translations<'a>(
     from: Language,
     text: &str,
 ) -> impl Iterator<Item = (Language, &'a str)> {
-    let key = format!("tr:{}:{}", from.name(), text.to_lowercase());
+    tagged_rows(dict, "tr", from, text).filter(move |&(to, _)| to != from)
+}
+
+/// A spelling can have several expansions and several translations per language.
+/// Only whole keys are used here. Prefix searches would crowd short Chinese codes.
+pub(crate) fn short_forms<'a>(
+    dict: &'a Dict,
+    from: Language,
+    text: &str,
+) -> impl Iterator<Item = (Language, &'a str)> {
+    tagged_rows(dict, "short", from, text)
+}
+
+fn tagged_rows<'a>(
+    dict: &'a Dict,
+    group: &str,
+    from: Language,
+    text: &str,
+) -> impl Iterator<Item = (Language, &'a str)> {
+    let key = format!("{group}:{}:{}", from.name(), text.to_lowercase());
     dict.get(key.as_bytes())
         .into_iter()
         .flatten()
-        .filter_map(move |entry| {
+        .filter_map(|entry| {
             let (code, value) = entry.text.split_once(':')?;
             let to = Language::ALL.into_iter().find(|lang| lang.name() == code)?;
-            (to != from && !value.is_empty()).then_some((to, value))
+            (!value.is_empty()).then_some((to, value))
         })
 }
 
@@ -235,6 +254,9 @@ pub(crate) fn disabled(lexicon: &Lexicon, settings: &Settings, key: &str, text: 
     let Some(dict) = lexicon.table(DictKind::Languages) else {
         return false;
     };
+    if short_forms(dict, Language::English, key).any(|(_, candidate)| candidate == text) {
+        return true;
+    }
     let mut missing = Vec::new();
     for group in crate::settings::EXTRA_LANGUAGES {
         if enabled(group) {

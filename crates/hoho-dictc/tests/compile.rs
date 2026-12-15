@@ -556,6 +556,39 @@ fn optional_language_tables_keep_spelling_and_separate_groups() {
 }
 
 #[test]
+fn shorthand_rows_accept_expansions_and_translations_but_reject_bad_languages() {
+    let dir = temp_dir("shorthand");
+    std::fs::write(
+        dir.join("languages.tsv"),
+        concat!(
+            "short\ten:tmr\ten:tomorrow\t90\n",
+            "short\ten:tmr\tzh:明天\t80\n",
+            "short\ten:tmr\tzh:聽日\t70\n",
+            "short\tja:なるはや\ten:ASAP\t80\n",
+            "short\txx:tmr\ten:tomorrow\t40\n",
+            "short\ten:tmr\txx:oops\t30\n",
+            "short\ten:\ten:tomorrow\t20\n",
+            "tr\ten:tmr\ten:tomorrow\t20\n",
+        ),
+    )
+    .unwrap();
+    let compiled = compile(&dir).unwrap();
+    let report = compiled
+        .tables
+        .iter()
+        .find(|t| t.name == "languages.tsv")
+        .unwrap();
+    assert_eq!(report.skipped, 4);
+    let dictionary = dict(&dir, DictKind::Languages);
+    assert_eq!(
+        texts(&dictionary, "short:en:tmr"),
+        ["en:tomorrow", "zh:明天", "zh:聽日"]
+    );
+    assert_eq!(texts(&dictionary, "short:ja:なるはや"), ["en:ASAP"]);
+    assert!(texts(&dictionary, "tr:en:tmr").is_empty());
+}
+
+#[test]
 fn input_assist_is_optional_and_preserves_shape_order_and_tones() {
     let src = temp_dir("assist-src");
     let out = temp_dir("assist-out");

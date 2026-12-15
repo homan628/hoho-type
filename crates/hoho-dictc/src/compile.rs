@@ -579,7 +579,9 @@ fn language_dict(table: &mut Table) -> Result<Compiled, CompileError> {
         let valid_key = if *group == "ko" {
             (2..=64).contains(&key.chars().count())
                 && key.chars().all(|c| ('가'..='힣').contains(&c))
-        } else if *group == "tr" {
+        } else if matches!(*group, "tr" | "short") {
+            // Short forms may expand within the same language (tmr → tomorrow).
+            // Regular translation rows still require a distinct target language.
             let language = |field: &str| {
                 let (tag, value) = field.split_once(':')?;
                 Language::ALL.into_iter().find(|language| {
@@ -588,10 +590,10 @@ fn language_dict(table: &mut Table) -> Result<Compiled, CompileError> {
                         && !value.chars().any(char::is_control)
                 })
             };
-            key.len() + 3 <= MAX_KEY_LEN
+            key.len() + group.len() < MAX_KEY_LEN
                 && language(key)
                     .zip(language(text))
-                    .is_some_and(|(from, to)| from != to)
+                    .is_some_and(|(from, to)| *group == "short" || from != to)
         } else {
             matches!(
                 *group,

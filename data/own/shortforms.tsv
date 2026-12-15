@@ -1,0 +1,165 @@
+# 每行一個詞義。英文縮寫（別碼用 | 分隔）	英文全寫	中文	日文	韓文	德文	法文	西班牙文	意大利文
+# 無可靠對照時只填前四欄。中文及日文可用 | 列出多種寫法，常用的放在前面。
+# 日期及時間
+tmr|tmrw|tmw	tomorrow	明天|聽日	明日|あした	내일	morgen	demain	mañana	domani
+tdy	today	今天|今日	今日|きょう	오늘	heute	aujourd’hui	hoy	oggi
+yday|yest	yesterday	昨天|昨日	昨日|きのう	어제	gestern	hier	ayer	ieri
+tnite	tonight	今晚	今晩|今夜	오늘 밤	heute Abend	ce soir	esta noche	stasera
+wknd	weekend	週末|周末	週末	주말	Wochenende	week-end	fin de semana	fine settimana
+bday	birthday	生日	誕生日	생일	Geburtstag	anniversaire	cumpleaños	compleanno
+HBD	happy birthday	生日快樂	お誕生日おめでとう|誕生日おめでとう	생일 축하해요	Alles Gute zum Geburtstag	Joyeux anniversaire	Feliz cumpleaños	Buon compleanno
+HNY	happy new year	新年快樂	あけましておめでとう|明けましておめでとう	새해 복 많이 받으세요	Frohes neues Jahr	Bonne année	Feliz año nuevo	Buon anno
+Xmas	Christmas	聖誕節|聖誕	クリスマス	크리스마스	Weihnachten	Noël	Navidad	Natale
+NYE	New Year's Eve	跨年夜	大晦日
+TGIF	thank God it's Friday	終於星期五了|終於到星期五	やっと金曜日
+# 約時間、交通及見面
+ASAP	as soon as possible	盡快|儘快	なるはや|なるべく早く|なる早|できるだけ早く	가능한 한 빨리	so schnell wie möglich	dès que possible	lo antes posible	il prima possibile
+ETA	estimated time of arrival	預計到達時間|預計抵達時間	到着予定時刻	도착 예정 시간	voraussichtliche Ankunftszeit	heure d’arrivée prévue	hora estimada de llegada	ora di arrivo prevista
+ETD	estimated time of departure	預計出發時間	出発予定時刻
+EOD	end of day	今天結束前|今日內	本日中|今日中
+COB	close of business	下班前|辦公時間結束前	終業時刻|業務終了時
+TBD	to be determined	待定|有待決定	未定|決定待ち	미정	noch festzulegen	à déterminer	por determinar	da definire
+TBC	to be confirmed	待確認|有待確認	確認待ち|未確定	확인 예정	noch zu bestätigen	à confirmer	por confirmar	da confermare
+TBA	to be announced	稍後公佈|有待公佈	後日発表	추후 발표	wird noch bekannt gegeben	à annoncer	por anunciar	da annunciare
+RSVP	please respond	敬請回覆|請回覆	ご返信ください	회신 부탁드립니다	um Antwort wird gebeten	merci de répondre	se ruega confirmación	si prega di rispondere
+OMW	on my way	正在路上|而家過嚟	今向かってる|今向かっています	가는 중이야	bin unterwegs	j’arrive	voy de camino	sto arrivando
+OTW	on the way	在路上|途中	移動中|向かっている途中
+GTG	got to go	我要走了|要走先	もう行かなきゃ
+TTYL	talk to you later	稍後再聊|遲啲再傾	また後で話そう
+TTYS	talk to you soon	稍後再談	またすぐ話そう
+cya	see you later	待會見|陣間見	またあとで|また後で
+CYT	see you tomorrow	明天見|聽日見	また明日	내일 봐요	bis morgen	à demain	hasta mañana	a domani
+LMK	let me know	告訴我|通知我|話我知	教えて|教えてね	알려 줘	sag mir Bescheid	fais-moi savoir	avísame	fammi sapere
+HMU	hit me up	聯絡我|搵我	連絡して
+pls|plz	please	請|唔該	お願いします|お願い	부탁해요	bitte	s’il vous plaît	por favor	per favore
+TYSM	thank you so much	十分感謝|多謝晒	本当にありがとう	정말 고마워요	vielen Dank	merci beaucoup	muchas gracias	grazie mille
+thx|tnx|tks	thanks	謝謝|多謝	ありがとう|あざす|あざっす	고마워요	danke	merci	gracias	grazie
+TIA	thanks in advance	先謝了|先謝謝你	あらかじめお礼申し上げます
+NVM	never mind	算了|唔緊要	気にしないで	신경 쓰지 마	macht nichts	laisse tomber	no importa	non importa
+sry	sorry	對不起|唔好意思	ごめん|ごめんなさい	미안해요	tut mir leid	désolé	lo siento	scusa
+congrats|grats	congratulations	恭喜	おめでとう	축하해요	Glückwunsch	félicitations	felicidades	complimenti
+# 訊息、即時狀態及話題轉換
+BRB	be right back	馬上回來|陣間返	すぐ戻ります|すぐ戻る	금방 돌아올게요	bin gleich zurück	je reviens tout de suite	ahora vuelvo	torno subito
+BBL	be back later	稍後回來|遲啲返	あとで戻ります
+AFK	away from keyboard	暫時離開|暫離	離席中	자리 비움	kurz abwesend	absent du clavier	lejos del teclado	lontano dalla tastiera
+DND	do not disturb	請勿打擾	おやすみモード|邪魔しないで	방해 금지	bitte nicht stören	ne pas déranger	no molestar	non disturbare
+BTW	by the way	順帶一提|順便一提	ところで|ちなみに	그런데	übrigens	au fait	por cierto	a proposito
+FYI	for your information	供參考|謹供參考	ご参考までに|参考までに	참고하세요	zur Information	pour information	para tu información	per tua informazione
+ICYMI	in case you missed it	以防你錯過了	見逃した方へ
+TLDR	too long, didn't read	太長沒看|懶人包	長すぎて読んでいない|要約
+AFAIK	as far as I know	據我所知	私の知る限り|知る限り	내가 아는 한	soweit ich weiß	à ma connaissance	que yo sepa	che io sappia
+AFAICT	as far as I can tell	據我判斷	私が判断する限り
+IIRC	if I remember correctly	如果我沒記錯	記憶が正しければ	기억이 맞다면	wenn ich mich richtig erinnere	si je me souviens bien	si mal no recuerdo	se ricordo bene
+IMO	in my opinion	我認為|我覺得	私の意見では|個人的には	내 생각에는	meiner Meinung nach	à mon avis	en mi opinión	secondo me
+IMHO	in my humble opinion	依我拙見|個人淺見	私見ですが
+FWIW	for what it's worth	僅供參考	参考になるかわかりませんが
+TBH	to be honest	老實說|講真	正直に言うと|ぶっちゃけ	솔직히 말하면	ehrlich gesagt	à vrai dire	para ser sincero	a dire il vero
+NGL	not gonna lie	說真的|不瞞你說	正直なところ
+IDK	I don't know	我不知道|我唔知	わからない|知らない	모르겠어요	ich weiß nicht	je ne sais pas	no sé	non lo so
+IDC	I don't care	我不在乎|我唔理	気にしない
+IKR	I know, right?	就是嘛|咪就係	だよね|それな
+NBD	no big deal	沒甚麼大不了|小事一樁	大したことない
+BFF	best friends forever	永遠的好朋友	ずっと親友
+ROFL	rolling on the floor laughing	笑到碌地	笑い転げる
+OMG	oh my God	天啊|我的天	なんてこと|マジか
+SMH	shaking my head	搖頭	首を横に振る
+FOMO	fear of missing out	錯失恐懼|怕錯過	取り残される不安
+IRL	in real life	現實生活中	現実では
+msg	message	訊息|消息	メッセージ	메시지	Nachricht	message	mensaje	messaggio
+txt	text message	短訊|簡訊	ショートメッセージ
+ppl	people	人們|大家	人々
+bcz|bcuz	because	因為	なぜなら
+# 工作、辦公及文件
+WFH	work from home	在家工作|居家辦公	在宅勤務|在宅ワーク	재택근무	Homeoffice	télétravail	trabajo desde casa	lavoro da casa
+WFO	work from the office	回辦公室工作|返公司	オフィス勤務|出社
+OOO	out of office	不在辦公室|外出	不在|外出中	부재중	außer Haus	absent du bureau	fuera de la oficina	fuori ufficio
+mtg	meeting	會議|開會	会議|打ち合わせ	회의	Besprechung	réunion	reunión	riunione
+appt	appointment	預約|約會	予約|アポイント
+dept	department	部門	部署
+mgr	manager	經理	マネージャー
+asst	assistant	助理	アシスタント
+CEO	chief executive officer	行政總裁|執行長	最高経営責任者
+CFO	chief financial officer	財務總監|財務長	最高財務責任者
+CTO	chief technology officer	技術總監|技術長	最高技術責任者
+COO	chief operating officer	營運總監|營運長	最高執行責任者
+BCC	blind carbon copy	密件副本|密送	ブラインドカーボンコピー
+fwd	forward	轉寄|轉發	転送
+ATTN	attention	收件人|經辦人	宛先|担当者
+WIP	work in progress	進行中|未完成	作業中|進行中
+NDA	non-disclosure agreement	保密協議	秘密保持契約
+MOU	memorandum of understanding	諒解備忘錄	覚書
+SOP	standard operating procedure	標準作業程序	標準作業手順
+RFP	request for proposal	徵求建議書	提案依頼書
+RFQ	request for quotation	報價邀請|詢價	見積依頼
+KPI	key performance indicator	關鍵績效指標	重要業績評価指標
+OKR	objectives and key results	目標與關鍵成果	目標と主要な成果
+ROI	return on investment	投資回報率|投資報酬率	投資利益率
+YTD	year to date	年初至今	年初来
+YOY	year over year	按年比較|同比	前年同期比
+QOQ	quarter over quarter	按季比較	前四半期比
+FAQ	frequently asked questions	常見問題	よくある質問	자주 묻는 질문	häufig gestellte Fragen	questions fréquentes	preguntas frecuentes	domande frequenti
+EOM	end of month	月底|月末	月末
+# 軟件開發及協作
+PRD	product requirements document	產品需求文件	製品要求仕様書
+UAT	user acceptance testing	用戶驗收測試|使用者驗收測試	ユーザー受入テスト
+SLA	service level agreement	服務水平協議	サービスレベル合意書
+SaaS	software as a service	軟件即服務	サービスとしてのソフトウェア
+API	application programming interface	應用程式介面	アプリケーションプログラミングインターフェース
+SDK	software development kit	軟件開發套件	ソフトウェア開発キット
+GUI	graphical user interface	圖形使用者介面	グラフィカルユーザーインターフェース
+CLI	command-line interface	命令列介面	コマンドラインインターフェース
+URL	uniform resource locator	網址	ユニフォームリソースロケータ
+DNS	domain name system	域名系統	ドメインネームシステム
+VPN	virtual private network	虛擬私人網絡	仮想プライベートネットワーク
+OTP	one-time password	一次性密碼	ワンタイムパスワード
+MFA	multi-factor authentication	多重身份驗證	多要素認証
+SSO	single sign-on	單一登入	シングルサインオン
+DBMS	database management system	資料庫管理系統	データベース管理システム
+CMS	content management system	內容管理系統	コンテンツ管理システム
+SQL	Structured Query Language	結構化查詢語言	構造化照会言語
+CSV	comma-separated values	逗號分隔值	カンマ区切り値
+PDF	Portable Document Format	可攜式文件格式	ポータブルドキュメントフォーマット
+# 收件、付款、物流和活動
+RRP	recommended retail price	建議零售價	希望小売価格
+MSRP	manufacturer's suggested retail price	廠商建議零售價	メーカー希望小売価格
+VAT	value added tax	增值稅	付加価値税
+GST	goods and services tax	商品及服務稅	物品サービス税
+FOC	free of charge	免費	無料
+VIP	very important person	貴賓	要人
+TOS	terms of service	服務條款	利用規約
+DOB	date of birth	出生日期	生年月日
+addr	address	地址	住所
+VOD	video on demand	隨選視訊	ビデオオンデマンド
+HDMI	High-Definition Multimedia Interface	高清多媒體介面	高精細マルチメディアインターフェース
+# 其他日常書寫
+DIY	do it yourself	自己動手	自分で作る
+OOTD	outfit of the day	今日穿搭	今日のコーデ
+NSFW	not safe for work	不宜在工作場所閱覽	職場での閲覧注意
+IMY	I miss you	我想你|掛住你	会いたい
+ILY	I love you	我愛你	愛してる
+HBU	how about you?	你呢	あなたはどう
+WBU	what about you?	那你呢	そちらはどう
+WYD	what are you doing?	你在做甚麼|做緊咩	何してる
+IYKYK	if you know, you know	懂的都懂	わかる人にはわかる
+YMMV	your mileage may vary	因人而異	人によって異なります
+LOL	laughing out loud	哈哈|笑死	笑った|爆笑
+AFAIR	as far as I remember	據我記憶	私の記憶では
+OTOH	on the other hand	另一方面	その一方で
+IOW	in other words	換句話說	言い換えれば
+FYR	for your reference	供你參考	ご参照ください
+NRN	no reply necessary	無需回覆	返信不要
+TYT	take your time	慢慢來	ごゆっくり
+FTFY	fixed that for you	替你改好了	直しておいたよ
+YOLO	you only live once	人生只有一次	人生は一度きり
+TYVM	thank you very much	非常感謝	どうもありがとうございます
+# 常用訊息及日常縮寫
+GWS	get well soon	早日康復	お大事に
+HTH	hope this helps	希望有幫助	お役に立てれば幸いです
+BAU	business as usual	照常營業	通常通り営業
+JIC	just in case	以防萬一	念のため
+QTY	quantity	數量	数量
+abbr	abbreviation	縮寫	略語
+refno	reference number	參考編號	照会番号
+invno	invoice number	發票號碼	請求書番号
+EFT	electronic funds transfer	電子轉賬	電子送金
+CAGR	compound annual growth rate	複合年增長率	年平均成長率
