@@ -1,0 +1,113 @@
+規則：拼句：拼句的每一段可以是中文的字詞、英文字或者日文的詞，一串字母打出中英日夾雜的一句（`hiofhellokonnichiha` 出「我你helloこんにちは」）
+規則：逐段揀：打碼期間按 Tab，輸入碼換成拼出來的句子，焦點在第一段；選單是這一段的字母的候選，高亮在它現在的寫法
+規則：逐段揀：揀一個（數字鍵、空格、滑鼠）換掉焦點那一段，焦點去下一段；揀完最後一段整句上屏。揀了短過這一段的字，剩下的字母和後面的重新拼
+規則：逐段揀：Tab 去下一段、Shift+Tab 回上一段，經過的段照現在的寫法；Shift+→、Shift+← 把焦點那一段加長、縮短一個字母，後面的重新拼
+規則：逐段揀：Return 整句照現在的樣子上屏；Esc 或 ⌫ 回到字母；打字母就繼續打，已揀的段留着
+設定：primary=quick
+
+【中英日一口氣打】
+打 hiofhellokonnichiha
+見到 我你helloこんにちは
+
+【Tab：焦點在第一段，選單是它的候選，高亮在它現在的寫法】
+打 hiofhellokonnichiha
+按 Tab
+輸入碼 我你helloこんにちは
+焦點 我
+見到 的 我 得
+高亮 2
+沒有上屏
+
+【揀一個換掉這一段，焦點去下一段】
+打 hiofhellokonnichiha
+按 Tab
+揀 1
+沒有上屏
+輸入碼 的你helloこんにちは
+焦點 你
+
+【空格揀高亮的一個；揀完最後一段整句上屏】
+打 hiofhellokonnichiha
+按 Tab
+按 空格 空格
+焦點 hello
+按 空格
+焦點 こんにちは
+按 空格
+上屏 我你helloこんにちは
+
+【Tab 去下一段、Shift+Tab 回上一段，寫法不變】
+打 hiofhellokonnichiha
+按 Tab
+揀 1
+焦點 你
+按 Tab
+焦點 hello
+按 Shift+Tab
+焦點 你
+按 Shift+Tab
+焦點 的
+輸入碼 的你helloこんにちは
+
+【Return 整句照現在的樣子上屏】
+打 hiofhellokonnichiha
+按 Tab
+揀 3
+按 Return
+上屏 得你helloこんにちは
+
+【Esc 回到字母】
+打 hiofhellokonnichiha
+按 Tab
+揀 1
+按 Esc
+輸入碼 我你helloこんにちは
+字母 hiofhellokonnichiha
+見到 我你helloこんにちは
+
+【⌫ 回到字母，不刪字母】
+打 hiofhellokonnichiha
+按 Tab
+按 ⌫
+輸入碼 我你helloこんにちは
+字母 hiofhellokonnichiha
+
+【打字母就繼續打，已揀的段留着】
+打 hiofhellokonnichiha
+按 Tab
+揀 1
+打 x
+輸入碼 的ofhellokonnichihax
+
+【Shift+→ 加長焦點那一段，後面的重新拼】
+打 hiof
+按 Tab
+焦點 我
+按 Shift+→
+焦點 我人
+輸入碼 我人火
+
+【Shift+← 縮短焦點那一段，後面的重新拼；再加長就回復】
+打 hiofhellokonnichiha
+按 Tab Tab Tab
+焦點 hello
+按 Shift+←
+輸入碼 我你hello人こんにちは
+按 Shift+→
+輸入碼 我你helloこんにちは
+
+【揀短過這一段的字：剩下的字母和後面的重新拼】
+打 hiof
+按 Tab
+按 Shift+→
+選單有 我人 我
+揀 4
+輸入碼 我你
+焦點 你
+
+【滑鼠點也是揀這一段】
+打 hiofhellokonnichiha
+按 Tab
+點 1
+輸入碼 的你helloこんにちは
+焦點 你

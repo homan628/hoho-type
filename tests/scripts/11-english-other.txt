@@ -1,0 +1,101 @@
+規則：英文：其他：Return 任何時候都是上屏你打的字母
+規則：英文：其他：用 Return 上屏過幾次的字會記成你自己的詞
+規則：英文：其他：長篇英文可以開 Caps Lock 直接打，不出選單
+規則：英文：其他：設定 backspace_takes_back 打開時，剛上屏之後按 ⌫ 收回，自動加的空格和大楷一併收回
+設定：primary=quick
+
+【Return 任何時候都是上屏你打的字母，前後不加空格】
+上文 我
+打 hi
+按 Return
+上屏 hi
+打 neihou
+按 Return
+上屏 neihou
+文字 我hineihou
+
+【揀了一部份之後按 Return：已揀的字加餘下的字母】
+打 hivd
+揀 3
+輸入碼 我好
+字母 vd
+按 Return
+上屏 我vd
+
+【用 Return 上屏過三次的字母，記成你自己的詞】
+上文 我
+打 of
+見到 你 係
+按 Return
+打 of
+按 Return
+# 兩次：未記
+上文 我
+打 of
+見到 你 係
+選單沒有 of
+按 Return
+# 第三次之後
+上文 我
+打 of
+見到 of 你 係
+
+【用 Shift 打的名字，上屏三次之後打小寫也出】
+上文 我
+重複 3 次
+  打 Ngo
+  按 空格
+上文 我
+打 ngo
+見到 Ngo 我
+
+【長篇英文開 Caps Lock 直接打】
+按 CapsLock
+打 hello
+按 空格
+打 world
+文字 HELLO␣WORLD
+沒有選單
+
+【按 ⌫ 收回時，自動加的空格一併收回】
+設定 backspace_takes_back=true
+上文 我
+打 hello
+按 空格
+打 thanks
+按 空格
+文字 我hello␣thanks␣
+按 ⌫
+# thanks 前面的空格是打 t 時由文字搬過來的，和 thanks 一起收回；再上屏時照樣跟着字
+文字 我hello
+輸入碼 thanks
+按 空格
+文字 我hello␣thanks␣
+
+【shown：按 ⌫ 收回時，自動加的空格一併收回】
+設定 backspace_takes_back=true english_space=shown
+上文 我
+打 hello
+按 空格
+打 thanks
+按 空格
+文字 我hello␣thanks
+按 ⌫
+文字 我hello
+輸入碼 thanks
+按 空格
+文字 我hello␣thanks
+
+【按 ⌫ 收回時，句首的大楷一併收回】
+設定 backspace_takes_back=true
+上文 Done.␣
+打 hello
+按 空格
+文字 Done.␣Hello␣
+按 ⌫
+文字 Done.␣
+輸入碼 Hello
+字母 hello
+見到 Hello hello
+揀 2
+文字 Done.␣hello␣

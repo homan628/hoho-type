@@ -1,0 +1,18 @@
+# 編譯產物
+target/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# 只在本機的私人資料（匯入的學習記錄、對照結果）
+local/
+
+.DS_Store
+__pycache__/
+*.pyc
+
+# 資料：下載的原始檔和產生出來的表、字典
+data/raw/
+data/tsv/
+data/dict/

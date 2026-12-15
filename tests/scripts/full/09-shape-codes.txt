@@ -1,0 +1,80 @@
+規則：一串字母怎樣讀：速成、倉頡的詞用每個字的哪一個倉頡碼都打得出（真字典）
+字典：完整
+設定：primary=quick
+
+# Cangjie5 的表把一個字的幾個碼按字母排，第一個不一定是香港人打的三代碼：
+# 開是 anmjj、anmkj、anmt，香港打 anmt，速成 at。
+
+【開心：開打 at（anmt），開心排在關心之前】
+上文 我
+打 atp
+見到 開心 關心
+按 空格
+上屏 開心
+
+【開的其他碼也打得出開心】
+上文 我
+打 ajp
+選單有 開心
+
+【開始、說話、於是、終於、負責、冬天、號碼：第一個字打它的三代碼】
+上文 我
+打 atvr
+見到 開始
+按 Esc
+打 yuyr
+見到 說話
+按 Esc
+打 yyao
+見到 於是
+按 Esc
+打 vyyy
+見到 終於
+按 Esc
+打 ncqc
+見到 負責
+按 Esc
+打 hymk
+見到 冬天
+按 Esc
+打 rumf
+見到 號碼
+
+【倉頡：起來打 gosudoo，開心打 anmtp，電話打 mbwuyrhjr】
+設定 primary=cangjie
+上文 我
+打 gosudoo
+見到 起來
+按 Esc
+打 anmtp
+見到 開心
+按 Esc
+打 mbwuyrhjr
+見到 電話
+按 Esc
+打 mblwuyrhjr
+見到 電話
+
+# Cangjie5 的表為同碼的字另編 x 開頭的碼，用來揀字：同碼的第 n 個字前面加 n−1 個 x，
+# 超過五個字母的截去尾部。說和説同是 yrcru，說另有 xyrcr；𭥗是 aa 的第三個字，另有 xxaa。
+# 這些不是字的碼，由它取首尾得出的速成碼（說的 xr）也不是。選單本來就列出同碼的字。
+
+【速成：說、稅、閱不在 xr；說仍在它自己的 yu（yrcru）】
+上文 我
+打 xr
+選單沒有 說 稅 閱
+按 Esc
+打 yu
+選單有 說
+
+【倉頡：揀字用的 x 碼打不出字】
+設定 primary=cangjie
+上文 我
+打 xyrcr
+選單沒有 說
+按 Esc
+打 xxaa
+選單沒有 𭥗
+按 Esc
+打 yrcru
+選單有 說

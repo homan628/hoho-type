@@ -1,0 +1,265 @@
+規則：多語翻譯在啟用的語言之間查找，保留原文、手動查詢、翻譯來源及完整碼的選字偏好。
+字典：完整
+設定：primary=quick english_space=off extra_languages=["ko","de","fr","es","it"]
+
+【cliche 保留原有中日文，也能查韓文與歐洲語言】
+上文 我
+打 cliche
+見到 cliche cliché 老套 決まり文句 클리셰 Klischee
+第5位來源 韓譯
+第6位來源 德譯
+選單有 老套
+選單有 陳腔濫調
+選單有 決まり文句
+選單有 클리셰
+選單有 Klischee
+選單有 cliché
+選單有 lugar␣común
+選單有 luogo␣comune
+只有一個 cliché
+只有一個 클리셰
+
+【韓文向其他語言翻譯】
+打 keullisye
+見到 클리셰
+按 Control+t
+選單有 陳腔濫調
+選單有 cliché
+選單有 決まり文句
+選單有 Klischee
+按 Esc
+見到 클리셰
+按 Esc
+打 annyeonghaseyo
+選單有 안녕하세요
+選單有 你好
+選單有 hello
+選單有 こんにちは
+
+【中英日文及法文都可查韓文】
+打 neihou
+選單有 你好
+選單有 안녕하세요
+按 Esc
+打 input
+選單有 입력
+按 Esc
+打 nihongo
+選單有 日本語
+選單有 일본어
+按 Esc
+打 bonjour
+選單有 bonjour
+選單有 你好
+選單有 안녕하세요
+
+【歐洲語言從重音原文反查】
+打 strasse
+選單有 Straße
+選單有 街道
+按 Esc
+打 manana
+選單有 mañana
+選單有 明天
+按 Esc
+打 citta
+選單有 città
+選單有 城市
+按 Esc
+打 francais
+選單有 français
+選單有 法文
+
+【按需翻譯不啟用關閉的外語】
+設定 translation=manual extra_languages=["ko","fr"]
+上文 我
+打 cliche
+選單沒有 클리셰
+按 Control+t
+選單有 老套
+選單有 決まり文句
+選單有 클리셰
+選單有 cliché
+選單沒有 Klischee
+按 Esc
+選單沒有 클리셰
+按 Esc
+設定 translation=off
+打 bonjour
+選單沒有 안녕하세요
+選單沒有 你好
+
+【已有的翻譯跟隨原本語言開關】
+設定 extra_languages=["ko"] translation=follow
+打 neihou
+選單有 안녕하세요
+選單沒有 bonjour
+按 Esc
+設定 extra_languages=[]
+打 neihou
+選單沒有 안녕하세요
+選單有 こんにちは
+按 Esc
+設定 extra_languages=["ko"] readings.japanese=false
+打 keullisye
+選單有 陳腔濫調
+選單沒有 決まり文句
+
+【手動模式下即使是已選譯詞也不自動顯示】
+設定 extra_languages=["ko"] translation=follow
+上文 我
+打 cliche
+第4位 클리셰
+揀 4
+上屏 클리셰
+重開
+上文 我
+打 cliche
+見到 클리셰
+第1位來源 韓譯
+按 Esc
+設定 extra_languages=[]
+重開
+打 cliche
+選單沒有 클리셰
+按 Esc
+設定 extra_languages=["ko"] translation=manual
+打 cliche
+選單沒有 클리셰
+按 Control+t
+選單有 클리셰
+
+【不從已關閉的語言重建學習詞】
+設定 extra_languages=["fr"] translation=follow
+打 bonjour
+第2位 你好
+揀 2
+重開
+設定 extra_languages=[]
+打 bonjour
+選單沒有 你好
+
+【翻譯可以跟隨字形或手動選擇目標】
+設定 extra_languages=["de"] translation=follow script=simplified
+打 strasse
+選單有 街道
+按 Esc
+設定 extra_languages=["ko"] translation=follow
+打 keullisye
+選單有 陈腔滥调
+按 Esc
+設定 translation=english
+打 neihou
+選單有 hello
+選單沒有 안녕하세요
+選單沒有 こんにちは
+
+【香港口語的工作和生活詞句只補缺少的翻譯】
+設定 extra_languages=[]
+打 ylicfj
+見到 新資料
+選單有 new␣data
+選單有 新しいデータ
+按 Esc
+打 hionaovkmoe
+見到 我今日食左飯
+選單有 I␣ate␣today
+選單有 今日はご飯を食べた
+按 空格
+新輸入框
+打 onaovkmoe
+見到 今日食左飯
+選單有 ate␣today
+選單有 今日ご飯を食べた
+按 Esc
+打 onaovrmoe
+見到 今日食咗飯
+按 Control+t
+選單有 ate␣today
+選單有 今日ご飯を食べた
+按 Esc Esc
+設定 extra_languages=["ko","fr"]
+打 hionaovrmoe
+見到 我今日食咗飯
+選單有 오늘␣밥을␣먹었어요
+選單有 J’ai␣mangé␣aujourd’hui
+
+【保留既有單字、原譯次序及日文活用】
+設定 extra_languages=[]
+打 hi
+見到 我 的
+按 Esc
+上文 我
+打 cliche
+見到 cliche 老套 cliches 陳腔濫調 俗套 決まり文句 常套句
+按 Esc
+打 neihou
+見到 你好 您好
+選單有 hello Hi こんにちは
+按 Esc
+設定 extra_languages=["ko","fr"]
+打 taberu
+見到 食べる たべる 食べます 食べた 食べて 食べない
+
+【英文詞典原本沒有的英譯中，學習後仍遵守英譯中開關】
+設定 extra_languages=[]
+上文 我
+打 kimchi
+第3位 泡菜
+揀 3
+上屏 泡菜
+重開
+設定 readings.en2zh=false
+上文 我
+打 kimchi
+選單沒有 泡菜
+按 Esc
+設定 readings.en2zh=true
+上文 我
+打 kimchi
+見到 泡菜
+
+【按需翻譯按原詞獨立學習，重開後不改一般選單】
+設定 translation=manual extra_languages=[]
+上文 我
+打 input
+按 Control+t
+見到 輸入 入力
+揀 2
+上屏 入力
+重複 5 次
+  打 input
+  按 Control+t
+  見到 入力 輸入
+  按 空格
+  上屏 入力
+重開
+上文 我
+打 input
+見到 input
+選單沒有 輸入 入力
+按 Control+t
+見到 入力 輸入
+按 Esc
+見到 input
+選單沒有 輸入 入力
+
+【只打速成時保留候選及同音搜尋，回到混合輸入才查翻譯】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+按 左Shift
+模式 速成
+打 hi
+見到 我 的
+按 Control+t
+見到 我 的
+第1位來源 速成
+選單沒有 I me 저 ich je yo io
+按 Esc
+打 nw
+按 Shift+空格
+見到 塵
+按 Esc Esc 左Shift
+模式 中文
+打 hi
+按 Control+t
+見到 I me

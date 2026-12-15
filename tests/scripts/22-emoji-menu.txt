@@ -1,0 +1,76 @@
+規則：一串字母怎樣讀：打 emoji 出 emoji 的選單：先是你揀過的 emoji，揀得多的先；然後是常用的 emoji，再後是其他 emoji
+規則：一串字母怎樣讀：Return 照樣上屏字母 emoji；英文字 emoji 在第二頁的開頭，你揀它多少次都留在那裏
+規則：一串字母怎樣讀：emoji 的選單和其他候選一樣學習；關掉 emoji 的讀法、按着 Shift 打時沒有這個選單
+設定：primary=quick
+
+【打 emoji 出 emoji 的選單】
+上文 我
+打 emoji
+見到 😂 ❤️ 🤣 👍 😭 🙏 😘 🥰 😍
+頁 1/2
+按 空格
+上屏 😂
+文字 我😂
+
+【第二頁的開頭是英文字 emoji】
+上文 我
+打 emoji
+按 ]
+見到 emoji 😊 🎉 💖 👋 🙂
+揀 1
+上屏 emoji␣
+
+【Return 上屏字母】
+上文 我
+打 emoji
+按 Return
+上屏 emoji
+
+【揀過的 emoji 排最前，揀得多的先】
+打 emoji
+揀 3
+上屏 🤣
+打 emoji
+見到 🤣 😂 ❤️ 👍
+揀 3
+上屏 ❤️
+# 各揀了一次：照原來的次序
+打 emoji
+見到 ❤️ 🤣 😂 👍
+揀 2
+上屏 🤣
+打 emoji
+見到 🤣 ❤️ 😂 👍
+
+【揀英文字 emoji 不會把它排到前面】
+重複 3 次
+  打 emoji
+  按 ]
+  揀 1
+打 emoji
+見到 😂 ❤️ 🤣
+按 ]
+見到 emoji
+
+【重開之後仍然記得】
+打 emoji
+揀 4
+重開
+打 emoji
+見到 👍 😂 ❤️
+
+【關掉 emoji 的讀法：沒有這個選單】
+設定 readings.emoji=false
+上文 我
+打 emoji
+見到 emoji
+選單沒有 😂
+
+【按着 Shift 打 Emoji：只出英文】
+打 Emoji
+見到 Emoji
+選單沒有 😂
+
+【打 emo 不出這個選單】
+打 emo
+選單沒有 😂

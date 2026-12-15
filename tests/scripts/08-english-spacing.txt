@@ -1,0 +1,803 @@
+規則：英文：空格：兩個英文字之間自動有空格，用空格、數字鍵或滑鼠上屏的英文字都一樣
+規則：英文：空格：Return 上屏打了的字母本身，後面不加空格，接着的字前面也不加（網址列打 x 按 Return 是 x）
+規則：英文：空格：預設（auto）上屏英文字時，空格和字一起上屏，是真的文字
+規則：英文：空格：接着打標點（. , ? ! : ; ) ] } 和全形標點）或按 Return：先刪掉那個空格；接着打數字：空格留着
+規則：英文：空格：接着打字母：那個空格由文字搬到輸入碼的開頭，以底線顯示；上屏英文字或 emoji 時空格跟着上屏，上屏中文、日文或標點時不要空格
+規則：英文：空格：搬到輸入碼之後和 shown 一樣：字母刪光回到底線的空格，Esc 連空格一起清除
+規則：英文：空格：自己再按空格不會變成兩個，空格算是自己打的，之後不會刪；按 ⌫ 照平時刪掉那個空格
+規則：英文：空格：游標移開、按了其他鍵、換了輸入框或模式：不再理會那個空格
+規則：英文：空格：app 不告訴前面的文字時，空格到打下一個英文字時才加
+規則：英文：空格：app 先處理交給它的鍵、後改文字時（Chrome 自己的輸入框，例如網址列）也一樣：英文字後面不上屏空格，所以按 Return 不會帶着空格
+規則：英文：空格：設定 browser_space_later=false：Chrome 等瀏覽器也照 english_space 即時加空格
+規則：英文：空格：設定 chinese_english_space=true：中文或日文和英文字之間也有空格（我␣hello␣我）；中文標點和其他標點前後照舊不加；用 Return 上屏的字母前面不加
+規則：英文：空格：設定 english_space 可以改成 shown（先以輸入碼顯示，打下一個英文字才上屏）、delayed（打下一個英文字時才加）或 off（不加）
+
+【預設是 auto】
+設定值 english_space=auto
+設定值 browser_space_later=true
+設定值 chinese_english_space=false
+
+【兩個英文字之間自動有空格：空格和字一起上屏】
+上文 我
+打 hello
+按 空格
+上屏 hello␣
+沒有輸入碼
+沒有選單
+文字 我hello␣
+打 thanks
+輸入碼 ␣thanks
+文字 我hello
+選單有 thanks
+按 空格
+上屏 ␣thanks␣
+文字 我hello␣thanks␣
+
+【英文字後面打第一個字母：空格同時由文字搬到輸入碼的開頭】
+上文 我
+打 hello
+按 空格
+文字 我hello␣
+打 t
+沒有上屏
+輸入碼 ␣t
+文字 我hello
+
+【用數字鍵或滑鼠上屏的英文字也一樣】
+上文 我
+打 hello
+揀 1
+文字 我hello␣
+打 thanks
+點 1
+文字 我hello␣thanks␣
+
+【Return 上屏打了的字母本身，後面不加空格】
+上文
+打 x
+按 Return
+上屏 x
+文字 x
+沒有輸入碼
+
+【Return 上屏的字後面接英文字：前面也不加空格】
+上文 我
+打 hello
+按 Return
+文字 我hello
+打 thanks
+輸入碼 thanks
+按 空格
+文字 我hellothanks␣
+
+【網址：每段打完按 Return，不會多出空格】
+上文
+打 github
+按 Return
+按 .
+打 com
+按 Return
+文字 github.com
+按 Return
+文字 github.com⏎
+
+【英文字後面接中文：空格刪掉】
+上文 我
+打 hello
+按 空格
+打 ngo
+輸入碼 ␣我
+字母 ngo
+文字 我hello
+按 空格
+上屏 我
+文字 我hello我
+沒有輸入碼
+
+【英文字後面用速成打中文詞：不要空格】
+上文 我
+打 hello
+按 空格
+打 hion
+輸入碼 ␣我們
+字母 hion
+見到 我們
+按 空格
+上屏 我們
+文字 我hello我們
+
+【英文字後面用粵拼打中文詞：不要空格】
+上文 我
+打 hello
+按 空格
+打 ngomun
+輸入碼 ␣我們
+字母 ngomun
+見到 我們
+按 空格
+上屏 我們
+文字 我hello我們
+
+【英文字後面打日文：不要空格】
+上文 我
+打 hello
+按 空格
+打 nihongo
+輸入碼 ␣日本語
+字母 nihongo
+選單有 日本語
+點 1
+上屏 日本語
+文字 我hello日本語
+
+【英文字後面用數字鍵揀中文：不要空格】
+上文 我
+打 hello
+按 空格
+打 hion
+揀 1
+上屏 我們
+文字 我hello我們
+
+【英文字後面接英文字：空格跟着上屏】
+上文 我
+打 hello
+按 空格
+打 world
+輸入碼 ␣world
+按 空格
+上屏 ␣world␣
+文字 我hello␣world␣
+打 thanks
+揀 1
+文字 我hello␣world␣thanks␣
+
+【中文後面接英文字：前面不加空格】
+上文 我
+打 ngo
+按 空格
+打 hello
+按 空格
+文字 我我hello␣
+
+【英文字後面接標點：空格刪掉】
+上文 我
+打 hello
+按 空格
+按 .
+上屏 .
+文字 我hello.
+沒有輸入碼
+
+【按着 Shift 打的標點也一樣】
+上文 我
+打 hello
+按 空格
+按 Shift+?
+文字 我hello?
+打 ok
+按 空格 Shift+!
+文字 我hello?ok!
+按 空格
+打 see
+按 空格 Shift+:
+文字 我hello?ok!␣see:
+
+【逗號、分號、右括號】
+上文 我
+打 hello
+按 空格 ,
+文字 我hello,
+按 空格
+打 thanks
+按 空格 ;
+文字 我hello,␣thanks;
+按 空格
+打 hello
+按 空格 )
+文字 我hello,␣thanks;␣hello)
+
+【全形標點也一樣】
+設定 punctuation=full
+上文 我
+打 hello
+按 空格 ,
+文字 我hello，
+
+【左括號、連字號之前：空格留着】
+上文 我
+打 hello
+按 空格 (
+文字 我hello␣(
+
+【英文字後面打字母再接標點：英文字連空格上屏】
+上文 我
+打 hello
+按 空格
+打 thanks
+按 .
+上屏 ␣thanks.
+文字 我hello␣thanks.
+沒有輸入碼
+
+【英文字後面打中文再接標點：不要空格】
+上文 我
+打 hello
+按 空格
+打 ngo
+按 .
+上屏 我.
+文字 我hello我.
+
+【英文字後面接數字：空格留着】
+上文 我
+打 hello
+按 空格
+按 3
+文字 我hello␣3
+
+【英文字後面接 emoji：空格留着】
+上文 我
+打 thanks
+按 空格
+打 heart
+輸入碼 ␣heart
+文字 我thanks
+選單有 ❤️
+點 3
+上屏 ␣❤️
+文字 我thanks␣❤️
+
+【句尾按 Return：空格刪掉，Return 交給 app】
+上文 我
+打 hello
+按 空格
+按 Return
+文字 我hello⏎
+沒有輸入碼
+
+【自己再按空格，不會變成兩個】
+上文 我
+打 hello
+按 空格
+按 空格
+沒有上屏
+文字 我hello␣
+打 thanks
+按 空格
+文字 我hello␣thanks␣
+
+【自己按了空格之後，空格算是自己打的：接中文也不刪】
+上文 我
+打 hello
+按 空格 空格
+打 ngo
+按 空格
+文字 我hello␣我
+
+【再按多一下空格：照平時加空格】
+上文 我
+打 hello
+按 空格 空格 空格
+文字 我hello␣␣
+
+【按 ⌫：照平時刪掉空格，再按刪字】
+上文 我
+打 hello
+按 空格
+按 ⌫
+文字 我hello
+沒有輸入碼
+沒有選單
+按 ⌫
+文字 我hell
+
+【打了字母再刪光：回到底線的空格，接着照樣】
+上文 我
+打 hello
+按 空格
+打 t
+按 ⌫
+輸入碼 ␣
+文字 我hello
+沒有選單
+按 .
+文字 我hello.
+
+【打了字母再刪光，再打英文字：空格跟着上屏】
+上文 我
+打 hello
+按 空格
+打 t
+按 ⌫
+打 thanks
+輸入碼 ␣thanks
+按 空格
+文字 我hello␣thanks␣
+
+【打了字母再刪光，再按 ⌫：空格消失，再按照平時刪字】
+上文 我
+打 hello
+按 空格
+打 t
+按 ⌫ ⌫
+沒有輸入碼
+文字 我hello
+按 ⌫
+文字 我hell
+
+【打了字母按 Esc：輸入碼連空格一起清除】
+上文 我
+打 hello
+按 空格
+打 ngo
+按 Esc
+沒有輸入碼
+文字 我hello
+按 .
+文字 我hello.
+
+【按了其他鍵之後：不再理會空格】
+上文 我
+打 hello
+按 空格
+按 →
+按 .
+文字 我hello␣.
+
+【按了輸入法不處理的鍵之後：不再理會空格】
+上文 我
+打 hello
+按 空格
+按 F5
+按 .
+文字 我hello␣.
+
+【上屏之後游標移到別處：不再理會空格】
+上文 我
+打 hello
+按 空格
+上文 另一段␣
+按 .
+文字 另一段␣.
+
+【換了輸入框：不再理會空格】
+上文 我
+打 hello
+按 空格
+離開輸入框
+沒有上屏
+文字 我hello␣
+
+【空格算在游標前的文字裏：前面兩個英文字，接着的英文字排第一】
+上文 我
+打 it
+按 空格
+打 is
+按 空格
+文字 我it␣is␣
+打 is
+見到 is
+
+【app 不告訴前面的文字：空格到打下一個英文字時才加】
+上文 不提供
+打 hello
+按 空格
+上屏 hello
+打 thanks
+按 空格
+上屏 ␣thanks
+打 ngo
+按 空格
+上屏 我
+文字 hello␣thanks我
+
+【app 先處理按鍵（Chrome 網址列）：英文字後面不上屏空格，空格到打下一個英文字時才加】
+app 先處理按鍵
+上文 我
+打 hello
+按 空格
+上屏 hello
+沒有輸入碼
+文字 我hello
+打 thanks
+輸入碼 thanks
+按 空格
+上屏 ␣thanks
+文字 我hello␣thanks
+打 ngo
+按 空格
+上屏 我
+文字 我hello␣thanks我
+
+【app 先處理按鍵：數字鍵和滑鼠上屏的英文字也一樣，接着按 Return 不會帶着空格】
+app 先處理按鍵
+上文 我
+打 hello
+揀 1
+文字 我hello
+按 Return
+文字 我hello⏎
+上文 我
+打 hello
+點 1
+文字 我hello
+按 .
+文字 我hello.
+
+【換了輸入框，回到平時：空格和字一起上屏】
+app 先處理按鍵
+新輸入框
+上文 我
+打 hello
+按 空格
+文字 我hello␣
+
+【設定打開剛上屏後按 ⌫ 收回：英文字連空格一起收回】
+設定 backspace_takes_back=true
+上文 我
+打 hello
+按 空格
+文字 我hello␣
+按 ⌫
+文字 我
+輸入碼 hello
+
+# 以下是 english_space=shown：空格先以輸入碼顯示，打下一個英文字才上屏。
+
+【shown：上屏一個英文字之後，空格即時看得到，但未上屏】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+上屏 hello
+輸入碼 ␣
+沒有選單
+文字 我hello
+打 thanks
+輸入碼 ␣thanks
+選單有 thanks
+按 空格
+上屏 ␣thanks
+文字 我hello␣thanks
+輸入碼 ␣
+
+【shown：用數字鍵上屏的英文字也一樣】
+設定 english_space=shown
+上文 我
+打 hello
+揀 1
+輸入碼 ␣
+打 thanks
+揀 1
+文字 我hello␣thanks
+
+【shown：Return 上屏的字後面沒有待定的空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 Return
+沒有輸入碼
+文字 我hello
+
+【shown：點選上屏的英文字也一樣】
+設定 english_space=shown
+上文 我
+打 hello
+點 1
+輸入碼 ␣
+
+【shown：三個英文字】
+設定 english_space=shown
+上文 我
+打 thank
+按 空格
+打 you
+按 空格
+打 hello
+按 空格
+文字 我thank␣you␣hello
+
+【shown：英文字後面接中文，不會多出空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+打 ngo
+輸入碼 ␣我
+字母 ngo
+按 空格
+文字 我hello我
+沒有輸入碼
+
+【shown：中文後面接英文字，不會多出空格】
+設定 english_space=shown
+上文 我
+打 ngo
+按 空格
+沒有輸入碼
+打 hello
+按 空格
+文字 我我hello
+
+【shown：英文字後面接標點，不會多出空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 .
+文字 我hello.
+沒有輸入碼
+
+【shown：英文字後面打字母再接標點：英文字連空格上屏】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+打 world
+按 .
+文字 我hello␣world.
+沒有輸入碼
+
+【shown：句尾不會多出空格：離開輸入框時丟掉待定的空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+文字 我hello
+離開輸入框
+沒有上屏
+文字 我hello
+沒有輸入碼
+
+【shown：你自己按的空格照出，不會變成兩個】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+輸入碼 ␣
+# 這一下空格是你自己打的：上屏一個空格
+按 空格
+上屏 ␣
+沒有輸入碼
+文字 我hello␣
+打 thanks
+按 空格
+文字 我hello␣thanks
+
+【shown：待定的空格時按 ⌫：空格消失，再按照平時刪字】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 ⌫
+文字 我hello
+沒有輸入碼
+按 ⌫
+文字 我hell
+
+【shown：設定打開剛上屏後按 ⌫ 收回：待定的空格時按 ⌫，收回剛才的英文字，空格一併丟掉】
+設定 english_space=shown backspace_takes_back=true
+上文 我
+打 hello
+按 空格
+按 ⌫
+文字 我
+輸入碼 hello
+
+【shown：待定的空格時按 Esc：丟掉空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 Esc
+沒有輸入碼
+文字 我hello
+
+【shown：待定的空格時按 Return：丟掉空格，Return 交給 app】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 Return
+沒有輸入碼
+文字 我hello⏎
+
+【shown：待定的空格時按方向鍵或其他鍵：丟掉空格，鍵交給 app】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 →
+沒有輸入碼
+文字 我hello
+
+【shown：待定的空格時按輸入法不處理的鍵：丟掉空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 F5
+沒有輸入碼
+文字 我hello
+
+【shown：待定的空格時按數字：空格和數字一起上屏】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+按 3
+上屏 ␣3
+文字 我hello␣3
+
+【shown：打了字母再刪光：回到待定的空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+打 t
+輸入碼 ␣t
+按 ⌫
+輸入碼 ␣
+打 thanks
+按 空格
+文字 我hello␣thanks
+
+【shown：待定的空格算在游標前的文字裏：前面兩個英文字，接着的英文字排第一】
+設定 english_space=shown
+上文 我
+打 it
+按 空格
+打 is
+按 空格
+輸入碼 ␣
+打 is
+見到 is
+
+【shown：轉模式：丟掉空格】
+設定 english_space=shown left_shift=english
+上文 我
+打 hello
+按 空格
+按 左Shift
+沒有輸入碼
+文字 我hello
+模式 英文
+
+【shown：上屏之後游標移到別處，不會補空格】
+設定 english_space=shown
+上文 我
+打 hello
+按 空格
+上文 另一段
+打 thanks
+按 空格
+文字 另一段thanks
+
+【delayed：空格到打下一個英文字時才出現】
+設定 english_space=delayed
+上文 我
+打 hello
+按 空格
+沒有輸入碼
+文字 我hello
+打 thanks
+輸入碼 thanks
+按 空格
+文字 我hello␣thanks
+打 ngo
+按 空格
+文字 我hello␣thanks我
+
+【delayed：自己按的空格不會變成兩個】
+設定 english_space=delayed
+上文 我
+打 hello
+按 空格
+按 空格
+文字 我hello␣
+打 thanks
+按 空格
+文字 我hello␣thanks
+
+【off：不自動加空格】
+設定 english_space=off
+上文 我
+打 hello
+按 空格
+沒有輸入碼
+打 thanks
+按 空格
+文字 我hellothanks
+
+【英文不自動加空格】
+設定 left_shift=english
+按 左Shift
+打 hello
+按 空格
+文字 hello␣
+
+【browser_space_later=false：瀏覽器也即時加空格】
+設定 browser_space_later=false
+app 先處理按鍵
+上文 我
+打 hello
+按 空格
+上屏 hello␣
+文字 我hello␣
+
+# 以下是 chinese_english_space=true：中文或日文和英文字之間也有空格。
+
+【中英之間：中文後面的英文字，前面加空格】
+設定 chinese_english_space=true
+上文 我
+打 hello
+按 空格
+上屏 ␣hello␣
+文字 我␣hello␣
+
+【中英之間：英文字後面的中文，空格留着】
+設定 chinese_english_space=true
+上文 我
+打 hello
+按 空格
+打 ngo
+輸入碼 ␣我
+字母 ngo
+按 空格
+上屏 ␣我
+文字 我␣hello␣我
+
+【中英之間：標點前後照舊不加空格】
+設定 chinese_english_space=true
+上文 我
+打 hello
+按 空格
+按 .
+文字 我␣hello.
+上文 我，
+打 hello
+按 空格
+文字 我，hello␣
+
+【中英之間：用 Return 上屏的字母前面不加空格】
+設定 chinese_english_space=true
+上文 我
+打 x
+按 Return
+文字 我x
+
+【中英之間：app 不告訴前面的文字時，照上一次上屏的字加空格】
+設定 chinese_english_space=true
+上文 不提供
+打 ngo
+按 空格
+上屏 我
+打 hello
+按 空格
+上屏 ␣hello
+打 ngo
+按 空格
+上屏 ␣我
+文字 我␣hello␣我
+
+【中英之間：delayed 也一樣】
+設定 chinese_english_space=true english_space=delayed
+上文 我
+打 hello
+按 空格
+文字 我␣hello
+打 ngo
+按 空格
+文字 我␣hello␣我
+
+【中英之間：shown 也一樣】
+設定 chinese_english_space=true english_space=shown
+上文 我
+打 hello
+按 空格
+文字 我␣hello
+輸入碼 ␣
+打 ngo
+按 空格
+文字 我␣hello␣我

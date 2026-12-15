@@ -1,0 +1,251 @@
+規則：按鍵：單按左 Shift、單按右 Shift 預設甚麼都不做，Shift 交給 app；設定 left_shift=english、right_shift=next 才轉
+規則：轉輸入法：英文另有 Caps Lock 和輸入法選單，日文照羅馬字在中文打
+規則：轉輸入法：單按：同一個 Shift 在 0.3 秒內放手（shift_tap_ms），中間沒有其他鍵；按着 Shift 打的字永遠不算
+規則：轉輸入法：放手後 0.15 秒才轉；這段時間內來了帶 Shift 的鍵（app 遲了交來），就不算單按，不轉
+規則：轉輸入法：按 Shift 和放手之間游標前的文字變了，或者放手後到轉之前變了（app 收了輸入法看不到的鍵），也不算單按
+設定：primary=quick
+
+【預設不轉】
+設定值 left_shift=none
+設定值 right_shift=none
+設定值 shift_tap_ms=300
+按 左Shift
+模式 中文
+按 右Shift
+模式 中文
+
+【預設：打到一半單按 Shift，輸入碼留着】
+打 hi
+按 左Shift 右Shift
+模式 中文
+輸入碼 的
+字母 hi
+選單有 的
+
+【預設：Caps Lock 仍然是英文直打】
+按 CapsLock
+模式 英文
+打 ok
+文字 OK
+按 CapsLock
+模式 中文
+
+【不轉也打得到大楷字：Shift 打的字當英文】
+上文 我
+打 The
+模式 中文
+輸入碼 The
+見到 The
+按 空格
+文字 我The␣
+
+【不轉也打得到問號：英文字之後】
+上文 我
+打 hello
+按 空格 Shift+?
+模式 中文
+文字 我hello?
+
+【不轉也打得到問號：中文之後】
+上文 我
+打 hi
+按 空格
+按 Shift+?
+模式 中文
+文字 我的?
+
+【用右 Shift 打問號也一樣】
+上文 我
+打 hello
+按 空格 右Shift+?
+模式 中文
+文字 我hello?
+
+【設定打開時，按着 Shift 打問號和大楷都不轉】
+設定 left_shift=english right_shift=next
+上文 我
+打 hello
+按 空格 右Shift+?
+模式 中文
+文字 我hello?
+打 The
+模式 中文
+輸入碼 The
+
+【設定打開時，按着 Shift 打一個大楷再放手：不轉】
+# Shift 按下到放手 0.2 秒，在單按的時限內；不轉是因為中間有鍵
+設定 left_shift=english right_shift=next
+按着Shift打 h
+模式 中文
+輸入碼 H
+按着Shift打 kg
+模式 中文
+輸入碼 HKG
+按 ⌫ ⌫
+打 g
+輸入碼 Hg
+按 Return
+文字 Hg
+按 右Shift+? 右Shift+!
+模式 中文
+文字 Hg?!
+
+【設定打開時，app 遲了交來帶 Shift 的問號：不轉】
+設定 left_shift=english right_shift=next
+上文 我
+打 hello
+按 空格
+按 遲到右Shift+?
+模式 中文
+文字 我hello?
+
+【設定打開時，app 遲了交來帶 Shift 的大楷：不轉，照打大楷】
+設定 left_shift=english right_shift=next
+上文 我
+按 遲到左Shift+T
+模式 中文
+輸入碼 T
+打 he
+輸入碼 The
+
+【設定打開時，單按之後停一停：轉】
+設定 left_shift=english
+按 左Shift
+模式 英文
+按 左Shift
+模式 中文
+
+【左右 Shift 都已啟用，按鍵切換後仍可輸入大寫字母】
+設定 left_shift=english right_shift=next
+按 左Shift
+模式 英文
+打 ok
+文字 ok
+按 右Shift
+模式 中文
+打 The
+輸入碼 The
+模式 中文
+
+【設定打開時，單按之後馬上打字母（沒有按 Shift）：照轉，字母照打】
+設定 left_shift=english
+上文 我
+按 左Shift a
+模式 英文
+文字 我a
+沒有選單
+
+【設定打開時，單按之後馬上按另一個 Shift 打大楷：照轉】
+設定 right_shift=next
+按 右Shift Shift+K
+模式 英文
+文字 K
+
+【設定打開時，按住 Shift 超過 0.3 秒不算單按】
+設定 left_shift=english
+按 長按左Shift
+模式 中文
+
+【設定打開時，只開了一邊：另一邊照樣不轉】
+設定 left_shift=english
+按 右Shift
+模式 中文
+按 左Shift
+模式 英文
+
+【同一邊 Shift 連按兩下才切換中英文】
+設定 left_shift=double_english right_shift=double_english shift_cycle=["mixed","quick","direct"]
+按 左Shift
+模式 中文
+按 左Shift
+模式 英文
+打 ok
+文字 ok
+按 右Shift
+模式 英文
+按 右Shift
+模式 中文
+按 左Shift 右Shift
+模式 中文
+
+【長按、組合鍵和普通輸入都會中斷連按】
+設定 left_shift=double_english right_shift=double_english
+按 左Shift 長按左Shift 左Shift
+模式 中文
+按 Shift+F5 左Shift
+模式 中文
+按 Shift+? 左Shift
+模式 中文
+打 hi
+按 左Shift
+模式 中文
+字母 hi
+按 Esc 左Shift
+模式 中文
+按着Shift打 hg
+按 左Shift
+模式 中文
+字母 HG
+
+【連按設定在重開後仍然生效，但第一次按鍵不保留】
+設定 left_shift=double_english right_shift=double_english
+按 右Shift
+重開
+設定值 left_shift=double_english
+設定值 right_shift=double_english
+按 右Shift
+模式 中文
+按 右Shift
+模式 英文
+
+【空白文字欄的雙按間隔以放開至再按計算】
+設定 left_shift=double_english right_shift=double_english
+按 左Shift
+過 320 毫秒
+按 左Shift
+模式 英文
+按 右Shift
+過 400 毫秒
+按 右Shift
+模式 中文
+按 右Shift
+過 401 毫秒
+按 右Shift
+模式 中文
+文字
+
+【沒有左右資料時只接受兩次相同的雙按設定】
+設定 left_shift=double_english right_shift=double_english
+按 無側Shift
+模式 中文
+按 無側Shift
+模式 英文
+按 左Shift 無側Shift
+模式 英文
+按 右Shift 左Shift
+模式 英文
+按 無側Shift 無側Shift
+模式 中文
+按 無側Shift 長按無側Shift 無側Shift
+模式 中文
+按 Shift+F5 無側Shift
+模式 中文
+設定 right_shift=none
+按 無側Shift 無側Shift
+模式 中文
+
+【左右單按皆可切換純英文，按住及組合鍵不切換】
+設定 left_shift=english right_shift=english
+按 右Shift
+模式 英文
+打 ok
+文字 ok
+沒有選單
+按 左Shift
+模式 中文
+按 長按左Shift 長按右Shift Shift+F5
+模式 中文
+按 右Shift
+模式 英文
+按 右Shift
+模式 中文

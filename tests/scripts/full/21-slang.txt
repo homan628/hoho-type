@@ -1,0 +1,73 @@
+規則：日語網絡用語保留原來的寫法，港台潮語可以按字形或讀音輸入
+字典：完整
+設定：primary=quick
+
+【保留普通語尾的首選，也能選小寫假名】
+打 yarimasu
+見到 やります
+按 Esc
+打 yarimasune
+見到 やりますね
+選單有 やりますねぇ
+按 Esc
+打 yarimasunee
+見到 やりますねえ やりますねぇ
+按 Esc
+打 yarimasunexe
+見到 やりますねぇ
+
+【日語網絡用語】
+打 inmu
+選單有 淫夢
+按 Esc
+打 inmugoroku
+選單有 淫夢語録
+按 Esc
+打 yajuusenpai
+選單有 野獣先輩
+按 Esc
+打 arigatonasu
+選單有 ありがとナス！
+按 Esc
+打 ehhoehho
+選單有 エッホエッホ
+按 Esc
+設定 readings.japanese=false
+打 yarimasune
+選單沒有 やりますねぇ
+
+【香港用語用粵拼】
+設定 primary=jyutping
+打 lingking
+選單有 0傾
+按 Esc
+打 gamjaudim
+選單有 咁又點
+按 Esc
+打 houdin
+選單有 好癲
+
+【台灣用語用拼音】
+設定 primary=pinyin
+打 gadian
+選單有 尬電
+按 Esc
+打 cuiyouhuidong
+選單有 脆友會懂
+按 Esc
+打 qingle
+選單有 情勒
+
+【同一批詞也能用速成和倉頡】
+打 rmnkwr
+選單有 咁又點
+按 Esc
+打 klmu
+選單有 尬電
+按 Esc
+設定 primary=cangjie
+打 rtmnkwfyr
+選單有 咁又點
+按 Esc
+打 kuollmblwu
+選單有 尬電

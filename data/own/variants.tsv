@@ -1,0 +1,85 @@
+# 部分字對取自 OpenCC TWVariants、HKVariants。Copyright Carbo Kuo (BYVoid) and contributors.
+# https://github.com/BYVoid/OpenCC/tree/fae2a0a911c30764e669a7d8b0591cd8e852934a
+# Apache License 2.0，全文見 OPENCC-LICENSE.txt。hoho type 重新選定字形方向並加入本地對照。
+# 異體字<Tab>用字。把各來源的寫法統一成 GUIDE.md 第 3 條的字形（為、眾、才、吃、痴、濕、床、麵、線、著、煙、裏）。
+# 揀哪一邊，按 translations.tsv 實際用的字形決定，所以這裏的用字不等於 OpenCC 的香港標準
+# （説、衞、温、牀、羣），那一套在 data/tsv/t2hk.tsv。
+# 第一部份的每一對出自 OpenCC 的 TWVariants.txt 或 HKVariants.txt。
+僞	偽
+喫	吃
+嬀	媯
+潙	溈
+潨	潀
+爲	為
+癡	痴
+皁	皂
+竈	灶
+糉	粽
+糭	粽
+纔	才
+脣	唇
+蔿	蒍
+衆	眾
+覈	核
+踊	踴
+鉢	缽
+鍼	針
+棱	稜
+峯	峰
+牀	床
+羣	群
+麪	麵
+着	著
+啓	啟
+嫺	嫻
+痹	痺
+繮	韁
+蔘	參
+鮎	鯰
+齶	顎
+檐	簷
+泄	洩
+溼	濕
+祕	秘
+臺	台
+菸	煙
+檯	枱
+裡	裏
+汙	污
+兑	兌
+悦	悅
+户	戶
+温	溫
+脱	脫
+税	稅
+卧	臥
+衞	衛
+説	說
+醖	醞
+鋭	銳
+閲	閱
+蜕	蛻
+藴	蘊
+愠	慍
+媪	媼
+氲	氳
+葱	蔥
+鈎	鉤
+囱	囪
+敍	敘
+粧	妝
+綫	線
+揾	搵
+衹	只
+# 第二部份：OpenCC 由簡體轉繁體時揀的字（左）和 translations.tsv 用的字（右）不同，
+# 而 translations.tsv 幾乎不用左邊的。
+歎	嘆
+鉅	巨
+剋	克
+譁	嘩
+巖	岩
+黴	霉
+痠	酸
+釦	扣
+絃	弦
+牴	抵

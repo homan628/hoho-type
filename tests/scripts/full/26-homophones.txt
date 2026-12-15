@@ -1,0 +1,276 @@
+規則：選中單字按 Shift+空格才找同音字，粵語按本調和有記錄的變調分開列出。Esc 返回原選單。碼提示獨立顯示。
+字典：完整
+設定：primary=quick homophones=jyutping code_hint=quick
+
+【平時次序不變，粵語同音獨立選字】
+打 nw
+見到 陳 鯔 乪 陳家洛
+第1位來源 速成
+第1位碼 無
+按 Shift+空格
+沒有上屏
+見到 塵
+第1位來源 粵同音
+第1位碼 速␣ig
+選單沒有 陳 親 趁 陣
+揀 1
+上屏 塵
+重開
+打 nw
+見到 陳 鯔 乪 陳家洛
+選單沒有 塵
+按 空格
+上屏 陳
+
+【倉頡輸入可看速成碼，點選同音字同樣可上屏】
+打 nldw
+見到 陳
+第1位碼 速␣nw
+按 Shift+空格
+見到 塵
+點 1
+上屏 塵
+
+【普通話和粵語分開搜尋】
+設定 homophones=pinyin code_hint=cangjie
+打 nw
+見到 陳 鯔 乪
+第1位碼 倉␣nldw
+按 Shift+空格
+見到 沉 臣 晨 塵
+第1位來源 普同音
+第4位碼 倉␣ipg
+選單沒有 陳 趁 嗔
+揀 4
+上屏 塵
+打 nw
+見到 陳
+
+【Esc、退格、重按快捷鍵均返回原來的候選】
+打 nw
+重複 3 次
+  按 Shift+空格
+  見到 塵
+  按 Esc
+  見到 陳 鯔 乪 陳家洛
+  沒有上屏
+按 Shift+空格 ⌫
+見到 陳 鯔 乪
+按 Shift+空格 Shift+空格
+見到 陳 鯔 乪
+按 Esc
+沒有上屏
+
+【碼提示和同音搜尋分開設定】
+設定 homophones=off code_hint=both
+打 nw
+見到 陳 鯔 乪 陳家洛
+第1位碼 倉␣nldw
+按 Esc
+打 ngo
+見到 我
+第1位碼 速␣hi␣·␣倉␣hqi
+第2位碼 無
+按 Esc
+設定 homophones=jyutping code_hint=off
+打 nw
+按 Shift+空格
+見到 塵
+第1位碼 無
+
+【拼音、粵拼和詞語的提示使用有效整碼】
+設定 homophones=off code_hint=quick
+打 chen
+見到 陳
+第1位碼 速␣nw
+按 Esc
+打 neihou
+見到 你好
+第1位碼 速␣ofvd
+按 Esc
+打 ipg
+見到 塵
+第1位碼 速␣ig
+
+【不列出與原輸入法相同的提示】
+打 hiao
+見到 我是 的是
+第1位來源 速成
+第1位碼 無
+
+【停用兩者保留原來選單】
+設定 homophones=off code_hint=off
+打 nw
+見到 陳 鯔 乪 陳家洛 陳水扁 陳生
+第1位碼 無
+按 Shift+空格
+上屏 陳
+
+【以高亮的單字搜尋，返回後保留高亮和原頁】
+打 hi
+按 ↓ Shift+空格
+見到 嫡 滴
+按 Esc
+高亮 2
+見到 我 的
+按 空格
+上屏 的
+
+【從第二頁搜尋後返回原頁】
+打 hi
+按 PageDown
+見到 鬼
+按 Shift+空格
+見到 軌
+按 Esc
+見到 鬼
+
+【簡體字仍然可用原字的讀音及速成碼】
+設定 script=simplified
+打 nw
+見到 陈
+按 Shift+空格
+見到 尘
+第1位碼 速␣ig
+按 空格
+上屏 尘
+
+【重開後同音選擇只影響同一語言的同一讀音】
+設定 homophones=pinyin
+打 nw
+按 Shift+空格
+見到 沉 臣 晨 塵
+揀 4
+上屏 塵
+重開
+打 nw
+見到 陳 鯔 乪
+按 Shift+空格
+見到 塵 沉 臣 晨
+按 Esc Esc
+設定 homophones=jyutping
+打 nw
+按 Shift+空格
+見到 塵 哂 診 疹
+選單有 薼 軙
+
+【陳 Sir 的陳有 can2 變調，仍然保留 can4 首選】
+設定 code_hint=both
+打 nw
+見到 陳 鯔 乪
+選單沒有 塵 疹
+按 Shift+空格
+見到 塵 哂 診 疹
+第1位來源 粵同音
+第4位來源 變調␣can2
+第4位碼 速␣kh␣·␣倉␣kohh
+選單沒有 親 趁 陳 陣
+揀 4
+上屏 疹
+重開
+打 nw
+見到 陳 鯔 乪
+按 Shift+空格
+見到 塵 疹
+第2位來源 變調␣can2
+按 Esc
+見到 陳 鯔 乪
+按 Esc
+打 ipg
+按 Shift+空格
+見到 陳
+選單沒有 診 疹 趁 親
+按 Esc Esc
+設定 homophones=pinyin
+打 nw
+按 Shift+空格
+見到 沉 臣 晨 塵
+選單沒有 疹 診
+
+【用疹的本調也能找到陳，不能連帶找到塵】
+打 kohh
+按 ↓
+按 Shift+空格
+選單有 陳
+選單沒有 疹 塵 親 趁
+按 Esc
+高亮 2
+按 空格
+上屏 疹
+
+【其他香港稱呼也可用變調找同音字】
+打 tmlc
+見到 黃
+按 Shift+空格
+見到 王
+選單有 枉
+按 Esc Esc
+打 ntnl
+見到 鄧
+按 Shift+空格
+選單有 等
+按 Esc Esc
+打 gofb
+見到 趙
+按 Shift+空格
+選單有 沼
+按 Esc Esc
+打 cknl
+見到 鄭
+按 Shift+空格
+選單有 井
+
+【從口語詞例補回單字讀音】
+打 mtmbc
+見到 頭
+按 Shift+空格
+選單有 唞
+按 Esc Esc
+打 oq
+見到 年
+按 Shift+空格
+選單有 撚
+按 Esc Esc
+打 shqu
+按 ↓ Shift+空格
+選單有 瞇
+
+【用粵拼選中姓氏，同樣可以用稱呼變調】
+設定 primary=jyutping
+打 can
+見到 親 陳
+按 ↓ Shift+空格
+見到 塵 哂 診 疹
+按 Esc Esc
+打 zeng
+見到 正 鄭
+按 ↓ Shift+空格
+選單有 井
+按 Esc Esc
+打 nw
+按 Shift+空格
+選單沒有 陣 親 趁
+
+【左右 Shift 設為雙按時，單按保留輸入，組合鍵只查同音字】
+設定 left_shift=double_english right_shift=double_english
+打 nw
+按 左Shift
+沒有上屏
+模式 中文
+見到 陳
+按 左Shift+空格
+模式 中文
+沒有上屏
+見到 塵 哂 診 疹
+按 右Shift+空格
+見到 陳
+按 右Shift 遲到右Shift+空格
+模式 中文
+沒有上屏
+見到 塵 哂 診 疹
+按 右Shift
+模式 中文
+揀 4
+上屏 疹
+按 左Shift
+模式 中文

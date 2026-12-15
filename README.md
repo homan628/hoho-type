@@ -1,6 +1,6 @@
 # HoHo Type
 
-HoHo Type 是 macOS 和 Windows 的離線輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
+HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
 
 | 系統 | Beta 1 下載 | 校驗檔 |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ HoHo Type 是 macOS 和 Windows 的離線輸入法。選好輸入方式和語言
 - **Mac**　Build 3 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
 - **Windows**　安裝包未簽署，尚未在 Windows 實機驗證安裝、輸入及移除。請保留原有鍵盤，在可還原的環境試用。
 
-[安裝與首次設定](#安裝與首次設定) · [基本操作](#基本操作) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
+[原始碼與建置](#原始碼與建置) · [授權](#授權) · [安裝與首次設定](#安裝與首次設定) · [基本操作](#基本操作) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
 
 [中文](#中文輸入) · [英文](#英文輸入) · [日文](#日文輸入) · [韓文](#韓文輸入) · [德文](#德文輸入) · [法文](#法文輸入) · [西班牙文](#西班牙文輸入) · [意大利文](#意大利文輸入)
 
@@ -343,3 +343,28 @@ Mac 在「設定 → 語言 → 翻譯候選」可選「跟隨輸入語言」或
 ## 開源專案與資料來源
 
 中文輸入使用 [Cangjie5](https://github.com/Jackchows/Cangjie5)、[rime-cantonese](https://github.com/rime/rime-cantonese)、[jieba](https://github.com/fxsjy/jieba) 和 [OpenCC](https://github.com/BYVoid/OpenCC) 等資料。日文使用 [Mozc](https://github.com/google/mozc) 詞庫。其餘詞庫、程式庫、字型及授權見[完整清單](THIRD_PARTY.md)。
+
+## 原始碼與建置
+
+- [共用輸入引擎](crates/hoho-core) 處理按鍵、拼句和候選排序。[C 介面](include/hoho.h) 供 Mac 版呼叫引擎。
+- [macOS](mac/README.md) 使用 Swift 和 InputMethodKit。[Windows](windows/README.md) 使用 Rust 和 Text Services Framework。
+- [詞庫建置](data/README.md) 說明如何下載、核對及編譯資料。[輸入規則](docs/TYPING.md) 和[程式架構](docs/ARCHITECTURE.md) 說明輸入碼如何變成候選。
+
+從原始碼試用引擎，需要 Rust 1.91 或以上及 Python 3.11 或以上。下載或複製這個專案後，在根目錄執行以下指令。Windows 如使用 Python Launcher，可把 `python3` 換成 `py -3`。
+
+```sh
+python3 -I data/scripts/fetch.py
+python3 -I data/scripts/build.py
+python3 -I data/scripts/check.py
+python3 -I data/scripts/verify_attribution.py
+cargo run --locked --release -p hoho-dictc
+cargo run --locked --release -p hoho-cli -- lookup heifan --limit 5
+```
+
+最後一行會查詢粵拼 `heifan` 的候選，包括「氣氛」。要執行測試，可用 `cargo test --workspace --locked`。
+
+## 授權
+
+HoHo Type 的自有程式碼採用 [MIT 授權](LICENSE)。可以使用、研究、修改、商用及再發佈，包括發佈自己的版本。複製或散佈程式的全部或實質部分時，請保留版權及授權聲明。
+
+第三方詞庫、資料、程式庫和字型各自沿用原有授權。詳見[第三方清單](THIRD_PARTY.md)和[詞庫來源核對](data/PROVENANCE.md)。

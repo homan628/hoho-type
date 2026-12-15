@@ -1,0 +1,28 @@
+規則：假名後切換英文時，日文補完、拼句和罕見的轉寫不搶佔完整英文單字。
+字典：完整
+設定：primary=quick
+
+【假名後的英文】
+上文 これは
+打 team
+見到 team
+按 Esc
+打 send
+見到 send
+按 Esc
+打 this
+見到 this
+按 Esc
+打 the
+見到 the
+按 Esc
+打 change
+見到 change
+
+【保留日文接續】
+上文 これは
+打 hi
+見到 日
+按 Esc
+打 ha
+見到 は

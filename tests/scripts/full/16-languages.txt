@@ -1,0 +1,186 @@
+規則：選用的語言和專名可補完，輸入時省略空格、重音及標點，選字後保留原文。
+字典：完整
+設定：primary=quick english_space=off
+
+【專名保留原有標點和重音】
+打 alange
+見到 A.␣Lange␣&␣Söhne
+按 空格
+文字 A.␣Lange␣&␣Söhne
+打 langesohne
+選單有 A.␣Lange␣&␣Söhne
+按 Esc
+打 alangesoehne
+見到 A.␣Lange␣&␣Söhne
+按 Esc
+打 alangeandsohne
+見到 A.␣Lange␣&␣Söhne
+按 Esc
+打 alangs
+選單沒有 A.␣Lange␣&␣Söhne
+
+【常見人名與地名】
+打 jkrowling
+選單有 J.␣K.␣Rowling
+按 Esc
+打 newyork
+選單有 New␣York
+按 Esc
+打 saopaulo
+選單有 São␣Paulo
+
+【英文字母輸入歐洲語言】
+設定 extra_languages=["de","fr","es","it"]
+打 strasse
+選單有 Straße
+按 Esc
+打 soehne
+選單有 Söhne
+按 Esc
+打 francais
+選單有 français
+按 Esc
+打 manana
+選單有 mañana
+按 Esc
+打 citta
+選單有 città
+按 Esc
+打 bonjou
+選單有 bonjour
+
+【個別關閉後，已選過的專名不會留在選單】
+打 alange
+見到 A.␣Lange␣&␣Söhne
+按 空格
+設定 extra_languages=["fr","places"]
+重開
+打 alange
+選單沒有 A.␣Lange␣&␣Söhne
+按 Esc
+打 jkrowling
+選單沒有 J.␣K.␣Rowling
+按 Esc
+打 saopaulo
+選單有 São␣Paulo
+按 Esc
+打 francais
+選單有 français
+按 Esc
+設定 extra_languages=[]
+打 francais
+選單沒有 français
+
+【手動置頂和 Shift 英文仍然有效】
+打 alange
+見到 A.␣Lange␣&␣Söhne
+自訂 1 always
+按 Esc
+設定 extra_languages=[]
+打 alange
+見到 A.␣Lange␣&␣Söhne
+按 Esc
+打 Alange
+見到 Alange
+選單沒有 A.␣Lange␣&␣Söhne
+
+【多語同時啟用仍保留日期、標點、英文及速成候選】
+設定 extra_languages=["de","fr","es","it","ko","brands","people","places"] auto_punctuation=true
+上文 你
+打 date
+見到 date 2026年11月13日 2026-11-13
+按 Esc
+打 hi
+見到 的 我 得
+按 Esc
+打 hello
+見到 hello
+按 Esc
+打 alange
+見到 A.␣Lange␣&␣Söhne
+按 ,
+文字 你A.␣Lange␣&␣Söhne,
+打 nihongo
+按 ,
+文字 你A.␣Lange␣&␣Söhne,日本語、
+打 gksrmf
+按 .
+文字 你A.␣Lange␣&␣Söhne,日本語、한글.
+打 hi
+按 ,
+文字 你A.␣Lange␣&␣Söhne,日本語、한글.我，
+
+【只關閉曾經選過的語言，重新開啟後仍然記得】
+設定 extra_languages=["fr"]
+打 francais
+見到 français
+按 空格
+設定 extra_languages=["it"]
+重開
+打 francais
+選單沒有 français
+按 Esc
+打 citta
+選單有 città
+按 Esc
+設定 extra_languages=["fr"]
+打 francais
+見到 français
+
+【自動空格不破壞名稱內部的空格及縮寫句點】
+設定 auto_punctuation=true english_space=auto
+打 alange
+按 空格
+文字 A.␣Lange␣&␣Söhne␣
+按 .
+文字 A.␣Lange␣&␣Söhne.
+打 jkrowling
+見到 J.␣K.␣Rowling
+按 !
+文字 A.␣Lange␣&␣Söhne.J.␣K.␣Rowling!
+
+【已學的地名及人名含延伸拉丁字母，關閉後仍須隱藏】
+上文 你
+打 dalat
+見到 Đà␣Lạt
+按 空格
+打 aliibnabitalib
+見到 Alī␣ibn␣Abī␣Ṭālib
+按 空格
+設定 extra_languages=[]
+重開
+打 dalat
+選單沒有 Đà␣Lạt
+按 Esc
+打 aliibnabitalib
+選單沒有 Alī␣ibn␣Abī␣Ṭālib
+
+【日文關閉時不會從舊的選字記錄再出現】
+上文 你
+打 nihongo
+見到 日本語
+按 空格
+設定 readings.japanese=false
+重開
+上文 你
+打 nihongo
+選單沒有 日本語
+按 Esc
+設定 readings.japanese=true
+打 nihongo
+見到 日本語
+
+【日文翻譯選定後使用日文逗號】
+設定 auto_punctuation=true
+上文 我
+打 input
+揀 7
+按 ,
+文字 我入力、
+
+【中文轉日文後仍保留日文標點】
+設定 auto_punctuation=true
+打 olvr
+揀 9
+按 ,
+文字 紹介、

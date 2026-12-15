@@ -1,0 +1,18 @@
+規則：一串字母怎樣讀：打 emoji 出 emoji 的選單：常用的 emoji 照 data/own/emoji-common.tsv 的次序，之後是 data/own/emoji.tsv 其他的 emoji，每個只出一次
+字典：完整
+
+【常用的 emoji 排前，英文字 emoji 在第二頁的開頭】
+上文 我
+打 emoji
+見到 😂 ❤️ 🤣 👍 😭 🙏 😘 🥰 😍
+按 ]
+見到 emoji 😊 🎉 😁 💕 🥺 😅 🔥 ☺️
+選單有 😂 ❤️ 🤣 💩 ✅ ✈️ 🛫 ⏰ 🚨
+只有一個 ❤️ ✈️ 😊
+
+【揀了就排前】
+打 emoji
+按 ]
+揀 6
+打 emoji
+見到 🥺 😂 ❤️

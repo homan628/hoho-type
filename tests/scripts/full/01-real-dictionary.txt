@@ -1,0 +1,157 @@
+規則：一句話：同一串字母同時當成速成、倉頡、粵拼、拼音、英文和日文去讀（真字典）
+規則：選單的次序：主要輸入法的頭三位；其他讀法由第四位起；讀不通時第一位是字母本身（真字典）
+規則：英文：排在哪裏；字的寫法（真字典）
+規則：日文：拼法、整句、數字、打到一半（真字典）
+規則：拼句：揀過一次就記住，前一個字和後一個字分開記（真字典）
+字典：完整
+設定：primary=quick
+
+【我：速成、倉頡、粵拼、拼音】
+上文 嗎
+打 hi
+見到 我 的 得
+按 Esc
+打 hqi
+見到 我
+按 Esc
+打 ngo
+選單有 我
+按 Esc
+打 wo
+選單有 我
+
+【和中文的碼相撞：中文在前，英文在第四位】
+上文 我
+打 is
+見到 成
+第4位 is
+按 Esc
+打 or
+見到 個
+第4位 or
+
+【整串是英文字而速成讀不出：英文字排第一】
+上文 我
+打 the
+見到 the
+按 Esc
+打 email
+見到 email
+按 Esc
+打 monday
+見到 Monday
+按 Esc
+打 kelvin
+見到 kelvin Kelvin
+
+【英文的寫法】
+上文 我
+打 dont
+見到 don't
+按 Esc
+打 iphone
+見到 iPhone
+按 Esc
+打 apple
+見到 apple Apple
+按 Esc
+打 im
+選單有 I'm
+
+【英文的補完】
+上文 我
+打 extraor
+見到 extraordinary
+
+【英文字的中文、emoji、日期】
+上文 我
+打 hello
+見到 hello 你好
+選單有 👋
+按 Esc
+打 date
+見到 date 2026年11月13日 2026-11-13
+
+【讀不通的字母：第一位是字母本身】
+上文 我
+打 zzz
+見到 zzz
+按 Esc
+打 wtf
+見到 wtf
+
+【hi 不會砌出不通的句子】
+打 hi
+選單沒有 竹戈 竹I 竹i
+
+【粵拼和拼音】
+上文 我
+打 neihou
+見到 你好
+按 Esc
+打 nihao
+見到 你好
+
+【速成的詞和整句】
+打 jnoh
+見到 輸入
+按 Esc
+打 hivdoiav
+見到 我好食
+
+【中文詞之後有它的英文】
+打 jnoh
+選單有 輸入 input
+
+【日文】
+打 nihongo
+見到 日本語
+按 Esc
+打 toukyou
+見到 東京
+按 Esc
+打 kyouhaiitenkidesune
+見到 今日はいい天気ですね
+選單有 今日は
+按 Esc
+打 nyuur
+見到 入力
+按 Esc
+打 yonjuugo
+見到 四十五
+選單有 四十五 45
+按 Esc
+打 ko-hi-
+見到 コーヒー
+
+【拼句：yrodnn 揀一次「過氣」「了」之後】
+上文
+打 yrodnn
+選單有 過氣
+揀 4
+見到 了
+揀 1
+上屏 過氣了
+上文
+打 yrodnn
+見到 過氣了
+按 Esc
+上文 佢
+打 yrodnn
+見到 過氣了
+按 Esc
+# yrodnn 不會改變 yrodvd 的拼句和前綴次序
+上文 佢
+打 yrodvd
+見到 詞條好 詞條 語氣 過氣
+揀 3
+見到 好
+揀 1
+上屏 語氣好
+上文 佢
+打 yrodnn
+見到 過氣了
+按 Esc
+上文 佢
+打 yrodvd
+見到 語氣好

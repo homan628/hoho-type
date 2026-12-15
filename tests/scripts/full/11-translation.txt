@@ -1,0 +1,35 @@
+規則：翻譯：每種語言出其餘的語言（真字典）
+規則：翻譯：日文出中文和英文：WordNet 連不到的常用日文詞由自己補譯（真字典）
+字典：完整
+設定：primary=quick
+
+【英文出中文和日文】
+上文 我
+打 input
+見到 input 輸入
+選單有 input 輸入 入力
+按 Esc
+打 hello
+選單有 hello こんにちは
+
+【日文出中文和英文：さすが 是補譯的】
+打 sasuga
+見到 さすが
+選單有 さすが 果然
+第6位 as expected
+按 Esc
+打 chotto
+選單有 ちょっと 一點
+第6位 a little
+
+【中文出英文和日文】
+打 olvr
+見到 介紹
+選單有 介紹 introduce 紹介
+
+【只出英文：英文字不出日文】
+設定 translation=english
+上文 我
+打 input
+選單有 input 輸入
+選單沒有 入力

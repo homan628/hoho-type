@@ -1,0 +1,1352 @@
+# 資料清單：hoho type 用到的每份外來資料。
+# fetch.py 按這個檔下載到 data/raw/<id>/ 並核對 sha256；build.py 只讀這裏列出的檔。
+# 新增或更新來源：打開上游現在的 LICENSE 核對授權，釘住 commit 或版本，
+# 跑 `python3 -I data/scripts/fetch.py --show-sha` 取得 sha256 填入。
+# 只收 MIT、Apache-2.0、BSD、CC0／公有領域、CC BY、Unicode License 的資料。
+# 日本郵便的郵遞區號資料按該公司明確的不主張著作權及自由分發聲明使用。
+
+[[source]]
+id = "cangjie5"
+name = "Cangjie5（倉頡五代補完計劃）"
+url = "https://github.com/Jackchows/Cangjie5"
+version = "commit c9b64e77951cba48bdfa5de8eaedd1a908666b9b"
+license = "MIT"
+license_file = "LICENSE"
+used_for = ["cangjie.tsv"]
+attribution = "Cangjie5 碼表，Copyright (c) 2025 朱邦復（發明）/倉頡之友·馬來西亞（修訂）/倉頡五代補完計劃（修訂），MIT License。"
+note = "用香港用字優先的 Cangjie5_HK.txt。碼表由「倉頡平台 2012」的「五倉世紀」碼表修改而來。"
+base_url = "https://raw.githubusercontent.com/Jackchows/Cangjie5/c9b64e77951cba48bdfa5de8eaedd1a908666b9b/"
+
+[[source.file]]
+path = "Cangjie5_HK.txt"
+sha256 = "2339b7dfc11d6675c6efe5e1d42ace576f4663328d6ef63f6d96a90a6f5f2252"
+
+[[source.file]]
+path = "LICENSE"
+sha256 = "cf2746abe0b37ba14fb0e735eb868d418e4d335b9040887f579da958f95ffa77"
+
+[[source]]
+id = "rime-cantonese"
+name = "rime-cantonese（Rime 粵語拼音方案）的字表和詞表"
+url = "https://github.com/rime/rime-cantonese"
+version = "commit 259f0e48bba840c3a2e0d117539e96937f3d89bc（字表、詞表 2026.08.10）"
+license = "CC-BY-4.0"
+license_file = "LICENSE-CC-BY"
+used_for = ["jyutping.tsv", "freq.tsv", "tones.tsv"]
+attribution = "粵拼字音和詞語來自 rime-cantonese，粵語計算語言學基礎建設組（CanCLID）編，以 CC BY 4.0 授權（https://creativecommons.org/licenses/by/4.0/）。hoho type 改了格式和用字，並把讀音的比重換算成份額。"
+note = "只用 jyut6ping3.chars 和 jyut6ping3.words。不用 jyut6ping3.maps（ODbL）、jyut6ping3.phrase（檔頭寫收錄搜狗、QQ、百度用戶詞庫，權利不清楚）、essay-cantonese.txt（由 LGPL 的 rime-essay 產生）。README.md 是授權範圍的聲明。"
+base_url = "https://raw.githubusercontent.com/rime/rime-cantonese/259f0e48bba840c3a2e0d117539e96937f3d89bc/"
+
+[[source.file]]
+path = "jyut6ping3.chars.dict.yaml"
+sha256 = "9b053a594c80eae76545bcdd83239884a49b1ba48b89ca0ab9e8daac79f33013"
+
+[[source.file]]
+path = "jyut6ping3.words.dict.yaml"
+sha256 = "54d174ad2bb997e4a678b7b076b84e4dc5914481b32467cdea3b43e88b7d5474"
+
+[[source.file]]
+path = "LICENSE-CC-BY"
+sha256 = "97d24386ff776d7160b87031b259a942bd03c9939796cab6724ad5d17d2cf785"
+
+[[source.file]]
+path = "README.md"
+sha256 = "cacf63550dbae0c9056360c6e2f6df74e4e58cc9b676a3859d0816b9d2fee92c"
+
+[[source]]
+id = "unihan"
+name = "Unicode Han Database（Unihan）"
+url = "https://www.unicode.org/Public/18.0.0/ucd/"
+version = "Unicode 18.0.0"
+license = "Unicode-3.0"
+license_file = "license.txt"
+used_for = ["pinyin.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "en2ja.tsv", "tones.tsv"]
+attribution = "Unihan Database, Copyright © 1991-2026 Unicode, Inc. 以 Unicode License V3 授權（https://www.unicode.org/license.txt）。"
+note = "用 Unihan.zip 裏 Unihan_Readings.txt 的 kMandarin、kHanyuPinlu、kXHC1983、kTGHZ2013、kHanyuPinyin；翻譯的表另用 Unihan_Variants.txt 的 kJapaneseNewVariant（繁體字轉日本新字體）和 Unihan_Readings.txt 的 kDefinition（單字的英文，只在其他來源都沒有時用）。license.txt 沒有版本網址，上游改了就要重新核對並更新 sha256。"
+base_url = "https://www.unicode.org/"
+
+[[source.file]]
+path = "Public/18.0.0/ucd/Unihan.zip"
+sha256 = "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+
+[[source.file]]
+path = "license.txt"
+sha256 = "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+
+[[source]]
+id = "aosp-pinyinime"
+name = "Android Open Source Project PinyinIME 的詞表"
+url = "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME"
+version = "commit 49aebad1c1cfbbcaa9288ffed5161e79e57c3679"
+license = "Apache-2.0"
+license_file = "NOTICE"
+used_for = ["pinyin.tsv", "freq.tsv", "tones.tsv"]
+attribution = "詞語的普通話拼音和書面語詞頻來自 Android Open Source Project 的 PinyinIME 詞表（rawdict_utf16_65105_freq.txt），Copyright (c) 2009 The Android Open Source Project，以 Apache License 2.0 授權。hoho type 把詞語轉成繁體香港用字，並重新計算詞頻。"
+note = "檔是 UTF-16。googlesource 以 base64 傳送，fetch.py 解碼後才儲存和計 sha256。"
+base_url = "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME/+/49aebad1c1cfbbcaa9288ffed5161e79e57c3679/"
+url_suffix = "?format=TEXT"
+encoding = "base64"
+
+[[source.file]]
+path = "jni/data/rawdict_utf16_65105_freq.txt"
+sha256 = "408700f28a56091fa07f3b849a0f134fbfc71e6b2ae9b3f52973a5b076f599ff"
+
+[[source.file]]
+path = "NOTICE"
+sha256 = "b5830d96fb5a7e7e7ebcc295f352846b4b998e78fdc8f9aa68e134d2e4b39986"
+
+[[source]]
+id = "jieba"
+name = "jieba（結巴中文分詞）的大詞典"
+url = "https://github.com/fxsjy/jieba"
+version = "commit 67fa2e36e72f69d9134b8a1037b83fbb070b9775"
+license = "MIT"
+license_file = "LICENSE"
+used_for = ["freq.tsv", "jyutping.tsv", "pinyin.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "結巴中文分詞 jieba 的 extra_dict/dict.txt.big 提供書面語詞頻。Copyright (c) 2013 Sun Junyi，MIT License。hoho type 合併重複詞形、轉換字形和換算詞頻。"
+note = "只讀大詞典。上游 README 明列繁體分詞大詞典，根目錄 MIT 未列此檔例外。issue #7 原問題是 finalseg/prob_*.py，不能據此確定大詞典的統計來源。本專案不使用該模型。詞頻會影響詞條收錄及翻譯篩選。"
+base_url = "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/"
+evidence_url = "https://github.com/fxsjy/jieba/blob/67fa2e36e72f69d9134b8a1037b83fbb070b9775/README.md#其他词典"
+
+[[source.file]]
+path = "extra_dict/dict.txt.big"
+sha256 = "b16011275c42955ccd81fc1adecc93a59dbb7926af69d93fc95d4943d40f6aad"
+
+[[source.file]]
+path = "LICENSE"
+sha256 = "18ba0984839f85853b29fadaf992f7dba8fd0ca0fbeae34de2b8735222dc7a37"
+
+[[source]]
+id = "hkcancor"
+name = "Hong Kong Cantonese Corpus（HKCanCor，香港粵語語料庫），PyCantonese 的 CHAT 格式版"
+url = "https://github.com/jacksonllee/pycantonese"
+version = "commit 3d729c01e53f6056cb1c6c527953837e9a106147"
+license = "CC-BY-4.0 (HKCanCor) + MIT (PyCantonese)"
+license_file = "LICENSE.txt"
+additional_licenses = ["PYCANTONESE-LICENSE.txt"]
+used_for = ["freq.tsv", "tones.tsv"]
+attribution = "粵語口語詞頻統計自 Hong Kong Cantonese Corpus (HKCanCor)，K. K. Luke 編，以 CC BY 4.0 授權（https://creativecommons.org/licenses/by/4.0/）。引用 K. K. Luke and May L.Y. Wong (2015) The Hong Kong Cantonese Corpus: Design and Uses. Journal of Chinese Linguistics Monograph Series, 25, 312–333。CHAT 格式版來自 PyCantonese，Copyright (c) 2014-2026 Jackson L. Lee，MIT License。hoho type 統計詞頻和讀音，並用口語例子核對粵語變調。"
+note = "原始語料在 https://github.com/fcbond/hkcancor （data/LICENSE 是 CC BY 4.0）。PYCANTONESE-LICENSE.txt 是 PyCantonese 本身的 MIT 授權。"
+base_url = "https://raw.githubusercontent.com/jacksonllee/pycantonese/3d729c01e53f6056cb1c6c527953837e9a106147/"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-001_v2.cha"
+sha256 = "ed8e418f69346a704b065f4866a9a05b162c55172d99f83388a6948ccea41885"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-005a_v2.cha"
+sha256 = "9da5c89fae262850960f6d5ad98151c3a780957b3581d357bce9c9a53ffce487"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-005b_v2.cha"
+sha256 = "91e91321966b1ff126280a045553c91ec40d0f45daf3beba4fe5e84a7181f868"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-009b_v.cha"
+sha256 = "c9bfd5c37661f770dd4d42712f8484fdeb720eafc25e363ec3779da6aa48cdf5"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-011_v.cha"
+sha256 = "8aee56f612436ff9ddb299b1d3e7f7b0c468ddc79ad7e25f6b2da7277d8d1866"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-012_v.cha"
+sha256 = "f20df16972d89c85f64e6be62b97a17f09b1a4e67639833ff27f1610b3bd277a"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-013_v.cha"
+sha256 = "2cf5054351ef94e796f07577f24d4a0b66f4ca79b26047ae046600d3988d223b"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-018_v.cha"
+sha256 = "ce62da97ef3381682529717fc362546c42a4f3a268990ca0afafe1a9f696d010"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-019_v.cha"
+sha256 = "81f02ee58db18cfc44dc76b96c0955b23acdfdc8be83e05a01b28d1667d4d264"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-020_v.cha"
+sha256 = "6ec07be8de5bf5784dc1c6dba433bfb4eda92663c929a3e67c02103e0c8f0bf7"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-022a_v.cha"
+sha256 = "f1ac38cc97b07a9757a7a7e9274732b52679d76fd9980defa2fe57d5c562a43d"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-022b_v.cha"
+sha256 = "3dec7b1713b09b5693df6af23cff8bf0de760909f321c6f56002b43baced849d"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-025_v.cha"
+sha256 = "de4c852f32310e64c446e91363e0db7332531bc8026287ddd750d7a6388f7131"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-026_v2.cha"
+sha256 = "95fb9865802b2cfa9e0b5a593cff800e4a5559f62a4e713ce352f518c0c93e3c"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-027_v2.cha"
+sha256 = "9021e0359557933ce4bd11e41871d555174f7fccc84bc0c4fb5ad7542f1a2dd1"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-028_v2.cha"
+sha256 = "1c64c3e02fa481dcad61f4e9c85b8efe724799e910fc96fc24504bf15be32d2a"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-029_v.cha"
+sha256 = "f2a94065a152941f5cea9ec552fd343fb65c0c8532dda4c7b5b914b449d06f86"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-033_v2.cha"
+sha256 = "4a54d83cb2e8b32b1979c53bdf11706516fb3e1b8c6caa4bc72662a1e5fbf4e5"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-035_v2.cha"
+sha256 = "ddb29bab01e3e932a9a80ffb3342df28e08dfc77d7f4527f5fc39d5a25ea4f5b"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-038a_v2.cha"
+sha256 = "cd4ad166269f1a897199628fbebf608cca6cf01ecdb49fe51e80ed7340d7fc37"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-038b_v2.cha"
+sha256 = "4c6527d34ac3e5109b2cea1099627e8bc3a58f7f6ceadfe76f91ccdae2944eb4"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-042_v.cha"
+sha256 = "4e8f9e2f767cf276afec05255706706cb3505cd646b2f5c1db21014db4405d20"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-044_v2.cha"
+sha256 = "72dc24a95d5582e7e52a6748c1ac01d08fe1918399ebfb107c551c6656435430"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-045_v2.cha"
+sha256 = "3b1b5ada7cebf940e99af50b4056be09f644177155a8627e1e9b28c4239e9c0d"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-046_v2.cha"
+sha256 = "27d9b748a81260c501362591915da1946c27f25638d6769eef22991158693f0a"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-048_v2.cha"
+sha256 = "4f33e6b5f6b073270b0c7c81d2a3a9c9d840632ba44b2c1513dfc253dd3ba6e4"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-049_v2.cha"
+sha256 = "5c9c6be3f062387a0f7ac4bff22603b2386c10e071a1a7e256731abc2b39f53f"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-052_v2.cha"
+sha256 = "f2678d2a43de8262a35444c40be0f5102f47032037d8a75763e98b4eae11e8a0"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-053_v2.cha"
+sha256 = "61eeb21a6a84b7e227ebc0f14b3bd6221ea93939fed296e55cb78cd4c268b7bb"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-055_v2.cha"
+sha256 = "9240a3126c82dce64b5d2ddb7b81d4240c371bc4a991e440297dfedc78a7a3f6"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-056_v2.cha"
+sha256 = "b18efc20cede350d53f2adca793f6102ee87bdb5295b9b462a790b22d037eb8c"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-101_v2.cha"
+sha256 = "6ea8fb15323f1b5b3017f243d968ae2b36d0ea1097e4fec84723242a2e023041"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-103_v2.cha"
+sha256 = "7925d9e37ec562965f598ebe225c43503865e03be344815bf1c5e6f40cb67f05"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-104_v2.cha"
+sha256 = "f544c88469cf6947b3781401a683cc89afbe60b9a7ddfac523735a78cc30ba93"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-105_v2.cha"
+sha256 = "be40fc4738cbeb0e2a3e44ed4ef60c4b8e3bca467cc5d6b441b2896dc3110fcb"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-106a_v2.cha"
+sha256 = "44eff3fa5ca6b53344bd5d64ad3c7a36c51c2707c411d06a307fbd0d93eacdbb"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-106b_v2.cha"
+sha256 = "7d29a8affa8870dbd0a22592241753942dedbcba4f42fa8fd70348fb31ec4d9a"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-107_v2.cha"
+sha256 = "6a9ccf096315b60363014accae5aaedca6689638bc5f09fb6f2344c44883a1d6"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-108a_v2.cha"
+sha256 = "9c80f4488c8c32be66bc3f01baadf77bb99f9e3f6b73138a4b1e18e027f5a964"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-108c_v2.cha"
+sha256 = "fbcb6cc27819deede6136fc8c59e4dd93b76655d15892095972f387d4ad2bc36"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-108d_v2.cha"
+sha256 = "13970f9d8cd7a1a59e819cee5f8b0bdca4f5ff11c44e2a6d1545fd587bf87a88"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-109a_v2.cha"
+sha256 = "037818836278ea3a03f21b3859a1bddd8c57b91cedbae0cabc4a1643f2e1a630"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R002a_v2.cha"
+sha256 = "58666f8bc0c52a152a30699272f4b2849aecbdf16078a6701c0458ad859e1046"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R002b_v2.cha"
+sha256 = "b28d73a3ee59df00086c327503f3fb5153b39c62120bf7ce3bf6e4074ea3665a"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R003_v2.cha"
+sha256 = "5e2e62a809cebd9897a2d78810084e0bd94efed4883ed86e2801682895ae96ab"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R004_v2.cha"
+sha256 = "ee5e7161ddae4e08eea8b881c2d220d21c258af2c30ce6a6c5c728535e9c9376"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R005_v2.cha"
+sha256 = "df8f8770d195db050ee8b1e25bea31af22a17ecd779cff97e99594b68f5d75ab"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R006_v2.cha"
+sha256 = "0e64a85bb57c65bf4e9e0d621f4cc104d8a27a30be98847eccc3c958c517154c"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R007_v2.cha"
+sha256 = "7d758ceef2818fb182169c06d3f785caccabb7ce16533740909bd41868524f0f"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R009_v.cha"
+sha256 = "e29696c62b1aef35746e05780060128c7a5b91b2cdd852467d3cb733e3108d5c"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R010a_v.cha"
+sha256 = "cee13ea77df43313af86d811fe8a2936fc56dd0283e738debe4caf62b6fc803c"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R010b_v.cha"
+sha256 = "2fdee719218aec6d3b20582673dd0bd24b5631cc890383b48bdf26d858843e8e"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R011_v.cha"
+sha256 = "1cc1fdfa08e4ba661d847f768f064d32ac5d5d0fc78a0a0284d2460fe35092fc"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R013a_v.cha"
+sha256 = "e95e436cf3f1eaf52a0fe1eb185c54f1813068a922fb1b22734b9237a6681a9d"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R013b_v.cha"
+sha256 = "abf39e27ba60d99ecd91dc2fb863d64db94546ad7a99399d3f5e8bdcb1fbc950"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R016_v.cha"
+sha256 = "fdebcf1789ba82dc2341bfaf36fa574f44bef0ea4c5b49048567731b86ee05c6"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R017_v.cha"
+sha256 = "5998c6065497a3f29ca4e65eb3cb527a07c4b25f8484c8a3ac0bb60b195ea409"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/FC-R018_v.cha"
+sha256 = "9d9d1b588b7c20c93f227668b91132e305fcf5f2bc14bec621b82917d2118606"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/LICENSE.txt"
+sha256 = "2f2c8ceebf7ae0a732525cce2481161f26db4306c1bb44b8ff6c3a10821d372f"
+
+[[source.file]]
+path = "src/pycantonese/data/hkcancor/README.md"
+sha256 = "e693e41511fbae5615a95ad5782d8ca613d3d51bf8a5949fd17102fb5337f0c3"
+
+[[source.file]]
+path = "LICENSE.txt"
+save_as = "PYCANTONESE-LICENSE.txt"
+sha256 = "5e481f34b24f91466401e4b0606db7927f7f2f8e283cbc3a87660aee3074bf83"
+
+[[source]]
+id = "opencc"
+name = "OpenCC（開放中文轉換）的字表和詞表"
+url = "https://github.com/BYVoid/OpenCC"
+version = "commit fae2a0a911c30764e669a7d8b0591cd8e852934a"
+license = "Apache-2.0"
+license_file = "LICENSE"
+used_for = ["t2s.tsv", "t2hk.tsv", "s2t.tsv", "freq.tsv", "pinyin.tsv", "jyutping.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv", "tones.tsv"]
+attribution = "繁簡和香港字形的轉換表來自 OpenCC，Copyright Carbo Kuo (BYVoid) and contributors，以 Apache License 2.0 授權。hoho type 改了格式，一對多的只取第一個。"
+note = "STCharacters、STPhrases 用於簡體來源和 s2t.tsv 的簡轉繁。TWVariants 和 HKVariants 用來統一異體字；HKVariants 也是 t2hk.tsv；TSCharacters 是繁轉簡。JPShinjitaiCharacters、JPShinjitaiPhrases 用來把中文詞轉成日本字形，找同形的日文詞（翻譯的表）。"
+base_url = "https://raw.githubusercontent.com/BYVoid/OpenCC/fae2a0a911c30764e669a7d8b0591cd8e852934a/"
+
+[[source.file]]
+path = "data/dictionary/STCharacters.txt"
+sha256 = "a0ca1601c70648cf48b33c3c6210ccbecc5c7eead4b4c3daf76587ba2c03582b"
+
+[[source.file]]
+path = "data/dictionary/STPhrases.txt"
+sha256 = "24d23700f4f3d1860b899aa90896dcc7ec56c535a0b3a246bbf5a7048c7bdeb8"
+
+[[source.file]]
+path = "data/dictionary/TSCharacters.txt"
+sha256 = "9ff46a7d30e5765375eb13d33f2b03a34d298913caf2b120380679f33ae1642d"
+
+[[source.file]]
+path = "data/dictionary/TWVariants.txt"
+sha256 = "245b94eb5842957e735dd44b7e7d4ff469a3643126cc8fa511adda5281e9cb86"
+
+[[source.file]]
+path = "data/dictionary/HKVariants.txt"
+sha256 = "e5cd4345303224587102f2c9e4d2b67d2b7e349c6ce9152e4a118f4656cf7302"
+
+[[source.file]]
+path = "data/dictionary/JPShinjitaiCharacters.txt"
+sha256 = "12cec7250b873ef52b36d8f92218d4f92c0aaf5d8cd7c58fe42d9785bdcdc43a"
+
+[[source.file]]
+path = "data/dictionary/JPShinjitaiPhrases.txt"
+sha256 = "799c9d69d78fcf96b35110693866bd34a070e4f50e6be55a4ecf8080cd2832d6"
+
+[[source.file]]
+path = "LICENSE"
+sha256 = "b534e465949558eec2597b04f5092b5e161236a68dfbfd04d547592ac3964308"
+
+[[source.file]]
+path = "AUTHORS"
+sha256 = "c9c94437ca9b62a1eb2a5c15b08f833964dc7489855fbc87d37168150dd7912a"
+
+[[source]]
+id = "aosp-latinime"
+name = "Android Open Source Project LatinIME 的英文、德文、法文、西班牙文及意大利文詞表"
+url = "https://android.googlesource.com/platform/packages/inputmethods/LatinIME"
+version = "commit 127336e9f29d69607eab55982324b210279ae8c5（en_US、de、fr、es、it 詞表 version 54）"
+license = "Apache-2.0"
+license_file = "NOTICE"
+used_for = ["english.tsv", "languages.tsv", "en2zh.tsv", "freq.tsv", "jyutping.tsv", "pinyin.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "英文、德文、法文、西班牙文及意大利文的詞彙與詞頻來自 Android Open Source Project 的 LatinIME 詞表，Copyright (c) 2008 The Android Open Source Project。專案標示 Apache License 2.0。另附聲明「Includes Dictionaries © Lexiteria LLC. Used by permission.」。hoho type 篩選詞條、保留原來寫法，建立省略重音符號的輸入碼並換算詞頻。"
+note = "五份詞表早於加入 Lexiteria 字典的提交，該次亦修改英文和法文。Android.bp 列 Apache-2.0，NOTICE 另載 Lexiteria 聲明而未逐檔劃分。保留完整 NOTICE。英文詞頻也用於篩選專名及譯詞，間接影響中文詞表。原件以 base64 傳送，解碼後核對 gzip 檔。"
+base_url = "https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/127336e9f29d69607eab55982324b210279ae8c5/"
+url_suffix = "?format=TEXT"
+encoding = "base64"
+evidence_url = "https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/127336e9f29d69607eab55982324b210279ae8c5/Android.bp"
+
+[[source.file]]
+path = "dictionaries/de_wordlist.combined.gz"
+sha256 = "07ae553cd55f9901412065bad7617379908ed5f2a701d226ffde85a9b8ffd5c0"
+
+[[source.file]]
+path = "dictionaries/fr_wordlist.combined.gz"
+sha256 = "cc917a0a81acab0ea12089c2fb06b5c6be98c75f23a7605bfdbbeb698abfd65e"
+
+[[source.file]]
+path = "dictionaries/es_wordlist.combined.gz"
+sha256 = "889ad52bce2933e2a30a0560b8d5a76f5334500e776a7db7c7cb3e9e79fc2652"
+
+[[source.file]]
+path = "dictionaries/it_wordlist.combined.gz"
+sha256 = "4ac1fa3b112130416843f5abc2a61fdbd2395a41fb6a719790cd7c45934218ec"
+
+[[source.file]]
+path = "dictionaries/en_US_wordlist.combined.gz"
+sha256 = "0f78dd455b532be169a23f233227b811fabced4b5bd7fc9c40cc05839793bcbd"
+
+[[source.file]]
+path = "NOTICE"
+sha256 = "d04394c729fc9fda050d5733d8ee11663fb54fe54d94532de968cf85c1cc42fb"
+
+[[source]]
+id = "ecdict"
+name = "ECDICT（Free English to Chinese Dictionary Database）"
+url = "https://github.com/skywind3000/ECDICT"
+version = "核對版本 39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+license = "MIT"
+license_file = "data/own/ECDICT-LICENSE.txt"
+used_for = ["english.tsv", "en2zh.tsv", "freq.tsv", "jyutping.tsv", "pinyin.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "部分英文字頭參照 ECDICT，Copyright (c) 2025 Linwei，MIT License。專案另補用詞，按香港用字編寫中文譯詞。"
+note = "速成 Pro 2.1 的英文字頭及詞形以指定版本重新核對。只比對 word 和 exchange，沒有收錄該 CSV 的原文釋義。下列 11 個詞頭獨立列作現版保留的補充拼寫。歷史匯入提交未記錄。英文字頭經專名篩選間接影響中文詞表。inflections.tsv 只存檔。"
+reference_url = "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv"
+reference_sha256 = "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc"
+supplemental_keys = ["autocorrect", "chatbot", "collab", "cybersecurity", "framerate", "fullstack", "livestream", "onboarding", "vlogger", "webinar", "workflows"]
+
+[[source]]
+id = "emoji-common"
+name = "常用 emoji 的次序（hoho type 自己的表 data/own/emoji-common.tsv）"
+url = "data/own/emoji-common.tsv"
+version = "2026-11-17，99 個"
+license = "hoho type 自己的"
+used_for = ["emoji.tsv"]
+attribution = "不用署名：hoho type 自己編的次序。emoji 本身是 Unicode 的字元。"
+note = "不下載，沒有外來的內容。打 emoji 時選單頭 99 個 emoji 的次序，由團隊整理，按一般對 emoji 使用頻率的認識排，沒有抄錄任何統計表或別人的清單。預設以文字顯示的字（❤ ☺ ♥ ❣ ✌ ☀ ☹）後面加 U+FE0F。build.py 把它和 own/emoji.tsv 其他的 emoji 合成 emoji.tsv 的 emoji 一行。"
+
+[[source]]
+id = "common-voice"
+name = "Mozilla Common Voice 的粵語（yue）和香港中文（zh-HK）句子"
+url = "https://github.com/common-voice/common-voice"
+version = "commit b62aa0f89a59bbaa839d591e3a307e15282fb3ff"
+license = "CC0-1.0"
+license_file = "LICENSE"
+used_for = ["freq.tsv"]
+attribution = "粵語詞頻的一部份統計自 Mozilla Common Voice 的句子（server/data/yue 和 server/data/zh-HK 的 sentence-collector.txt），由 Common Voice 的貢獻者以 CC0 1.0 放入公有領域，不要求署名。hoho type 只取詞語和字的次數。"
+note = "只用 repo 裏公開的句子檔，不用要登入和接受條款才下載得到的語音資料集。LICENSE 是 server/data/LICENSE（CC0 1.0）；README.md 的「Licensing and content source」寫明 /server/data 的句子以 CC0 發佈，repo 的程式是 MPL-2.0（沒有用）。不用 zh-HK 的 mtr.txt（同一個句式重複二百多次，會扭曲詞頻）、hkgov.txt 和 advertise.txt（看來取自政府新聞稿和廣告，貢獻者有沒有權以 CC0 發佈不清楚）。sentence-collector.txt 是貢獻者逐句提交的，Common Voice 要求提交的人確認句子屬公有領域，但沒有逐句核實。"
+base_url = "https://raw.githubusercontent.com/common-voice/common-voice/b62aa0f89a59bbaa839d591e3a307e15282fb3ff/"
+
+[[source.file]]
+path = "server/data/yue/sentence-collector.txt"
+save_as = "yue-sentence-collector.txt"
+sha256 = "645d6a544634db879cef9d38e13ce58b7cef91772ba4d2ae6f6f674dbeb02a8b"
+
+[[source.file]]
+path = "server/data/zh-HK/sentence-collector.txt"
+save_as = "zh-HK-sentence-collector.txt"
+sha256 = "0c537e9d65c1f1de10d70a1e0989d929b557628d975bf480d8b3b6fcc6291f26"
+
+[[source.file]]
+path = "server/data/LICENSE"
+sha256 = "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c"
+
+[[source.file]]
+path = "README.md"
+sha256 = "8a64679b9ba392f0517ddb0c708f71f6cc9f4d792ef34bcea10c2b856313c001"
+
+[[source]]
+id = "hk-title-tones"
+name = "香港姓氏稱呼變調補充"
+url = "data/own/hk-title-tones.tsv"
+version = "2026-12-13"
+license = "hoho type 自己的"
+used_for = ["tones.tsv"]
+attribution = "按香港口語稱呼用法整理，字表讀音沿用粵拼字典。"
+note = "不下載。只供粵語同音搜尋，不改單字本調或一般輸入的讀音份額。"
+
+[[source]]
+id = "simple-icons"
+name = "Simple Icons"
+url = "https://github.com/simple-icons/simple-icons/tree/15.0.0"
+version = "15.0.0"
+license = "CC0-1.0"
+used_for = ["languages.tsv"]
+attribution = "Simple Icons contributors"
+note = "只取 title 作為品牌及開發工具名稱，不收圖示或其他資源。"
+base_url = "https://raw.githubusercontent.com/simple-icons/simple-icons/15.0.0/data/"
+
+[[source.file]]
+path = "simple-icons.json"
+sha256 = "9472e41ecfdf3b01470fad32d83d614d6dfff47c541345de2caf918091e6fa59"
+
+[[source]]
+id = "natural-earth"
+name = "Natural Earth"
+url = "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+version = "1:10m Populated Places 5.1.2"
+license = "Public domain"
+used_for = ["languages.tsv"]
+attribution = "Made with Natural Earth"
+note = "城市和城鎮的英文名 NAME_EN，按 SCALERANK 排列補完。"
+base_url = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/"
+
+[[source.file]]
+path = "ne_10m_populated_places.geojson"
+sha256 = "9b8e3de09048ef00dfc70357dbb9fa324493f214b5e0ae4daf1aa79a8d10116b"
+
+[[source]]
+id = "japan-post"
+name = "日本郵便株式会社（住所の郵便番号）"
+url = "https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html"
+version = "2026-11-30 UTF-8"
+license = "日本郵便（著作権不主張・自由配布）"
+license_file = "https://www.post.japanpost.jp/service/search/zipcode/download/utf-readme.html"
+used_for = ["postal.tsv"]
+attribution = "日本郵便株式会社「住所の郵便番号」。日本郵便對郵遞區號資料不主張著作權，允許自由分發。hoho type 合併地址欄位，省略適用範圍及例外說明。"
+note = "使用全國一括 UTF-8 原始 ZIP，按版本隨附快照。不含個別事業所專用郵遞區號。"
+kind = "snapshot"
+base_url = "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/"
+
+[[source.file]]
+path = "utf_ken_all.zip"
+sha256 = "a091fca4727f031abdf17235f6835984de6e4a8f14b053e9c5424d6aa1108cf4"
+
+[[source]]
+id = "proper-names"
+name = "hoho type 常用專名及多語詞彙補充表"
+url = "data/own/proper-names.tsv"
+version = "2026-12-13"
+license = "hoho type 自己的"
+used_for = ["languages.tsv"]
+attribution = "按使用者提供的品牌例子及常用字詞自行整理，保留字詞本來的大小寫和標點。"
+note = "不下載。以語言或專名類型、顯示字詞及可選別碼組成。"
+
+[[source]]
+id = "wikidata"
+name = "Wikidata 的標籤和別名"
+url = "https://www.wikidata.org/"
+version = "2026-11-13 查詢（Wikidata Query Service 和 wbgetentities）"
+license = "CC0-1.0"
+license_file = "https://www.wikidata.org/wiki/Wikidata:Copyright"
+used_for = ["en2zh.tsv", "freq.tsv", "jyutping.tsv", "pinyin.tsv", "zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv", "languages.tsv"]
+attribution = "專有名詞的英文名和中文名來自 Wikidata（https://www.wikidata.org/）的標籤和別名，以 CC0 1.0 放入公有領域，不要求署名。hoho type 揀了有名的項目，統一了用字。"
+note = "不經 fetch.py 平常的下載：`fetch.py --wikidata` 才上網，照下面的查詢重取。Wikidata 是活的資料，重取的內容每次不同，重取後要把新的 sha256 和日期填回這裏。查詢用 User-Agent hoho-type-data/0.1，逐個發出，兩個查詢最少相隔 65 秒（Wikimedia 把 Query Service 限到每分鐘一個查詢），被拒絕就等 65 秒再試。items.tsv 是各 items 查詢合併的結果（編號、sitelink 數目、P31、地區標籤）；classes.tsv 是各 classes 查詢合併的結果（類別、它屬於的類別名）；labels.jsonl 是按 scripts/wikidata.py 的門檻揀出的項目的標籤（en、zh-hk、yue、zh-hant、zh、zh-tw）和英文別名，由 wbgetentities 每次 50 個取回。"
+kind = "query"
+
+[[source.file]]
+path = "items.tsv"
+sha256 = "2131a749641db0572ed1263b3e39ae69d5722f265afd76e6364e36a287addafe"
+
+[[source.file]]
+path = "classes.tsv"
+sha256 = "d84b38dc63dd3a0d1a133941745876ee1c33503353dcc2dc2aa6190c7c1cf7c9"
+
+[[source.file]]
+path = "labels.jsonl"
+sha256 = "0613d68ce29e0204cdff99f70eece3c1e8ef371273dcf70893687398cf0f2818"
+# CC0-1.0 快照只移除含 @ 的英文別名，以下為解壓後的 SHA-256。
+snapshot_sha256 = "36a11b1312686922454105f445471bd3b5c2cc3a7f4938e4578923979ec7ae84"
+
+[[source.query]]
+name = "sitelinks"
+kind = "items"
+batches = [[25, 26], [27, 28], [29, 30], [31, 32], [33, 36], [37, 40], [41, 45], [46, 55], [56, 70], [71, 100], [101, 1600]]
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?sl { %VALUES% } ?item wikibase:sitelinks ?sl . OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "brand"
+kind = "items"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P31/wdt:P279* wd:Q431289 ; wikibase:sitelinks ?sl . FILTER(?sl >= 6 && ?sl < 25) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "hk-p17"
+kind = "items"
+tag = "hk"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P17 wd:Q8646 ; wikibase:sitelinks ?sl . FILTER(?sl >= 1) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "hk-p131"
+kind = "items"
+tag = "hk"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P131+ wd:Q8646 ; wikibase:sitelinks ?sl . FILTER(?sl >= 1) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "hk-other"
+kind = "items"
+tag = "hk"
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?p { wdt:P27 wdt:P495 wdt:P159 } ?item ?p wd:Q8646 ; wikibase:sitelinks ?sl . FILTER(?sl >= 2) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "mo-p17"
+kind = "items"
+tag = "mo"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P17 wd:Q14773 ; wikibase:sitelinks ?sl . FILTER(?sl >= 2) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "jp-p17-a"
+kind = "items"
+tag = "jp"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P17 wd:Q17 ; wikibase:sitelinks ?sl . FILTER(?sl >= 8 && ?sl < 20) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "jp-p17-b"
+kind = "items"
+tag = "jp"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P17 wd:Q17 ; wikibase:sitelinks ?sl . FILTER(?sl >= 20) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "jp-other"
+kind = "items"
+tag = "jp"
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?p { wdt:P27 wdt:P495 } ?item ?p wd:Q17 ; wikibase:sitelinks ?sl . FILTER(?sl >= 12) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "tw"
+kind = "items"
+tag = "tw"
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?p { wdt:P17 wdt:P27 wdt:P495 } ?item ?p wd:Q865 ; wikibase:sitelinks ?sl . FILTER(?sl >= 12) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "cn-p17-a"
+kind = "items"
+tag = "cn"
+batches = [[20, 27], [28, 39]]
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?sl { %VALUES% } ?item wikibase:sitelinks ?sl ; wdt:P17 wd:Q148 . OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "cn-p17-b"
+kind = "items"
+tag = "cn"
+sparql = 'SELECT ?item ?sl ?class WHERE { ?item wdt:P17 wd:Q148 ; wikibase:sitelinks ?sl . FILTER(?sl >= 40) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "cn-other"
+kind = "items"
+tag = "cn"
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?p { wdt:P27 wdt:P495 } ?item ?p wd:Q148 ; wikibase:sitelinks ?sl . FILTER(?sl >= 20) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "kr"
+kind = "items"
+tag = "kr"
+sparql = 'SELECT ?item ?sl ?class WHERE { VALUES ?p { wdt:P27 wdt:P495 } ?item ?p wd:Q884 ; wikibase:sitelinks ?sl . FILTER(?sl >= 25) OPTIONAL { ?item wdt:P31 ?class } }'
+
+[[source.query]]
+name = "classes-org"
+kind = "classes"
+roots = { Q43229 = "org" }
+sparql = 'SELECT ?item ?root WHERE { VALUES ?root { wd:Q43229 } ?item wdt:P279* ?root }'
+
+[[source.query]]
+name = "classes-things"
+kind = "classes"
+roots = { Q431289 = "brand", Q4830453 = "business", Q95074 = "character", Q11424 = "work", Q15416 = "work", Q5398426 = "work", Q7889 = "work", Q482994 = "work", Q7366 = "work", Q134556 = "work", Q7725634 = "work", Q8274 = "work", Q1107 = "work", Q1004 = "work", Q25379 = "work", Q196600 = "work", Q24856 = "work", Q7058673 = "work", Q3231690 = "product", Q7397 = "product", Q10929058 = "product", Q811701 = "product", Q35127 = "product", Q9143 = "product", Q9135 = "product", Q3220391 = "product", Q19723451 = "product", Q22811534 = "product" }
+sparql = 'SELECT ?item ?root WHERE { VALUES ?root { wd:Q431289 wd:Q4830453 wd:Q95074 wd:Q11424 wd:Q15416 wd:Q5398426 wd:Q7889 wd:Q482994 wd:Q7366 wd:Q134556 wd:Q7725634 wd:Q8274 wd:Q1107 wd:Q1004 wd:Q25379 wd:Q196600 wd:Q24856 wd:Q7058673 wd:Q3231690 wd:Q7397 wd:Q10929058 wd:Q811701 wd:Q35127 wd:Q9143 wd:Q9135 wd:Q3220391 wd:Q19723451 wd:Q22811534 } ?item wdt:P279* ?root }'
+
+[[source.query]]
+name = "classes-admin"
+kind = "classes"
+roots = { Q56061 = "admin", Q486972 = "admin" }
+sparql = 'SELECT ?item ?root WHERE { VALUES ?root { wd:Q56061 wd:Q486972 } ?item wdt:P279* ?root }'
+
+[[source.query]]
+name = "classes-places"
+kind = "classes"
+roots = { Q618123 = "place", Q811979 = "place" }
+sparql = 'SELECT ?item ?root WHERE { VALUES ?root { wd:Q618123 wd:Q811979 } ?item wdt:P279* ?root }'
+
+[[source]]
+id = "mozc"
+name = "Mozc 的開源日文字典、接續成本和文節規則"
+url = "https://github.com/google/mozc"
+version = "commit a4541df29db443b49f81cf54665873b68fde9efa"
+license = "BSD-3-Clause；字典另含 IPAdic 的條款（NAIST、ICOT）和沖縄辞書（Public Domain）"
+license_file = "LICENSE"
+used_for = ["ja_words.tsv", "ja_matrix.tsv", "ja_pos.tsv", "ja_segment.tsv"]
+attribution = "日文的詞、成本、接續成本和文節規則來自 Mozc（https://github.com/google/mozc），Copyright 2010-2018, Google Inc.，BSD 3-Clause License；詞彙以 IPAdic（Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology，另含 ICOT Free Software 的條款）和沖縄辞書（Public Domain）為底。授權和免責條款全文見 data/own/MOZC-LICENSE.txt。hoho type 改了格式，沒有收讀音訂正的條目。"
+note = "字典另附 IPAdic 條款。LICENSE 全文另存一份在 data/own/MOZC-LICENSE.txt（入 git），app 的資料來源一頁要整份列出。只取 dictionary_oss 的十個字典檔、接續成本、id.def 和兩個規則檔；不取 suffix.txt、reading_correction.tsv 和其他資料。"
+base_url = "https://raw.githubusercontent.com/google/mozc/a4541df29db443b49f81cf54665873b68fde9efa/"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary00.txt"
+sha256 = "9e07ce292932c4fff327ed8cb06274c09acca556bd8bdf7c7ef1f6173eae3b61"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary01.txt"
+sha256 = "836fd5fd8399510de0d8ef7b33be913cca6bbaee7b712cc8045fba03f4c75a89"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary02.txt"
+sha256 = "93943858d0cfd092b849a78def6901eaf228177e1ac5663544e865a3a1e45a9e"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary03.txt"
+sha256 = "cb9f1b0b4a7550d682d86244a021cd17e0b15366328819e69135b5f183a1a24b"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary04.txt"
+sha256 = "9fdc4e3948d03463de13ab5782adffbc11dd06e934cb80138c5920029cd3d2f6"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary05.txt"
+sha256 = "199e3b0f050b691823ae7ba943090d437f51af6436b27c5f3dc69cafa12000e4"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary06.txt"
+sha256 = "b95b14f7770ae2a824bc8e9fad8b03c1bc45c504f93a36554b8b56daa0368d2a"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary07.txt"
+sha256 = "7f53649b529d4c8c495d3a8dd9c4d489dfe7696080f7423107ff01331174be48"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary08.txt"
+sha256 = "50a31bb5fc1646721b00be371a5695dffab1292bda143e1e59cc70cbbdd8643f"
+
+[[source.file]]
+path = "src/data/dictionary_oss/dictionary09.txt"
+sha256 = "4e5fcd4cbfbf11395166a37b506f547fc54d20edc0884f5184ecd3fc705f0d9a"
+
+[[source.file]]
+path = "src/data/dictionary_oss/connection_single_column.txt"
+sha256 = "68823a1f6617372ccb89afdbcb334d7a0bcfa82c9c5dda03fc1f80f1cab5c48e"
+
+[[source.file]]
+path = "src/data/dictionary_oss/id.def"
+sha256 = "07a05a268c3783b7e02b36e4aa591555a2dd19a1f3c93891576740761c154f2d"
+
+[[source.file]]
+path = "src/data/rules/segmenter.def"
+sha256 = "faf14ec987a12e36c796b35b4f84e210c6a780f5ae52bddc7f80accc58861b21"
+
+[[source.file]]
+path = "src/data/rules/boundary.def"
+sha256 = "719f743267e274dab050c75f2578854fa2a391ecc99e0f456ca10db5b8043c89"
+
+[[source.file]]
+path = "LICENSE"
+sha256 = "44cdd923b91ea9199293abecc2762c70c87dbf1e581c027a94c416368d1a648c"
+
+[[source]]
+id = "omw-en"
+name = "Princeton WordNet 3.0（Open Multilingual Wordnet 2.0 的 omw-en）"
+url = "https://github.com/omwn/omw-data"
+version = "omw-data v2.0 發行檔 omw-en-2.0.tar.xz（WordNet 3.0）"
+license = "WordNet License（WordNet 3.0）"
+license_file = "data/own/WORDNET-LICENSE.txt"
+used_for = ["zh2en.tsv", "ja2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "en2ja.tsv"]
+attribution = "英文的詞和意思來自 Princeton WordNet 3.0（經 Open Multilingual Wordnet 2.0 的 omw-en），WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. 授權和免責條款全文見 data/own/WORDNET-LICENSE.txt（app 的資料來源一頁要整份列出）。hoho type 只取詞、意思的編號、sense 次序和語料次數，重新排了次序。"
+note = "採用 WordNet 授權。壓縮檔不解開：build.py 用 tarfile 在記憶體裏讀 omw-en/omw-en.xml（WN-LMF 格式，只當 XML 文字讀）。壓縮檔內的 LICENSE 原樣存在 data/own/WORDNET-LICENSE.txt。不可用 Princeton 的名字宣傳。"
+base_url = "https://github.com/omwn/omw-data/releases/download/v2.0/"
+
+[[source.file]]
+path = "omw-en-2.0.tar.xz"
+sha256 = "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc"
+
+[[source]]
+id = "cow"
+name = "Chinese Open Wordnet 1.1"
+url = "https://github.com/bond-lab/cow"
+version = "v1.1 發行檔 cow-1.1.tar.xz"
+license = "WordNet 式授權（COW）"
+license_file = "data/own/COW-LICENSE.txt"
+used_for = ["zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "en2ja.tsv"]
+attribution = "中文的詞和意思來自 Chinese Open Wordnet 1.1，Copyright 2013–2014 Francis Bond、Shan Wang，2015–2022 Francis Bond、Luís Morgado da Costa，2023–2026 Francis Bond。授權和免責條款全文見 data/own/COW-LICENSE.txt（app 的資料來源一頁要整份列出）。hoho type 把詞轉成繁體香港用字，去掉形容詞的「的」字尾。"
+note = "採用 WordNet 授權。簡體，用 OpenCC 轉繁。只取詞和意思的編號，不取拼音（拼音來自 CC-CEDICT，是 CC BY-SA）。壓縮檔不解開，build.py 在記憶體裏讀 cow/cow-1.1.xml。"
+base_url = "https://github.com/bond-lab/cow/releases/download/v1.1/"
+
+[[source.file]]
+path = "cow-1.1.tar.xz"
+sha256 = "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e"
+
+[[source]]
+id = "wnja"
+name = "Japanese WordNet 2.1"
+url = "https://github.com/bond-lab/wnja"
+version = "v2.1 發行檔 wnja-2.1.tar.xz"
+license = "WordNet 式授權（Japanese WordNet）"
+license_file = "data/own/JAPANESE-WORDNET-LICENSE.txt"
+used_for = ["zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "日文的詞和意思來自 Japanese WordNet 2.1，Copyright 2009–2011 NICT，2012–2026 Francis Bond、Takayuki Kuribayashi。授權和免責條款全文見 data/own/JAPANESE-WORDNET-LICENSE.txt（app 的資料來源一頁要整份列出）。hoho type 篩選可信度至少 0.8 的詞義並重新排序。"
+note = "採用 WordNet 授權。取可信度至少 0.8 的 sense，未填分數視作 1.0。不取讀音。不可用 NICT 的名字宣傳。壓縮檔不解開，build.py 在記憶體裏讀 wnja/wnja-2.1.xml。"
+base_url = "https://github.com/bond-lab/wnja/releases/download/v2.1/"
+
+[[source.file]]
+path = "wnja-2.1.tar.xz"
+sha256 = "e6f141db243a78c729f5ef29a0dd2bdf434087dae170ad49b01034f19d9ff584"
+
+[[source]]
+id = "cantonese-wordnet"
+name = "Cantonese Wordnet"
+url = "https://github.com/lmorgadodacosta/CantoneseWN"
+version = "commit 6434cbc1d692d3061266352aa223a8df4a9c883e"
+license = "CC-BY-4.0"
+license_file = "README.md"
+used_for = ["zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "en2ja.tsv"]
+attribution = "粵語的詞和意思來自 Cantonese Wordnet（Joanna Ut-Seong Sio、Luís Morgado da Costa），以 CC BY 4.0 授權（https://creativecommons.org/licenses/by/4.0/）；引用 Sio, Joanna Ut-Seong & Morgado da Costa, Luis (2019). Building the Cantonese Wordnet. Proceedings of the Tenth Global Wordnet Conference (GWC 2019), pp. 206-215。hoho type 有改動：統一了用字，去掉形容詞的「嘅」字尾，只取詞和意思的編號。"
+note = "repo 沒有 LICENSE 檔，README.md 的 License 一節是授權聲明，XML 的 license 欄也是 CC BY 4.0。不取粵拼。"
+base_url = "https://raw.githubusercontent.com/lmorgadodacosta/CantoneseWN/6434cbc1d692d3061266352aa223a8df4a9c883e/"
+
+[[source.file]]
+path = "cantown.xml"
+sha256 = "660debb24d51a439de758cfc80dd4d2bcfc9f2b5cad6d83f68c1206be48865d9"
+
+[[source.file]]
+path = "README.md"
+sha256 = "1d301f8931bf687e81f5b145a78170059d07a9849f7d20048a71587c68cca093"
+
+[[source]]
+id = "gatitos"
+name = "GATITOS（Google SMOL 資料集的詞彙部份）的粵語"
+url = "https://huggingface.co/datasets/google/smol"
+version = "revision fdaff3a1a019f89fa30a562a85d7c1d3e9150444"
+license = "CC-BY-4.0"
+license_file = "README.md"
+used_for = ["zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "粵語詞的英文和書面語對照來自 Google 的 SMOL 資料集的 GATITOS（https://huggingface.co/datasets/google/smol），以 CC BY 4.0 授權（https://creativecommons.org/licenses/by/4.0/）；粵語部份由 Mingfei Lau、Jonathan Eng 等義務譯者翻譯。引用 Jones et al. (2023) Bilex Rx: Lexical Data Augmentation for Massively Multilingual Machine Translation（arXiv:2303.15265）和 Caswell et al. (2025) SMOL（arXiv:2502.12301）。hoho type 有改動：統一了用字，重新排了次序。"
+note = "README.md 是資料卡，開頭寫 license: cc-by-4.0。只用 gatitos 的 yue_en、en_yue、yue_zh-Hant 三個檔；不用 smolsent、smoldoc（句子）。沒有日文。"
+base_url = "https://huggingface.co/datasets/google/smol/resolve/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/"
+
+[[source.file]]
+path = "gatitos/yue_en.jsonl"
+sha256 = "a97345187c38da9a499867e45f3e101c8f71d2f0440942e5590038da4d2dedb6"
+
+[[source.file]]
+path = "gatitos/en_yue.jsonl"
+sha256 = "d183638b67bd4a43892f8c4b6d0a1889db85c9392ec39e068a2f5defedab6007"
+
+[[source.file]]
+path = "gatitos/yue_zh-Hant.jsonl"
+sha256 = "eb7ff7ab87d8d9d91a58c69e9b3149313edcf3142863e6b91db74220982936d1"
+
+[[source.file]]
+path = "README.md"
+sha256 = "ed1996cb6e9b01b5f4588bd7d9ae5ed642d278d26d5795e20d176540b6a88b85"
+
+[[source]]
+id = "kfcd"
+name = "開放粵語詞典（粵拼版）"
+url = "https://www.kaifangcidian.com/xiazai/"
+version = "2021 年 7 月 14 日的檔（cidian_zhyue-kfcd.zip）"
+license = "CC-BY-3.0"
+license_file = "cidian_zhyue-kfcd.zip"
+license_header = "cidian_zhyue-ft-kfcd-yp-2021714.txt"
+used_for = ["zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv"]
+attribution = "粵語詞的國語解釋來自開放粵語詞典（© 2013 kaifangcidian.com，http://www.kaifangcidian.com），以創作共用「署名 3.0」授權（https://creativecommons.org/licenses/by/3.0/）。hoho type 有改動：只取國語解釋，用來把粵語詞連到其他來源的書面語詞。"
+note = "檔頭、官方粵語版權頁與下載頁的授權相符。讀繁體粵拼版的短詞對照，間接影響反向翻譯和排序。完整檔頭隨產品署名保留，沒有把原詞典或例句放進源碼。"
+base_url = "https://www.kaifangcidian.com/xiazai/"
+evidence_url = "https://www.kaifangcidian.com/yue/cc/"
+
+[[source.file]]
+path = "cidian_zhyue-kfcd.zip"
+sha256 = "7ae8f790b2d93931573a090f41e1298e74e59bec91128b937b0e47a310b8aad0"
+
+[[source]]
+id = "cldr"
+name = "Unicode CLDR（cldr-json）的地區、語言、貨幣、日期、單位及 Emoji 短名稱"
+url = "https://github.com/unicode-org/cldr-json"
+version = "tag 49.0.0（commit a4b67247b446fd51b475991017a2481911210c60）"
+license = "Unicode-3.0"
+license_file = "LICENSE"
+used_for = ["zh2en.tsv", "zh2ja.tsv", "ja2zh.tsv", "ja2en.tsv", "en2ja.tsv", "languages.tsv"]
+attribution = "國家和地區、語言、貨幣、星期、日期欄位、單位及 Emoji 短名稱來自 Unicode CLDR 49（cldr-json），Copyright © 2015-2024 Unicode, Inc.，以 Unicode License V3 授權。hoho type 以相同識別碼配對各語言的名稱，統一空白及大小寫，篩選後用於輸入及翻譯。"
+note = "中、英、日、韓、德、法、西、意八種語言，zh-Hant-HK 沒有的名稱照 CLDR 的繼承用 zh-Hant。Emoji 只取文字短名稱，不含圖像。"
+base_url = "https://raw.githubusercontent.com/unicode-org/cldr-json/a4b67247b446fd51b475991017a2481911210c60/"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/en/territories.json"
+save_as = "en-territories.json"
+sha256 = "1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/en/languages.json"
+save_as = "en-languages.json"
+sha256 = "6180f817207decbc0f9cd0deb34ed0bad3256ff4d03c3c4252706285e8636b88"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/en/currencies.json"
+save_as = "en-currencies.json"
+sha256 = "50c29c39b6d54444e2e0e72245c22e75ff567d85060da9a531e3590aa4064f66"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/en/units.json"
+save_as = "en-units.json"
+sha256 = "b50951e1c77d9e68704c1c2768ae5eed7540a7adbbb6d774c7dcb6500cbd603c"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/en/ca-gregorian.json"
+save_as = "en-ca-gregorian.json"
+sha256 = "af4b5ba655c60273905d86bdd45dae8c75e991ad54878add76cee0b420294f94"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/en/dateFields.json"
+save_as = "en-dateFields.json"
+sha256 = "4fcaa5f74d743a0bc734a556638c687ee7607824cc763be0f746a20d36e9cb0c"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/ja/territories.json"
+save_as = "ja-territories.json"
+sha256 = "2e9976a1d5e6a02e48b5a5c18987bd6246b0a21369513386bb5874a6887056d2"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/ja/languages.json"
+save_as = "ja-languages.json"
+sha256 = "c3ad61ac4738e2879e116c16a1a8d20f610941dfc7544e75b84a027a4d068715"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/ja/currencies.json"
+save_as = "ja-currencies.json"
+sha256 = "b2c7f45398ba1dd45eeae99c06acf4e352b87d9bfb31e8bf543d01dc32181c0c"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/ja/units.json"
+save_as = "ja-units.json"
+sha256 = "a9b01c9ff2f6cf3a9eec912d49b5eaba7626f6783a7a61f467ab453cd7210469"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/ja/ca-gregorian.json"
+save_as = "ja-ca-gregorian.json"
+sha256 = "2b24156ac6cf7a02fa7e8fb680225e07fc6fe3589aa6c95b9cf02a596e237434"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/ja/dateFields.json"
+save_as = "ja-dateFields.json"
+sha256 = "fb7212f580f4fe03994e1e7e11ae3106c7ee9b4968002ea72d7f63d73c081f0c"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/zh-Hant-HK/territories.json"
+save_as = "zh-Hant-HK-territories.json"
+sha256 = "92b9ae00ee9d8bc455e001db5efc03ce0975c367155fb6fdd312f8b5cd8c2e63"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/zh-Hant-HK/languages.json"
+save_as = "zh-Hant-HK-languages.json"
+sha256 = "d3c01fd77c773998d275321cebae84cd680c62fe774bfcb159e92f48baf5536e"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/zh-Hant-HK/currencies.json"
+save_as = "zh-Hant-HK-currencies.json"
+sha256 = "37584dcb821da0f532b7c007496dfe2a64e2ba6cfa5459507bba530f9f9e4ef3"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/zh-Hant-HK/units.json"
+save_as = "zh-Hant-HK-units.json"
+sha256 = "463f8b9d28699227c2c59f97e87bea1cfe37c2776ae909af698e932438219cf6"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/zh-Hant-HK/ca-gregorian.json"
+save_as = "zh-Hant-HK-ca-gregorian.json"
+sha256 = "b9f58088e1cf82a232ccb0353079fda0488da3111f4dde04a77a4755894f30a4"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/zh-Hant-HK/dateFields.json"
+save_as = "zh-Hant-HK-dateFields.json"
+sha256 = "fda38443b121d8b4d54267e57acd70f8ab2bedb6b5a61dd21bc8112e716f82d2"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/zh-Hant/territories.json"
+save_as = "zh-Hant-territories.json"
+sha256 = "2a316ff8da8e54295d4d13ec76e1b6e9d07f3a1a11c76af2ac85ec7d6a7960c6"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/zh-Hant/languages.json"
+save_as = "zh-Hant-languages.json"
+sha256 = "f8162cee42121fdffb9b36ed20ccb85193559732d0b69422daf335c3d9a4b450"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/zh-Hant/currencies.json"
+save_as = "zh-Hant-currencies.json"
+sha256 = "e73609919627c7403c470d37b3d30cc8f5f1e6df0da68624756a466768c8b7d8"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/zh-Hant/units.json"
+save_as = "zh-Hant-units.json"
+sha256 = "95e20c5ce4c66d559208a6b30a43cc6e40733bc4d2764af27a53e4f2769a931e"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/zh-Hant/ca-gregorian.json"
+save_as = "zh-Hant-ca-gregorian.json"
+sha256 = "c387c7751521d62e12d2e395dd1a79b051bdfd47627bb2bfaf7de7594edd1119"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/zh-Hant/dateFields.json"
+save_as = "zh-Hant-dateFields.json"
+sha256 = "dd2dc23069f5ec844ec60b6f234fe56c22025be6a47b838e29748db484096061"
+
+[[source.file]]
+path = "LICENSE"
+sha256 = "220ba0e1c43b99530d2d5bdb892a99dca0989414f51ab695ecd90163eaa1ec3b"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/ko/territories.json"
+save_as = "ko-territories.json"
+sha256 = "47b2f98d9cbf823068b0594074fe5db7fde80f9baf6a8038bd24ed81aefe7829"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/ko/languages.json"
+save_as = "ko-languages.json"
+sha256 = "8cb88085df66df3eac87402f0f6d41ea18a54af62e0c6c2d1c1e32ae38e2f10d"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/ko/currencies.json"
+save_as = "ko-currencies.json"
+sha256 = "365543899b6a2494e3c741ac46fad90c0644ff951547a051cd10c7018020dd26"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/ko/units.json"
+save_as = "ko-units.json"
+sha256 = "785360f1efebed983be5cd5be9a8a681aaed3ad38584c13ce18a268d4bd11c37"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/ko/ca-gregorian.json"
+save_as = "ko-ca-gregorian.json"
+sha256 = "4529762675b680cc82d7facd4412acd1c3d5f734d7b7c05490dbca2c80d8b502"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/ko/dateFields.json"
+save_as = "ko-dateFields.json"
+sha256 = "af477074cc0347a9184b1933e2f93028696e26420ba15d1a68909cbcebcc9e2d"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/de/territories.json"
+save_as = "de-territories.json"
+sha256 = "e5b7a831cd70afeaad10a56360c08e2d970e9fe79f254ee8d937a7dfa13686b7"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/de/languages.json"
+save_as = "de-languages.json"
+sha256 = "712b2659074ef04e75e54c0cb7502e3a63dcd473c47e989a65300175b6ef9f83"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/de/currencies.json"
+save_as = "de-currencies.json"
+sha256 = "3789758ee750ddd2a3aa27f6610eae40e5f70cd585b6573ad1e5734f743e5d00"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/de/units.json"
+save_as = "de-units.json"
+sha256 = "ac78046efa528948fe2d97fe4910358fbbd26ce9298390f90643b479a6dce8a2"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/de/ca-gregorian.json"
+save_as = "de-ca-gregorian.json"
+sha256 = "f3552b08e094f33fdebfca68e2c13e8f2b257e6359081bf88b968d00c3f038e9"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/de/dateFields.json"
+save_as = "de-dateFields.json"
+sha256 = "80b32cf55be64c7e5b0c2b909789bf7ed4f633e5a90dd2b11e52f30a2662fb19"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/fr/territories.json"
+save_as = "fr-territories.json"
+sha256 = "42d67b78cb74ffe87380db1d702d06be995c3082d7f711ffd6e75a721133c5e0"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/fr/languages.json"
+save_as = "fr-languages.json"
+sha256 = "49c4f489e321f62ec64e3950045225a6aa2d4accc71584dfde262083679215d9"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/fr/currencies.json"
+save_as = "fr-currencies.json"
+sha256 = "c0445e7d65373794f9a1616c52867e90f790a843769957db064253c37d8f460f"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/fr/units.json"
+save_as = "fr-units.json"
+sha256 = "be6d3bb82e411565fa4a88441e48531a33d97a3bc2d41cabf40436afc087507e"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/fr/ca-gregorian.json"
+save_as = "fr-ca-gregorian.json"
+sha256 = "8abdc66eaf000f18dd4903aee02287118a05c37fd67c89a7acaa0a61dc98b66d"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/fr/dateFields.json"
+save_as = "fr-dateFields.json"
+sha256 = "8a6d3aba57e509e639c8bac7cefa0f2571e425dd95c5c9c0c06277f1753b4bc9"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/es/territories.json"
+save_as = "es-territories.json"
+sha256 = "027b9c91d4e923d506b404415648691ef41ebde721aa454cee4d9f7f66b3ea62"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/es/languages.json"
+save_as = "es-languages.json"
+sha256 = "e2d84c932d359372c395fbee876f822158430632f51c3c025209600eab068841"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/es/currencies.json"
+save_as = "es-currencies.json"
+sha256 = "9f7e9eea22088036ad7c4a2ae5e9bc4b8b7469be56bd5ce00a1f652a0aa9cfe0"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/es/units.json"
+save_as = "es-units.json"
+sha256 = "f5ce9140a4ba407020bded1ed27debc3cc0666ab21df4323dca477a6cfc2bcea"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/es/ca-gregorian.json"
+save_as = "es-ca-gregorian.json"
+sha256 = "7c71a54a232254006ddf14a5905af158c12d01be979266805f0db54a28b3bcb3"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/es/dateFields.json"
+save_as = "es-dateFields.json"
+sha256 = "4dd376d05f0b7b12b1c1de2550c0c04e92482c1f387ae8e7daf55539389ad303"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/it/territories.json"
+save_as = "it-territories.json"
+sha256 = "d41462485baabf9b0b70de0092a173a45a7af8c415ace686e6cbe1909baf390f"
+
+[[source.file]]
+path = "cldr-json/cldr-localenames-full/main/it/languages.json"
+save_as = "it-languages.json"
+sha256 = "b7d56e70b5d867b44f5e177919fe1f08019cae2e714eefa7c9805fb2851e32c4"
+
+[[source.file]]
+path = "cldr-json/cldr-numbers-full/main/it/currencies.json"
+save_as = "it-currencies.json"
+sha256 = "c3d7857a6cb425599d61d7fce4ae5ea5e66bb8c32627d60024f8474ee2abddfb"
+
+[[source.file]]
+path = "cldr-json/cldr-units-full/main/it/units.json"
+save_as = "it-units.json"
+sha256 = "15eae460b9f7558dc58ae1d8624d8b72486a87ace9e755a171c52e2cfffe64c7"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/it/ca-gregorian.json"
+save_as = "it-ca-gregorian.json"
+sha256 = "c64788c05c0e231ba88212591cef1f96a9e23353bc5352f520b3b0eef2cba9e7"
+
+[[source.file]]
+path = "cldr-json/cldr-dates-full/main/it/dateFields.json"
+save_as = "it-dateFields.json"
+sha256 = "45beeac2dc5be430660b84f164da9b8f818df105d5972ed1b6097e34dd887bd1"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/zh-Hant/annotations.json"
+save_as = "zh-Hant-annotations.json"
+sha256 = "38d8fc6cf4589cb55d24b0aa8becea2023ab83f3836b4c7a94ec8cacc66123e5"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/en/annotations.json"
+save_as = "en-annotations.json"
+sha256 = "6b6b6e0e5f211bc31cf3fa39f385d80dea6cd19ee19bbc6db9071fce3ae5d360"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/ja/annotations.json"
+save_as = "ja-annotations.json"
+sha256 = "e42dacabf2eee0aab36c168c995efeaf8add896f8940c5ee86a809d85c2816e7"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/ko/annotations.json"
+save_as = "ko-annotations.json"
+sha256 = "a5c9ee589b657a0252a4d951bbe2df6d2b8e95a8a24e12a152629ce055f7b5fa"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/de/annotations.json"
+save_as = "de-annotations.json"
+sha256 = "4cf155867afb33b66b935edaac882e316c9c96a675e9c4a39af35c07f382d87c"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/fr/annotations.json"
+save_as = "fr-annotations.json"
+sha256 = "8448e38ec2e5a377dbaa0b9a552b46cb1d1674c972208836ab5ab52311600f1d"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/es/annotations.json"
+save_as = "es-annotations.json"
+sha256 = "f4149459f74207b235e673f62f5671c06ac97ae53f2c1d100e1eae40e54c5306"
+
+[[source.file]]
+path = "cldr-json/cldr-annotations-full/annotations/it/annotations.json"
+save_as = "it-annotations.json"
+sha256 = "4333f166919774b795429eab5c747ef020837f9e635b83eed1cab35aac8f6d9c"
+
+[[source]]
+id = "multilingual"
+name = "日常多語詞彙對照"
+url = "data/own/multilingual.tsv"
+version = "2026-12-15"
+license = "hoho type 自己的"
+used_for = ["languages.tsv"]
+attribution = "hoho type 自行整理常用語、工作、電腦和交通詞彙。"
+note = "按詞義配對中、英、日、韓、德、法、西班牙及意大利文，收錄日常及旅行短句。韓文以已收錄的分詞和標點補全，歐洲語言保留重音、大小寫和空格。"
+
+[[source]]
+id = "mozc-eval"
+name = "Mozc 的轉換回歸測試（只作量度）"
+url = "https://github.com/google/mozc"
+version = "commit a4541df29db443b49f81cf54665873b68fde9efa"
+license = "BSD-3-Clause"
+license_file = "LICENSE"
+used_for = []
+attribution = "不進產品，不用署名。"
+note = "只作量度：`hoho ja-eval` 讀這兩個檔，量第一個整句候選和答案全等的比率。不產生任何表，不入 git，不進產品。授權檔和 mozc 一項的 LICENSE 相同。"
+base_url = "https://raw.githubusercontent.com/google/mozc/a4541df29db443b49f81cf54665873b68fde9efa/"
+
+[[source.file]]
+path = "src/data/test/quality_regression_test/oss.tsv"
+sha256 = "4ea1ad4b54cfd6ca2e4d62a0d75c922e18144afc36f1e0ceee3e09670264d5c7"
+
+[[source.file]]
+path = "src/data/test/quality_regression_test/regression.tsv"
+sha256 = "62aaedabe2c78fa8f50db1eef00470d569f9ec150ae3436413d1739b7cf1bc53"
+
+[[source]]
+id = "ajimee-bench"
+name = "AJIMEE-Bench（只作量度）"
+url = "https://github.com/azooKey/AJIMEE-Bench"
+version = "commit 401666cd56d1a570c2021798b64b6da4396bfd45（JWTD_v2/v1）"
+license = "CC-BY-SA-3.0"
+license_file = "README.md"
+used_for = []
+attribution = "不進產品，不用署名。"
+note = "只作量度：`hoho ja-eval` 讀 evaluation_items.json，量第一個整句候選和答案全等的比率。CC BY-SA 3.0 不在可收的授權之內，所以只下載到 data/raw，絕不入 git、不產生任何表、不進產品。README.md 是授權的聲明。"
+base_url = "https://raw.githubusercontent.com/azooKey/AJIMEE-Bench/401666cd56d1a570c2021798b64b6da4396bfd45/"
+
+[[source.file]]
+path = "JWTD_v2/v1/evaluation_items.json"
+sha256 = "e9eb668fd6aa14b1e26436f429b5550108af0a1dfd443b8cea0bcb3ab3028fca"
+
+[[source.file]]
+path = "README.md"
+sha256 = "4ca749b3bbd907cca9de26fadcc3e2bfbb6f247d310ac9a2c6acc72fa636d79b"
+
+[[source]]
+id = "ja-slang"
+name = "日語網絡用語"
+url = "data/own/ja-slang.tsv"
+version = "2026-12-13"
+license = "hoho type 自己的"
+used_for = ["ja_words.tsv"]
+attribution = "按使用者的例子和常用說法自行編寫讀音、表記及成本。"
+note = "與 Mozc 同讀音、同表記、同品詞的條目只留一條。"
+
+[[source]]
+id = "zh-slang"
+name = "香港和台灣網絡用語"
+url = "data/own/zh-slang.tsv"
+version = "2026-12-13"
+license = "hoho type 自己的"
+used_for = ["freq.tsv", "jyutping.tsv", "pinyin.tsv"]
+attribution = "自行整理香港及台灣用語、讀音和常用級別。"
+note = "香港詞註粵拼，台灣詞註拼音，漢字詞也用於速成和倉頡。"
+
+[[source]]
+id = "hk-daily"
+name = "香港地名、常用簡稱與日常服務"
+url = "data/own/hk-daily.tsv"
+version = "2026-12-14"
+license = "hoho type 自己的"
+used_for = ["hoho-core/regional"]
+attribution = "按用家提出的香港生活情境自行整理中英文名稱及常用簡碼。"
+note = "輸入碼採用英文字母。地名、車站、品牌和英譯中在地區模組按設定啟用。"
+
+[[source]]
+id = "zh-tw"
+name = "台灣繁體慣用字詞"
+url = "data/own/zh-tw.tsv"
+version = "2026-12-14"
+license = "hoho type 自己的"
+used_for = ["hoho-core/regional"]
+attribution = "按用家提出的地區用詞差異自行整理，涵蓋生活、交通、工作及科技。"
+note = "按最長詞優先轉換，沿用原詞的輸入碼和學習記錄。"
+
+# Entry points for locally maintained tables. Source IDs refer to the entries
+# above. Versions follow the repository revision, not a presumed import date.
+[local_tables]
+"emoji-common.tsv" = "emoji-common"
+"emoji.tsv" = "速成 Pro 2.2 的英文關鍵字與 Unicode 表情配對，編寫方式見 local_origin。"
+"hk-daily.tsv" = "hk-daily"
+"hk-title-tones.tsv" = "hk-title-tones"
+"hk-words.tsv" = "自行整理香港用語、粵拼及常用級別。"
+"hkcancor-rewrite.tsv" = "hkcancor 的轉寫對照規則，按 rime-cantonese 字形整理。"
+"inflections.tsv" = "速成 Pro 2.1 的英文詞形存檔，已用 ecdict 指定版本核對，現行建置不讀取。"
+"ja-slang.tsv" = "ja-slang"
+"multilingual.tsv" = "multilingual"
+"places.tsv" = "速成 Pro 2.2 的香港及日本地名、車站名和輸入碼，編寫方式見 local_origin。"
+"proper-names.tsv" = "proper-names"
+"translation-fixes.tsv" = "自行整理的翻譯更正及補充。"
+"translations.tsv" = "速成 Pro 2.1 的香港用字譯詞，英文詞頭與現版補充拼寫見 ecdict。"
+"variants.tsv" = "opencc 的 TWVariants、HKVariants 及本機字形偏好。"
+"zh-slang.tsv" = "zh-slang"
+"zh-tw.tsv" = "zh-tw"
+
+
+[local_origin]
+confirmed = "2026-12-15"
+description = "專案負責人確認，places.tsv 及 emoji.tsv 均為自行整理或委託 AI 編寫，沒有匯入其他詞表。與速成 Pro 2.2 底表逐位元組相同。"
+
+# Reviewed copies. Update these only after checking the new source and attribution.
+[local_origin.sha256]
+"places.tsv" = "ef80ada371f1bb723e7beca54c8bf75f65f3a6f3b81da108016e1cea886f97a6"
+"emoji.tsv" = "35be808a226b6199f991a0f0a804a2d686ea9733fb83aed992ab00bde0da94e3"
+"translations.tsv" = "36640431879366856a814eb1bd69fab69cdb99dcc3f8953f9e657c434ce80b7e"
+"inflections.tsv" = "f93fac99a6c2adc073167a37908873b32ba81c16b32ea311d6b214c314b5b4c3"
+"ECDICT-LICENSE.txt" = "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f"

@@ -1,0 +1,103 @@
+規則：按已啟用的語言輸入日期，原有詞語仍可選取。
+字典：完整
+設定：primary=quick extra_languages=["de","fr","es","it","ko"] utc_offset_minutes=480
+
+【中文粵拼和拼音】
+打 gamjat
+選單有 今日 2026年11月13日（星期五）
+按 Esc
+打 mingtian
+選單有 明天 2026年11月14日（星期六）
+
+【英文日期】
+打 today
+選單有 2026-11-13 13␣November␣2026
+按 Esc
+打 yesterday
+選單有 yesterday 12␣November␣2026
+按 Esc
+打 tomorrow
+選單有 tomorrow 14␣November␣2026
+
+【日文日期和星期】
+打 kyou
+選單有 今日 2026年11月13日（金）
+按 Esc
+打 ashita
+選單有 明日 2026年11月14日（土）
+按 Esc
+打 kinou
+選單有 昨日 2026年11月12日（木）
+
+【韓文日期可用兩套式和羅馬字】
+打 dhsmf
+選單有 오늘 2026년␣11월␣13일
+按 Esc
+打 oneul
+選單有 오늘 2026년␣11월␣13일
+按 Esc
+打 naeil
+選單有 2026년␣11월␣14일
+
+【德文月份】
+打 heute
+選單有 heute 13.␣November␣2026
+按 Esc
+打 gestern
+選單有 12.␣November␣2026
+
+【法文日期】
+打 aujourdhui
+選單有 13␣novembre␣2026
+按 Esc
+打 demain
+選單有 14␣novembre␣2026
+
+【西班牙文日期保留重音原字】
+打 hoy
+選單有 hoy 13␣de␣noviembre␣de␣2026
+按 Esc
+打 manana
+選單有 mañana 14␣de␣noviembre␣de␣2026
+
+【意大利文日期】
+打 oggi
+選單有 oggi 13␣novembre␣2026
+按 Esc
+打 domani
+選單有 14␣novembre␣2026
+
+【跟隨語言和讀法開關】
+設定 readings.japanese=false extra_languages=[] readings.jyutping=false
+打 kyou
+選單沒有 2026年11月13日（金）
+按 Esc
+打 gamjat
+選單沒有 2026年11月13日（星期五）
+按 Esc
+打 oneul
+選單沒有 2026년␣11월␣13일
+按 Esc
+打 heute
+選單沒有 13.␣November␣2026
+按 Esc
+打 hoy
+選單沒有 13␣de␣noviembre␣de␣2026
+按 Esc
+打 oggi
+選單沒有 13␣novembre␣2026
+按 Esc
+打 aujourdhui
+選單沒有 13␣novembre␣2026
+
+【按本機時區跨日】
+設定 utc_offset_minutes=660
+打 kyou
+選單有 2026年11月14日（土）
+
+【德法同形詞也在原詞後列日期】
+打 hier
+選單有 hier 12␣novembre␣2026
+按 Esc
+打 morgen
+選單有 morgen 14.␣November␣2026

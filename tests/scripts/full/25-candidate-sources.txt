@@ -1,0 +1,118 @@
+規則：每個候選顯示來源。個人字典新增的詞顯示「自訂」，手動調整既有候選的排名保留原有來源。
+字典：完整
+設定：primary=quick
+
+【主輸入法與其他語言都有標籤】
+打 hi
+見到 我 的 得 日 Hi hi
+第1位來源 速成
+第2位來源 速成
+第3位來源 速成
+第4位來源 日文
+第5位來源 英文
+第6位來源 英文
+
+【手動置頂保留速成來源】
+打 hi
+自訂 1 always
+見到 我 的
+第1位來源 速成
+按 Esc
+重開
+打 hi
+第1位來源 速成
+
+【新增自訂詞可以和原有速成候選共存】
+新增詞 hi 你好！
+打 hi
+見到 你好！ 我 的
+第1位來源 自訂
+第2位來源 速成
+第3位來源 速成
+
+【來源按目前分頁的位置核對】
+設定 page_size=3
+打 hi
+見到 我 的 得
+第1位來源 速成
+按 PageDown
+見到 日 Hi hi
+第1位來源 日文
+第2位來源 英文
+
+【同一個字詞可由不同讀法輸入】
+打 hqi
+見到 我
+第1位來源 倉頡
+按 Esc
+打 neihou
+見到 你好
+第1位來源 粵拼
+按 Esc
+打 nihao
+見到 你好
+第1位來源 拼音
+
+【專名依所屬詞庫標示】
+設定 extra_languages=["brands","people","places"]
+打 alange
+見到 A.␣Lange␣&␣Söhne
+第1位來源 品牌
+按 Esc
+打 yamamotoyohji
+見到 Yohji␣Yamamoto
+第1位來源 人名
+按 Esc
+打 kyoutostation
+見到 Kyōto␣Station
+第1位來源 地名
+
+【日文活用、韓文組字及歐洲語言顯示完整名稱】
+設定 extra_languages=["de","fr","es","it","ko"]
+打 taberu
+見到 食べる たべる 食べます
+第3位來源 日文
+按 Esc
+打 gksrmf
+見到 한글
+第1位來源 韓文
+按 Esc
+打 strasse
+見到 Straße
+第1位來源 德文
+按 Esc
+打 francais
+見到 français
+第1位來源 法文
+按 Esc
+打 manana
+見到 mañana
+第1位來源 西語
+按 Esc
+打 citta
+第2位 città
+第2位來源 意文
+
+【同頁保留英文、翻譯和符號的來源】
+打 apple
+見到 Apple apple 蘋果 🍎
+第1位來源 英文
+第3位來源 中譯
+第4位來源 符號
+按 Esc
+打 emoji
+第1位來源 符號
+
+【時間及日期不會誤標為翻譯】
+打 time
+第3位來源 時間
+按 Esc
+打 today
+第3位來源 日期
+
+【同時命中多個來源仍只顯示一個主標籤】
+設定 extra_languages=["places"]
+打 mtr
+見到 MTR 一落
+第1位來源 英文
+第2位來源 拼句

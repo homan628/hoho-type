@@ -1,0 +1,140 @@
+規則：轉輸入法：英文：開 Caps Lock；設定 left_shift=english 時，單獨按一下左 Shift 轉過去，再按一下回來；Shift 加字母仍然是打大楷，不會轉
+規則：轉輸入法：輸入法選單有「中文」和「英文」兩項
+規則：轉輸入法：選單列的圖示顯示現在是中文還是英文
+規則：轉輸入法：模式是整個輸入法共用的：在一個輸入框轉了，其他輸入框也是同一個模式；重開輸入法回到中文
+規則：轉輸入法：中文裏面的讀法可以在設定逐種關掉
+# 這份劇本的個案都打開了單按 Shift 轉模式；預設不轉，見 21-shift-alone.txt
+設定：left_shift=english
+
+【單按左 Shift：英文直打，字母直接上屏，不出選單】
+模式 中文
+按 左Shift
+模式 英文
+打 hello
+沒有選單
+沒有輸入碼
+按 空格
+打 the
+文字 hello␣the
+按 左Shift
+模式 中文
+打 hi
+選單有 的
+
+【Shift 加字母仍然是打大楷，不會轉】
+打 The
+模式 中文
+輸入碼 The
+按 空格
+模式 中文
+
+【按着 Shift 再按其他鍵，不算單按】
+按 Shift+F5
+模式 中文
+按 Shift+→
+模式 中文
+
+【按着 Shift 一秒才放手，不算單按】
+按 長按左Shift
+模式 中文
+按 左Shift
+模式 英文
+按 左Shift
+模式 中文
+按 長按右Shift
+模式 中文
+
+【「按多久算單按」可以在設定改】
+設定 shift_tap_ms=2000
+按 長按左Shift
+模式 英文
+
+【開 Caps Lock 也是英文直打】
+按 CapsLock
+模式 英文
+打 ok
+文字 OK
+按 CapsLock
+模式 中文
+
+【打到一半轉去英文直打：字母照上屏】
+打 hi
+按 左Shift
+上屏 hi
+沒有輸入碼
+模式 英文
+
+【打到一半開 Caps Lock：字母照上屏】
+打 hi
+按 CapsLock
+上屏 hi
+模式 英文
+
+【單按左 Shift 轉了英文直打，另一個輸入框也是英文直打】
+按 左Shift
+模式 英文
+新輸入框
+模式 英文
+打 ok
+文字 ok
+按 左Shift
+模式 中文
+新輸入框
+模式 中文
+
+【重開輸入法之後回到中文】
+按 左Shift
+模式 英文
+重開
+模式 中文
+
+【輸入法選單的「英文」：英文直打，轉回中文就離開】
+打 hi
+轉到 英文
+上屏 hi
+模式 英文
+打 ok
+文字 hiok
+新輸入框
+模式 英文
+轉到 中文
+模式 中文
+打 hi
+選單有 的
+按 Esc
+
+【輸入法選單的「英文」之後單按左 Shift：回到中文】
+轉到 英文
+模式 英文
+按 左Shift
+模式 中文
+按 左Shift
+模式 英文
+
+【關掉倉頡：倉頡的碼不再讀出字】
+打 hqi
+見到 我
+按 Esc
+設定 readings.cangjie=false
+打 hqi
+選單沒有 我
+
+【關掉拼音】
+設定 readings.pinyin=false
+打 wo
+選單沒有 我
+
+【關掉日文】
+打 nihongo
+見到 日本語
+按 Esc
+設定 readings.japanese=false
+打 nihongo
+選單沒有 日本語 にほんご ニホンゴ
+
+【只打速成和英文的人】
+設定 readings.cangjie=false readings.jyutping=false readings.pinyin=false readings.japanese=false readings.emoji=false
+上文 我
+打 hi
+見到 的 hi 我 得 等
+選單沒有 日 👋 ひ

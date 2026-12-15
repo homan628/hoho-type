@@ -1,0 +1,108 @@
+規則：快捷短語適用於半形或全形分號，並保留一般中文分號。
+字典：完整
+設定：primary=quick auto_punctuation=true
+
+【首次使用直接輸入內置日期及時間】
+打 ;date
+見到 2026-11-13
+按 空格
+文字 2026-11-13
+新輸入框
+打 ;time
+按 Return
+文字 21:38
+
+【全形分號及大小寫】
+打 ；date
+見到 2026-11-13
+按 Return
+文字 2026-11-13
+上文
+打 ；TiMe
+按 空格
+文字 21:38
+
+【全形分號的普通詞、取消及退格】
+打 ；test
+按 Return
+文字 ；test
+上文 我
+打 ；dat
+按 ⌫
+打 te
+見到 2026-11-13
+按 Esc
+文字 我
+沒有輸入碼
+打 ；time
+點 1
+文字 我21:38
+
+【前一候選尚未確認，分號同時確認和開始快捷短語】
+打 hi;date
+按 空格
+文字 我2026-11-13
+上文
+打 hi；time
+按 Return
+文字 我21:38
+上文
+打 hi;test
+按 Return
+文字 我；test
+上文
+打 hi;
+離開輸入框
+文字 我；
+
+【關閉展開及網址內輸入保留原文】
+設定 quick_phrases=false
+打 ；date
+按 Return
+文字 ；date
+上文 我
+打 ;time
+按 Return
+文字 我；time
+設定 quick_phrases=true
+上文
+打 https://example.org/;time
+文字 https://example.org/;time
+沒有選單
+
+【Shift 切回混合輸入後可立即使用】
+設定 left_shift=english right_shift=english
+按 左Shift
+模式 英文
+打 ;date
+文字 ;date
+按 右Shift
+模式 中文
+打 ;time
+按 空格
+文字 ;date21:38
+
+【不提供游標位置仍可輸入內置短語】
+上文 不提供
+打 ；date
+按 空格
+文字 2026-11-13
+打 hi;time
+按 Return
+文字 2026-11-13我21:38
+
+【只打速成時不顯示內置日期時間，回到混合輸入才展開】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+按 左Shift
+模式 速成
+打 ;date
+選單沒有 2026-11-13
+按 Esc
+打 ；time
+選單沒有 21:38
+按 Esc 左Shift
+模式 中文
+打 ;date
+見到 2026-11-13
+按 空格
+上屏 2026-11-13

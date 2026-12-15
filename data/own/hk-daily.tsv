@@ -1,0 +1,389 @@
+# 類別、輸入碼（以空格分隔）、香港用語（- 代表略過中文名）、英文原名。站名另補「站」。
+station	kwuntong	觀塘	Kwun Tong
+station	tsimshatsui tst	尖沙咀	Tsim Sha Tsui
+station	easttsimshatsui etst	尖東	East Tsim Sha Tsui
+station	mongkok mk	旺角	Mong Kok
+station	mongkokeast mke	旺角東	Mong Kok East
+station	yaumatei ymt	油麻地	Yau Ma Tei
+station	shamshuipo ssp	深水埗	Sham Shui Po
+station	jordan	佐敦	Jordan
+station	princeedward	太子	Prince Edward
+station	cheungshawan csw	長沙灣	Cheung Sha Wan
+station	laichikok lck	荔枝角	Lai Chi Kok
+station	meifoo	美孚	Mei Foo
+station	laiking	荔景	Lai King
+station	kwaifong	葵芳	Kwai Fong
+station	kwaihing	葵興	Kwai Hing
+station	taiwohau	大窩口	Tai Wo Hau
+station	tsuenwan	荃灣	Tsuen Wan
+station	tsuenwanwest	荃灣西	Tsuen Wan West
+station	admiralty	金鐘	Admiralty
+station	central	中環	Central
+station	wanchai wc	灣仔	Wan Chai
+station	causewaybay cwb	銅鑼灣	Causeway Bay
+station	tinhau	天后	Tin Hau
+station	fortresshill	炮台山	Fortress Hill
+station	northpoint np	北角	North Point
+station	quarrybay qb	鰂魚涌	Quarry Bay
+station	taikoo	太古	Tai Koo
+station	saiwanho swh	西灣河	Sai Wan Ho
+station	shaukeiwan skw	筲箕灣	Shau Kei Wan
+station	hengfachuen	杏花邨	Heng Fa Chuen
+station	chaiwan	柴灣	Chai Wan
+station	sheungwan	上環	Sheung Wan
+station	saiyingpun syp	西營盤	Sai Ying Pun
+station	kennedytown ktown	堅尼地城	Kennedy Town
+station	whampoa	黃埔	Whampoa
+station	homantin hom	何文田	Ho Man Tin
+station	yautong	油塘	Yau Tong
+station	lamtin	藍田	Lam Tin
+station	ngautaukok ntk	牛頭角	Ngau Tau Kok
+station	kowloonbay	九龍灣	Kowloon Bay
+station	choihung	彩虹	Choi Hung
+station	diamondhill	鑽石山	Diamond Hill
+station	wongtaisin wts	黃大仙	Wong Tai Sin
+station	lokfu	樂富	Lok Fu
+station	kowloontong klt	九龍塘	Kowloon Tong
+station	shekkipmei	石硤尾	Shek Kip Mei
+station	tiukengleng	調景嶺	Tiu Keng Leng
+station	tseungkwano tko	將軍澳	Tseung Kwan O
+station	hanghau	坑口	Hang Hau
+station	polam	寶琳	Po Lam
+station	lohaspark	康城	LOHAS Park
+station	exhibitioncentre	會展	Exhibition Centre
+station	hunghom	紅磡	Hung Hom
+station	taiwai	大圍	Tai Wai
+station	shatin	沙田	Sha Tin
+station	fotan	火炭	Fo Tan
+station	racecourse	馬場	Racecourse
+station	taipomarket	大埔墟	Tai Po Market
+station	taiwo	太和	Tai Wo
+station	fanling	粉嶺	Fanling
+station	sheungshui	上水	Sheung Shui
+station	lowu	羅湖	Lo Wu
+station	lokmachau lmc	落馬洲	Lok Ma Chau
+station	wukaisha	烏溪沙	Wu Kai Sha
+station	maonshan mos	馬鞍山	Ma On Shan
+station	hengon	恒安	Heng On
+station	taishuihang	大水坑	Tai Shui Hang
+station	shekmun	石門	Shek Mun
+station	cityone	第一城	City One
+station	shatinwai	沙田圍	Sha Tin Wai
+station	chekungtemple	車公廟	Che Kung Temple
+station	hinkeng	顯徑	Hin Keng
+station	kaitak	啟德	Kai Tak
+station	sungwongtoi	宋皇臺	Sung Wong Toi
+station	tokwawan tkw	土瓜灣	To Kwa Wan
+station	austin	柯士甸	Austin
+station	namcheong	南昌	Nam Cheong
+station	kamsheungroad kss	錦上路	Kam Sheung Road
+station	yuenlong yl	元朗	Yuen Long
+station	longping	朗屏	Long Ping
+station	tinshuiwai tsw	天水圍	Tin Shui Wai
+station	siuhong	兆康	Siu Hong
+station	tuenmun tm	屯門	Tuen Mun
+station	kowloon kln	九龍	Kowloon
+station	olympic	奧運	Olympic
+station	tsingyi	青衣	Tsing Yi
+station	sunnybay	欣澳	Sunny Bay
+station	tungchung	東涌	Tung Chung
+station	oceanpark	海洋公園	Ocean Park
+station	wongchukhang	黃竹坑	Wong Chuk Hang
+station	leitung	利東	Lei Tung
+station	southhorizons	海怡半島	South Horizons
+place	hongkong hk	香港	Hong Kong
+place	kowlooncity klncity	九龍城	Kowloon City
+place	taipo	大埔	Tai Po
+place	saikung	西貢	Sai Kung
+place	westkowloon wk	西九龍	West Kowloon
+place	hongkongwestkowloon wks hongkongwestkowloonstation	香港西九龍站	Hong Kong West Kowloon
+place	westkowloonculturaldistrict wkcd	西九文化區	West Kowloon Cultural District
+place	hongkongisland hkisland	香港島	Hong Kong Island
+place	newterritories nt	新界	New Territories
+place	outlyingislands	離島	Outlying Islands
+place	lantauisland	大嶼山	Lantau Island
+place	taio	大澳	Tai O
+place	discoverybay db	愉景灣	Discovery Bay
+place	cheungchau	長洲	Cheung Chau
+place	lammaisland	南丫島	Lamma Island
+place	pengchau	坪洲	Peng Chau
+place	castlepeak	青山	Castle Peak
+place	shamtseng	深井	Sham Tseng
+place	kwaichung	葵涌	Kwai Chung
+place	mawan	馬灣	Ma Wan
+place	taimoshan	大帽山	Tai Mo Shan
+place	lionrock	獅子山	Lion Rock
+place	taitong	大棠	Tai Tong
+place	tszwanshan	慈雲山	Tsz Wan Shan
+place	goldcoast	黃金海岸	Gold Coast
+place	deepwaterbay	深水灣	Deep Water Bay
+place	repulsebay	淺水灣	Repulse Bay
+place	stanley	赤柱	Stanley
+place	aberdeen	香港仔	Aberdeen
+place	apleichau	鴨脷洲	Ap Lei Chau
+place	victoriapeak thepeak	太平山頂	Victoria Peak
+place	victoriapark vicpark	維多利亞公園	Victoria Park
+place	victoriaharbour	維多利亞港	Victoria Harbour
+place	happyvalley	跑馬地	Happy Valley
+place	taihang	大坑	Tai Hang
+place	pokfulam	薄扶林	Pok Fu Lam
+place	midlevels	半山區	Mid-Levels
+place	tinshuiwaipark	天水圍公園	Tin Shui Wai Park
+place	lankwaifong lkf	蘭桂坊	Lan Kwai Fong
+place	soho	蘇豪區	SoHo
+place	nathanroad	彌敦道	Nathan Road
+place	salisburyroad	梳士巴利道	Salisbury Road
+place	cantonroad	廣東道	Canton Road
+place	shanghaistreet	上海街	Shanghai Street
+place	saiyeungchoistreetsouth	西洋菜南街	Sai Yeung Choi Street South
+place	argylestreet	亞皆老街	Argyle Street
+place	princeedwardroadwest	太子道西	Prince Edward Road West
+place	fayuenstreet	花園街	Fa Yuen Street
+place	tungchoistreet	通菜街	Tung Choi Street
+place	templestreet	廟街	Temple Street
+place	queensroadcentral	皇后大道中	Queen's Road Central
+place	desvoeuxroadcentral	德輔道中	Des Voeux Road Central
+place	gloucesterroad	告士打道	Gloucester Road
+place	hennessyroad	軒尼詩道	Hennessy Road
+place	lockhartroad	駱克道	Lockhart Road
+place	kingsroad	英皇道	King's Road
+place	connaughtroadcentral	干諾道中	Connaught Road Central
+place	connaughtroadwest	干諾道西	Connaught Road West
+place	icehousestreet	雪廠街	Ice House Street
+place	hollywoodroad	荷李活道	Hollywood Road
+place	leegardenroad	利園山道	Lee Garden Road
+place	lightrail	輕鐵	Light Rail
+place	airportexpress	機場快綫	Airport Express
+place	islandline	港島綫	Island Line
+place	eastrailline	東鐵綫	East Rail Line
+place	kwuntongline	觀塘綫	Kwun Tong Line
+place	tsuenwanline	荃灣綫	Tsuen Wan Line
+place	tuenmaline	屯馬綫	Tuen Ma Line
+place	tungchungline	東涌綫	Tung Chung Line
+place	southislandline	南港島綫	South Island Line
+place	tseungkwanoline	將軍澳綫	Tseung Kwan O Line
+place	hongkonginternationalairport hkia hkg hongkongairport	香港國際機場	Hong Kong International Airport
+place	asiaworldexpo	亞洲國際博覽館	AsiaWorld-Expo
+place	hongkongzhuhaimacaobridge hzmb	港珠澳大橋	Hong Kong–Zhuhai–Macao Bridge
+place	shenzhenbayport	深圳灣口岸	Shenzhen Bay Port
+place	futianport	福田口岸	Futian Port
+place	huanggangport	皇崗口岸	Huanggang Port
+place	liantangport	蓮塘口岸	Liantang Port
+place	heungyuenwaicontrolpoint	香園圍口岸	Heung Yuen Wai Control Point
+place	mankamtocontrolpoint	文錦渡口岸	Man Kam To Control Point
+place	shataukokcontrolpoint	沙頭角口岸	Sha Tau Kok Control Point
+place	hongkongmacauferryterminal	港澳碼頭	Hong Kong–Macau Ferry Terminal
+place	chinaferryterminal	中港碼頭	China Ferry Terminal
+place	aberdeentunnel	香港仔隧道	Aberdeen Tunnel
+place	crossharbourtunnel cht	海底隧道	Cross-Harbour Tunnel
+place	westernharbourcrossing whc	西區海底隧道	Western Harbour Crossing
+place	easternharbourcrossing ehc	東區海底隧道	Eastern Harbour Crossing
+place	lionrocktunnel	獅子山隧道	Lion Rock Tunnel
+place	tailamtunnel	大欖隧道	Tai Lam Tunnel
+place	tsingmabridge	青馬大橋	Tsing Ma Bridge
+place	theuniversityofhongkong hku	香港大學	The University of Hong Kong
+place	thechineseuniversityofhongkong cuhk	香港中文大學	The Chinese University of Hong Kong
+place	thehongkonguniversityofscienceandtechnology hkust ust	香港科技大學	The Hong Kong University of Science and Technology
+place	thehongkongpolytechnicuniversity polyu	香港理工大學	The Hong Kong Polytechnic University
+place	cityuniversityofhongkong cityu	香港城市大學	City University of Hong Kong
+place	hongkongbaptistuniversity hkbu	香港浸會大學	Hong Kong Baptist University
+place	lingnanuniversity lingu	嶺南大學	Lingnan University
+place	theeducationuniversityofhongkong eduhk	香港教育大學	The Education University of Hong Kong
+place	hongkongmetropolitanuniversity hkmu	香港都會大學	Hong Kong Metropolitan University
+place	thehongkongacademyforperformingarts hkapa	香港演藝學院	The Hong Kong Academy for Performing Arts
+place	hongkongconventionandexhibitioncentre hkcec	香港會議展覽中心	Hong Kong Convention and Exhibition Centre
+place	hongkongsciencepark hkstp	香港科學園	Hong Kong Science Park
+place	cyberport	數碼港	Cyberport
+place	kaitaksportspark	啟德體育園	Kai Tak Sports Park
+place	hongkongstadium	香港大球場	Hong Kong Stadium
+place	hongkongcoliseum	紅館	Hong Kong Coliseum
+place	hongkongculturalcentre	香港文化中心	Hong Kong Cultural Centre
+place	hongkongmuseumofart	香港藝術館	Hong Kong Museum of Art
+place	mplus	-	M+
+place	hongkongpalacemuseum hkpm	香港故宮文化博物館	Hong Kong Palace Museum
+place	avenueofstars	星光大道	Avenue of Stars
+place	hongkongdisneyland hkdl	香港迪士尼樂園	Hong Kong Disneyland
+place	taikooshing	太古城	Taikoo Shing
+place	meifoosunchuen	美孚新邨	Mei Foo Sun Chuen
+place	whampoagarden	黃埔花園	Whampoa Garden
+place	cityoneshatin	沙田第一城	City One Shatin
+place	lagunacity	麗港城	Laguna City
+place	kingswoodvillas	嘉湖山莊	Kingswood Villas
+place	ramblercrest	藍澄灣	Rambler Crest
+place	caribbeancoast	映灣園	Caribbean Coast
+place	lohas	日出康城	LOHAS
+place	kornhill	康怡花園	Kornhill
+place	kornhillgardens	康山花園	Kornhill Gardens
+place	paradisemall	杏花新城	Paradise Mall
+place	harbourcity	海港城	Harbour City
+place	timessquare	時代廣場	Times Square
+place	langhamplace	朗豪坊	Langham Place
+place	festivalwalk	又一城	Festival Walk
+place	pacificplace	太古廣場	Pacific Place
+place	cityplaza	太古城中心	Cityplaza
+place	taikooplace	太古坊	Taikoo Place
+place	elements	圓方	Elements
+place	newtownplaza	新城市廣場	New Town Plaza
+place	metroplaza	新都會廣場	Metroplaza
+place	telfordplaza	德福廣場	Telford Plaza
+place	maritimesquare	青衣城	Maritime Square
+place	citygateoutlets	東薈城	Citygate Outlets
+place	citywalk	荃新天地	Citywalk
+place	dpark	愉景新城	D·PARK
+place	olympiancity	奧海城	Olympian City
+place	tmtplaza	屯門市廣場	tmtplaza
+place	leegardens	利園	Lee Gardens
+place	hysanplace	希慎廣場	Hysan Place
+place	plazahollywood	荷里活廣場	Plaza Hollywood
+place	yuemansquare	裕民坊	Yue Man Square
+place	kwuntongpromenade	觀塘海濱花園	Kwun Tong Promenade
+place	internationalfinancecentre ifc	國際金融中心	International Finance Centre
+place	internationalcommercecentre icc	環球貿易廣場	International Commerce Centre
+place	centralplaza	中環廣場	Central Plaza
+place	landmark	置地廣場	LANDMARK
+place	exchangesquare	交易廣場	Exchange Square
+place	hsbcmainbuilding	香港上海滙豐銀行總行大廈	HSBC Main Building
+place	bankofchinatower	中銀大廈	Bank of China Tower
+place	hopewellcentre	合和中心	Hopewell Centre
+# 交通、生活、付款及服務
+brand	kowloonmotorbus kmb	九巴	Kowloon Motor Bus
+brand	longwinbus lwb	龍運巴士	Long Win Bus
+brand	citybus ctb	城巴	Citybus
+brand	newlantaobus nlb	新大嶼山巴士	New Lantao Bus
+brand	starferry	天星小輪	Star Ferry
+brand	sunferry	新渡輪	Sun Ferry
+brand	goldenbus	金巴	Golden Bus
+brand	hktaxi	-	HKTaxi
+brand	hketoll	易通行	HKeToll
+brand	octopuscard	八達通卡	Octopus Card
+brand	octopuswallet	八達通銀包	Octopus Wallet
+brand	alipayhk	支付寶香港	AlipayHK
+brand	wechatpayhk	微信支付香港	WeChat Pay HK
+brand	payme	-	PayMe
+brand	paymeforbusiness	-	PayMe for Business
+brand	tapgo	-	Tap & Go
+brand	bankofchinahongkong bochk	中銀香港	Bank of China (Hong Kong)
+brand	hangsengbank hase	恒生銀行	Hang Seng Bank
+brand	bankofeastasia	東亞銀行	Bank of East Asia
+brand	dahsingbank	大新銀行	Dah Sing Bank
+brand	standardcharteredbank	渣打銀行	Standard Chartered Bank
+brand	zabank	眾安銀行	ZA Bank
+brand	hongkongmonetaryauthority hkma	金管局	Hong Kong Monetary Authority
+brand	etax	稅務易	eTAX
+brand	iamsmart	智方便	iAM Smart
+brand	hongkongpost	香港郵政	Hongkong Post
+brand	sfexpress	順豐速運	SF Express
+brand	sflocker	順豐智能櫃	SF Locker
+brand	kaibo	佳寶	Kai Bo
+brand	parknshop	百佳	PARKnSHOP
+brand	wellcome	惠康	Wellcome
+brand	mannings	萬寧	Mannings
+brand	watsons	屈臣氏	Watsons
+brand	hktvmall	-	HKTVmall
+brand	seveneleven	七仔	7-Eleven
+brand	circlek	OK便利店	Circle K
+brand	cafedecoral	大家樂	Café de Coral
+brand	fairwood	大快活	Fairwood
+brand	maxims	美心	Maxim's
+brand	maximscakes	美心西餅	Maxim's Cakes
+brand	tsuiwah	翠華	Tsui Wah
+brand	taihing	太興	Tai Hing
+brand	tamjaiyunnanmixian	譚仔雲南米線	TamJai Yunnan Mixian
+brand	tamjaisamgor	譚仔三哥	TamJai SamGor
+brand	mcdonalds	麥當勞	McDonald's
+brand	pacificcoffee	太平洋咖啡	Pacific Coffee
+brand	hungfooktong	鴻福堂	Hung Fook Tong
+brand	vitasoy	維他奶	Vitasoy
+brand	hkelectric	港燈	HK Electric
+brand	clppower	中電	CLP Power
+brand	towngas	煤氣	Towngas
+brand	hkbn	香港寬頻	HKBN
+brand	hkt	香港電訊	HKT
+brand	smartone	數碼通	SmarTone
+brand	pccw	電訊盈科	PCCW
+brand	rthk	香港電台	RTHK
+brand	hongkongobservatory hko	香港天文台	Hong Kong Observatory
+brand	govhk	一站通	GovHK
+brand	lihkg	連登	LIHKG
+brand	openrice	開飯喇	OpenRice
+brand	foodpanda	-	foodpanda
+brand	carousell	-	Carousell
+brand	lalamove	-	Lalamove
+brand	gogox	-	GOGOX
+brand	octopusoniphone	-	Octopus on iPhone
+# 常用簡稱、工作與生活
+term	fps	轉數快	FPS
+term	mpf	強積金	MPF
+term	empf	積金易	eMPF
+term	hkd	港幣	HKD
+term	rmb	人民幣	RMB
+term	br	商業登記	BR
+term	ci	公司註冊證明書	CI
+term	hkid	香港身份證	HKID
+term	mpfa	積金局	MPFA
+term	ha	醫院管理局	HA
+term	immd	入境事務處	ImmD
+term	ird	稅務局	IRD
+term	applicationform	申請表格	Application Form
+term	companiesregistry	公司註冊處	Companies Registry
+term	employmentcontract	僱傭合約	Employment Contract
+term	quotation	報價單	quotation
+term	invoice	發票	invoice
+term	receipt	收據	receipt
+term	deposit	訂金	deposit
+term	balancepayment	尾數	Balance Payment
+term	proofofpayment	付款證明	Proof of Payment
+term	banktransfer	銀行轉賬	Bank Transfer
+term	depositslip	入數紙	Deposit Slip
+term	settlethebill	找數	settle the bill
+term	bankdeposit	入數	Bank Deposit
+term	bankstatement	銀行月結單	Bank Statement
+term	proofofaddress	住址證明	Proof of Address
+term	payslip	糧單	payslip
+term	annualleave	年假	Annual Leave
+term	sickleave	病假	Sick Leave
+term	timeoffinlieu	補假	Time Off in Lieu
+term	publicholiday	公眾假期	Public Holiday
+term	contract	合約	contract
+term	scopeofwork	工作範圍	Scope of Work
+term	meetingminutes	會議紀錄	Meeting Minutes
+term	deadline	截止日期	deadline
+term	identitydocument	身份證明文件	Identity Document
+term	customerservice	客戶服務	Customer Service
+term	deliveryfee	運費	Delivery Fee
+term	selfpickup	自取	Self Pickup
+term	cashondelivery	貨到付款	Cash on Delivery
+term	orderdeadline	截單	Order Deadline
+term	gotowork	返工	go to work
+term	getoffwork	放工	get off work
+term	wfh	在家工作	WFH
+term	ot	加班	OT
+term	minibus	小巴	minibus
+term	taxi	的士	taxi
+term	redminibus	紅色小巴	Red Minibus
+term	greenminibus	綠色小巴	Green Minibus
+term	publiclightbus	公共小巴	Public Light Bus
+term	chachaanteng	茶餐廳	Cha Chaan Teng
+term	hongkongmilktea	港式奶茶	Hong Kong Milk Tea
+term	pineapplebun	菠蘿包	Pineapple Bun
+term	typhooneight signaleight	八號風球	Typhoon Signal No. 8
+term	hsr highspeedrail	高鐵	High Speed Rail
+term	bankin	入數	bank in
+term	settlebill	找數	settle bill
+term	paymentondelivery	到付	Payment on Delivery
+term	highway	公路	highway
+term	debitnote	借項通知書	Debit Note
+term	creditnote	貸項通知書	Credit Note
+term	proformainvoice	形式發票	Pro Forma Invoice
+term	airportexpressline	機場快綫	Airport Express
+place	hongkongstation	香港站	Hong Kong Station
+place	hkustation	香港大學站	HKU Station
+place	universitystation	大學站	University Station
+place	airportstation	機場站	Airport Station
+place	disneylandresortstation	迪士尼站	Disneyland Resort Station
+place	asiaworldexpostation	博覽館站	AsiaWorld-Expo Station
+brand	hkex	香港交易所	HKEX
+brand	hkexpress	香港快運	HK Express
+brand	cathaypacific cathay	國泰航空	Cathay Pacific
+brand	hongkongairlines	香港航空	Hong Kong Airlines
+brand	greaterbayairlines	大灣區航空	Greater Bay Airlines

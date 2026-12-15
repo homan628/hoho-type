@@ -1,0 +1,4 @@
+module CHoho {
+    header "../../../include/hoho.h"
+    export *
+}

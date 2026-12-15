@@ -1,0 +1,129 @@
+規則：科技品牌和地名可用連寫、別碼或前綴輸入。保留原有選字鍵及普通詞。
+字典：完整
+設定：primary=quick english_space=off
+
+【資料庫和雲端服務保留官方大小寫】
+打 supabase
+見到 Supabase
+第1位來源 品牌
+按 空格
+上屏 Supabase
+打 digitalocean
+見到 DigitalOcean
+按 Esc
+打 planetscale
+見到 PlanetScale
+按 Esc
+打 plannetscale
+見到 PlanetScale
+按 空格
+上屏 PlanetScale
+
+【前綴可選，空格仍確認目前候選】
+打 digital
+選單有 DigitalOcean
+按 Esc
+打 planet
+選單有 PlanetScale
+按 Esc
+打 plannet
+選單有 PlanetScale
+按 Esc
+打 supab
+選單有 Supabase
+
+【普通詞和品牌不互相覆蓋】
+上文 a␣
+打 neon
+見到 neon
+選單有 Neon
+只有一個 Neon
+按 Esc
+打 neondb
+見到 Neon
+第1位來源 品牌
+
+【開發工具的標點、空格和數字】
+打 nodejs
+見到 Node.js
+按 Esc
+打 githubactions
+見到 GitHub␣Actions
+按 Esc
+打 shadcnui
+見到 shadcn/ui
+按 Esc
+打 authzero
+見到 Auth0
+按 Esc
+打 neofourj
+見到 Neo4j
+
+【各地城市和地區】
+打 siemreap
+見到 Siem␣Reap
+第1位來源 地名
+按 Esc
+打 florianopolis
+選單有 Florianópolis
+按 Esc
+打 wollongong
+選單有 Wollongong
+按 Esc
+打 tromso
+選單有 Tromsø
+按 Esc
+打 coloniadelsacramento
+選單有 Colonia␣del␣Sacramento
+按 Esc
+打 cotedivoire
+選單有 Côte␣d’Ivoire
+按 Esc
+打 hkg
+選單有 Hong␣Kong␣International␣Airport
+
+【關閉品牌保留城市，關閉地名保留品牌】
+設定 extra_languages=["places"]
+打 supabase
+選單沒有 Supabase
+按 Esc
+打 plannetscale
+選單沒有 PlanetScale
+按 Esc
+打 siemreap
+選單有 Siem␣Reap
+按 Esc
+設定 extra_languages=["brands"]
+打 siemreap
+選單沒有 Siem␣Reap
+按 Esc
+打 supabase
+選單有 Supabase
+
+【合併只差大小寫的品牌，保留不同產品】
+上文 a␣
+打 nvidia
+選單有 NVIDIA
+選單沒有 Nvidia
+按 Esc
+打 bookingcom
+選單有 Booking.com
+選單沒有 booking.com
+按 Esc
+打 appletv
+選單有 Apple␣TV+
+選單有 Apple␣TV
+
+【新來源的品牌和機場碼有完整標籤】
+打 simpleicons
+見到 Simple␣Icons
+第1位來源 品牌
+按 Esc
+打 nrt
+選單有 Narita␣International␣Airport
+按 Esc
+打 berlinhbf
+選單有 Berlin␣Hauptbahnhof
+按 Esc
+打 parkguell
+選單有 Park␣Güell

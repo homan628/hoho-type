@@ -1,0 +1,41 @@
+規則：字典：香港現在網上常用的詞打得出，常用的排在同碼的罕見詞之前（真字典）
+字典：完整
+設定：primary=quick
+
+【字典本來沒有的詞：配貨、轉數快、小紅書】
+打 muoc
+選單有 現貨 配貨
+按 Esc
+打 jilkpk
+見到 轉數快
+按 Esc
+打 ncvmla
+見到 小紅書
+
+【本來只有底數的詞排第一：劏房、居屋、回本、搶飛、八達通】
+打 fnhs
+見到 劏房
+按 Esc
+打 srsg
+見到 居屋
+按 Esc
+打 wrdm
+見到 回本
+按 Esc
+打 qrno
+見到 搶飛
+按 Esc
+打 hoyqyb
+見到 八達通
+
+【用粵拼、拼音也打得出】
+設定 primary=jyutping
+打 puifo
+選單有 配貨
+按 Esc
+打 tongfong
+見到 劏房
+按 Esc
+設定 primary=pinyin
+打 peihuo
+選單有 配貨

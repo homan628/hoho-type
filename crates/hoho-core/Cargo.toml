@@ -1,0 +1,16 @@
+[package]
+name = "hoho-core"
+description = "hoho type engine: dictionaries, candidates, ranking, learning and typing state"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+fst.workspace = true
+memmap2.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+hoho-dictc.workspace = true

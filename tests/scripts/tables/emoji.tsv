@@ -1,0 +1,6 @@
+# 劇本用的手寫表：英文字、emoji。emoji 一行是打 emoji 出的選單（真字典由 build.py 產生）。
+heart	❤️ 💖
+hi	👋
+hello	👋
+thanks	🙏
+emoji	😂 ❤️ 🤣 👍 😭 🙏 😘 🥰 😍 😊 🎉 💖 👋 🙂

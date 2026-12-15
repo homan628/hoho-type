@@ -1,0 +1,112 @@
+規則：混打時，剛選的日文漢字詞可以接日文助詞。只有漢字的上文本身不代表正在寫日文。
+字典：完整
+設定：primary=quick
+
+【日文漢字詞後接助詞】
+打 nihongo
+按 空格
+文字 日本語
+打 ha
+見到 は
+按 空格
+文字 日本語は
+
+【東京に】
+打 toukyou
+按 空格
+文字 東京
+打 ni
+見到 に
+
+【日文漢字詞之後改選中文】
+打 nihongo
+按 空格
+打 hi
+見到 日 我
+揀 2
+文字 日本語我
+打 ni
+見到 多
+
+【剛選的是中文】
+打 hi
+按 空格
+文字 我
+打 ha
+見到 香
+
+【換行後不沿用日文】
+打 nihongo
+按 空格 Return
+文字 日本語⏎
+打 ha
+見到 香
+
+【連同標點輸入後不沿用日文】
+打 nihongo
+按 ,
+文字 日本語,
+打 ha
+見到 香
+
+【新輸入框內已有相同漢字】
+打 nihongo
+按 空格
+新輸入框
+上文 日本語
+打 ha
+見到 香
+
+【游標前的字已變】
+打 nihongo
+按 空格
+上文 日本語課
+打 ha
+見到 香
+
+【關閉按上文排序】
+設定 context_order=false
+打 nihongo
+按 空格
+打 ha
+見到 香
+
+【同一上文重複修正已置頂的候選】
+重複 3 次
+  新輸入框
+  打 nihongo
+  按 空格
+  打 hi
+  見到 日 我
+  揀 2
+新輸入框
+打 nihongo
+按 空格
+打 hi
+見到 我
+新輸入框
+打 toukyou
+按 空格
+打 hi
+見到 日 我
+
+【剛選日文漢字後的排序獨立於英文】
+設定 english_context_order=false japanese_context_order=true
+打 nihongo
+按 空格
+打 ha
+見到 は
+新輸入框
+設定 english_context_order=true japanese_context_order=false
+打 nihongo
+按 空格
+打 ha
+見到 香
+
+【舊版關閉排序可單獨重開日文】
+設定 context_order=false
+設定 japanese_context_order=true
+重開
+上文 これは
+打 ha
+見到 は

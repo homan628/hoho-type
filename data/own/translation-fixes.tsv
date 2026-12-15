@@ -1,0 +1,5166 @@
+# 翻譯的人手更正：表<Tab>詞<Tab>做法<Tab>翻譯…（翻譯之間用 tab，英文可以有空格）。格式和做法見 data/README.md 的「翻譯」一節。
+# 表：zh2en、zh2ja、ja2zh、ja2en、en2ja。做法：+ 這些排最前，來源的其餘跟在後面；= 只用這些；- 刪去這些（不寫翻譯就是刪去整行）。
+# 由 hoho type 團隊翻譯。
+zh2en	即係	=	that is	i.e.	mean
+zh2ja	即係	=	つまり	すなわち
+zh2ja	可以	+	できる	可能
+zh2en	一個	=	one	a
+zh2ja	一個	=	一つ	一個
+zh2ja	自己	+	自分	自己
+zh2en	唔係	=	not	no	isn't
+zh2ja	唔係	=	ではない	違う
+zh2en	我們	=	we	us	our
+zh2ja	我們	=	私たち	我々
+zh2en	沒有	=	no	without	not	none
+zh2ja	沒有	=	ない	無い
+zh2ja	如果	=	もし	もしも
+zh2en	什麼	=	what	whatever
+zh2ja	什麼	=	何	なに
+zh2ja	因為	=	なぜなら	ので
+zh2ja	但係	=	でも	しかし	だが
+zh2ja	這個	=	これ	この
+zh2ja	嗰啲	=	あれら	それら
+zh2ja	真係	=	本当に	本当
+zh2ja	已經	+	もう	既に
+zh2ja	其實	+	実は	実際
+zh2ja	乜嘢	=	何	なに
+zh2en	中國	=	China	Chinese
+zh2ja	中國	=	中国
+zh2ja	他們	=	彼ら
+zh2en	問題	+	problem	question	issue
+zh2en	噉樣	=	like this	so	this way
+zh2ja	噉樣	=	こう	そう	このように
+zh2en	所以	+	so	therefore
+zh2ja	所以	+	だから	従って
+zh2en	可能	+	possible	maybe	may
+zh2ja	呢個	=	これ	この
+zh2en	不過	+	but	however
+zh2ja	我哋	=	私たち	我々
+zh2en	不是	=	not	no	isn't
+zh2ja	不是	=	ではない	違う
+zh2ja	就是	+	まさに
+zh2ja	應該	=	べき	はず
+zh2ja	公司	+	会社
+zh2ja	工作	+	仕事	働く
+zh2en	怎麼	=	how	why
+zh2ja	怎麼	=	どう	どうして
+zh2en	這樣	+	like this	so	such
+zh2ja	這樣	=	こう	このように	こんな
+zh2en	還是	=	or	still
+zh2ja	還是	=	それとも	まだ	やはり
+zh2ja	嗰個	=	あれ	それ
+zh2ja	大家	=	みんな	皆さん
+zh2ja	佢哋	=	彼ら
+zh2ja	好似	+	ようだ	みたい
+zh2en	或者	=	or	maybe	perhaps
+zh2ja	或者	+	または	あるいは	多分
+zh2en	進行	+	carry out	conduct	proceed
+zh2ja	進行	=	行う	進行	進める
+zh2ja	地方	+	場所
+zh2en	好多	+	a lot	many	much
+zh2ja	好多	+	たくさん
+zh2ja	需要	=	必要	必要とする	需要
+zh2en	一定	+	definitely	must	certainly
+zh2ja	一定	+	きっと	必ず
+zh2ja	那個	=	あれ	それ	その
+zh2en	跟住	+	then	next	follow
+zh2ja	跟住	+	それから	次に
+zh2en	香港	=	Hong Kong
+zh2ja	之後	+	その後	後で
+zh2en	主要	+	main	major
+zh2ja	主要	=	主要	主な
+zh2en	不能	+	cannot	unable
+zh2ja	你們	=	あなたたち	君たち
+zh2en	一下	=	a bit	once	a moment
+zh2ja	一下	=	ちょっと	一度	少し
+zh2en	同埋	=	and	as well as
+zh2ja	同埋	=	と	そして	及び
+zh2ja	這些	=	これら
+zh2en	唔好	=	don't	not good
+zh2ja	唔好	=	だめ	よくない
+zh2ja	點解	=	なぜ	どうして
+zh2ja	其他	+	その他	他
+zh2ja	一些	=	いくつか	少し	一部
+zh2en	還有	=	also	and	there is still
+zh2ja	還有	=	それに	また
+zh2ja	然後	+	それから	そして
+zh2ja	朋友	+	友達	友人
+zh2en	出來	+	come out	out	emerge
+zh2en	這種	+	this kind of	such
+zh2ja	這種	=	このような	こういう	こんな
+zh2ja	呢啲	=	これら
+zh2ja	通過	=	通過	通る	通じて
+zh2en	企業	+	enterprise	company	business
+zh2en	北京	=	Beijing	Peking
+zh2en	生活	+	life	living
+zh2en	美國	=	United States	America	US	American
+zh2ja	美國	+	アメリカ	米国
+zh2ja	而且	+	しかも	さらに
+zh2en	這麼	=	so	such
+zh2ja	這麼	=	こんなに	そんなに
+zh2ja	以前	+	以前
+zh2en	以後	+	after	afterwards	in the future
+zh2ja	成日	=	いつも	しょっちゅう	よく
+zh2ja	希望	+	希望	望む
+zh2ja	市場	=	市場	マーケット
+zh2en	原來	+	it turns out	originally	actually
+zh2ja	原來	=	実は	元々
+zh2en	不會	=	won't	will not	can't
+zh2ja	不會	=	しない	できない
+zh2ja	感覺	=	感覚	感じ	感じる
+zh2ja	要求	=	要求	求める	要請
+zh2ja	兩個	=	二つ	両方
+zh2ja	這裏	=	ここ	こちら
+zh2en	雖然	+	although	though
+zh2ja	雖然	=	けれども	けど	とはいえ
+zh2ja	發現	=	発見	見つける	気付く
+zh2en	一直	+	always	all along	straight
+zh2ja	方面	+	方面	面
+zh2ja	系統	=	システム	系統	体系
+zh2en	起來	+	get up	rise	up
+zh2ja	起來	+	起きる	立ち上がる
+zh2ja	出現	+	現れる	出現
+zh2en	鍾意	+	like	love	fond
+zh2ja	鍾意	=	好き	好む	気に入る
+zh2ja	邊個	=	誰	どれ
+zh2ja	成為	=	なる	成る
+zh2en	不要	=	don't	do not want	no
+zh2ja	不要	=	いらない	不要
+zh2en	看到	=	see	saw	notice
+zh2ja	看到	+	見る	見える
+zh2en	有冇	=	is there	do you have	have you
+zh2ja	有冇	=	ありますか
+zh2ja	所有	=	全て	すべての	全部
+zh2ja	產品	+	製品	商品
+zh2ja	關係	=	関係	関わり	つながり
+zh2en	很多	+	many	a lot	much
+zh2ja	很多	+	たくさん	多く	多い
+zh2en	作為	=	as	serve as	act as
+zh2ja	作為	=	として
+zh2en	喺度	=	here	at
+zh2ja	喺度	=	ここに	ここで
+zh2ja	最後	+	最後	最後に	結局
+zh2ja	影響	+	影響
+zh2ja	全國	+	全国
+zh2en	以及	=	and	as well as
+zh2ja	以及	=	及び	並びに
+zh2en	同時	+	at the same time	simultaneously	meanwhile
+zh2ja	之前	=	前に	以前	前
+zh2en	你哋	=	you	you guys
+zh2ja	你哋	=	あなたたち	君たち	皆さん
+zh2en	其中	=	among	of which	among them
+zh2ja	其中	=	その中	うち	中
+zh2en	由於	=	because of	due to	owing to
+zh2ja	由於	=	ため	によって
+zh2en	決定	+	decide	decision	determine
+zh2ja	一起	+	一緒に	一緒
+zh2en	嗰陣時	+	at that time	then
+zh2ja	政府	=	政府
+zh2en	一種	=	a kind of	a type of
+zh2ja	一種	=	一種
+zh2ja	事情	=	こと	事
+zh2en	對於	=	regarding	for	towards
+zh2ja	對於	=	に対して	について	にとって
+zh2en	活動	+	activity	event
+zh2ja	活動	=	活動	イベント
+zh2ja	部分	=	部分	一部	部
+zh2en	為了	+	in order to	for	for the sake of
+zh2ja	為了	=	ために	ため
+zh2ja	目前	+	現在	今
+zh2en	唔使	+	no need	don't have to	unnecessary
+zh2ja	唔使	=	必要ない	いらない
+zh2ja	只是	+	ただ	単に	だけ
+zh2en	出嚟	+	come out	surface
+zh2ja	出嚟	=	出てくる	出る
+zh2ja	方法	=	方法	やり方	仕方
+zh2en	都係	=	also	too	still
+zh2ja	都係	=	やはり	も	やっぱり
+zh2ja	支持	+	支持	サポート	支える
+zh2en	發生	+	happen	occur
+zh2ja	發生	=	起こる	発生	起きる
+zh2en	準備	+	prepare	preparation	ready
+zh2ja	準備	=	準備	用意	支度
+zh2en	看看	+	take a look	see	check
+zh2ja	看看	=	見てみる	見る	確認
+zh2ja	非常	=	非常に	とても	大変
+zh2ja	服務	=	サービス	奉仕	勤務
+zh2ja	歷史	=	歴史	過去
+zh2en	當然	+	of course	certainly	naturally
+zh2ja	當然	=	もちろん	当然
+zh2ja	第一	=	第一	最初	一番
+zh2ja	必須	=	必須	必ず
+zh2ja	只有	=	だけ	のみ	しか
+zh2en	肯定	+	definitely	certainly	affirm
+zh2ja	肯定	=	きっと	必ず	肯定
+zh2ja	完全	+	完全に	全く
+zh2ja	一次	=	一度	一回
+zh2ja	包括	=	含む	含める	包括
+zh2ja	人民	+	人民
+zh2en	另外	+	in addition	besides	other
+zh2ja	另外	=	また	別	他に
+zh2en	為什麼	=	why
+zh2ja	為什麼	=	なぜ	どうして	なんで
+zh2ja	如何	=	どう	どのように	いかが
+zh2ja	能力	+	能力	力
+zh2ja	全部	=	全部	全て	すべて
+zh2ja	好像	+	ようだ	みたい	らしい
+zh2en	有啲	=	a bit	somewhat	some
+zh2ja	有啲	=	少し	ちょっと	いくつか
+zh2ja	之間	=	間	の間	間に
+zh2en	回來	+	come back	return
+zh2en	根據	+	according to	basis	based on
+zh2ja	根據	=	によると	根拠	基づく
+zh2ja	過去	=	過去	昔
+zh2en	多少	+	how many	how much	somewhat
+zh2ja	多少	+	いくつ	どれくらい	多少
+zh2ja	選擇	=	選択	選ぶ	選び
+zh2en	一點	+	a little	a bit	one o'clock
+zh2ja	有人	=	誰か
+zh2ja	生產	=	生産	製造	作る
+zh2ja	項目	=	項目	プロジェクト	アイテム
+zh2en	只要	+	as long as	provided
+zh2ja	只要	=	さえ	限り
+zh2ja	電腦	=	コンピューター	パソコン	コンピュータ
+zh2en	領導	+	leader	lead	leadership
+zh2ja	領導	=	指導者	リーダー	指導
+zh2ja	組織	=	組織	機関
+zh2en	根本	+	fundamental	at all	basic
+zh2ja	根本	=	根本	全く	そもそも
+zh2en	當時	+	at that time	then
+zh2ja	當時	=	当時	その時
+zh2ja	基本	=	基本	基本的
+zh2ja	計劃	=	計画	予定	プラン
+zh2ja	方式	=	方式	方法	やり方
+zh2ja	嗰度	=	あそこ	そこ
+zh2ja	最近	=	最近	近頃
+zh2en	出去	+	go out	out	leave
+zh2ja	出去	=	出かける	出る	外出
+zh2ja	價格	=	価格	値段
+zh2ja	個人	=	個人
+zh2ja	網站	+	ウェブサイト	サイト	ホームページ
+zh2ja	城市	=	都市	街	町
+zh2en	能夠	+	can	able to	be able to
+zh2ja	能夠	+	できる
+zh2en	手機	+	mobile phone	phone	cell phone
+zh2ja	手機	+	携帯電話	携帯	スマホ
+zh2ja	任務	=	任務	務め	ミッション
+zh2en	表示	+	express	indicate	show
+zh2ja	表示	=	示す	表す	表明
+zh2en	參加	+	join	participate	attend
+zh2ja	參加	=	参加	加わる
+zh2en	有關	+	related	relevant	about
+zh2ja	有關	=	関係	関する	関連
+zh2ja	建設	=	建設	建築
+zh2ja	以上	=	以上	上
+zh2ja	幾個	=	いくつか	何個	いくつ
+zh2ja	任何	=	どんな	いかなる	どの
+zh2en	可是	+	but	however
+zh2en	具有	+	have	possess
+zh2ja	那些	=	あれら	それら
+zh2ja	學習	+	勉強	学習	学ぶ
+zh2ja	國際	=	国際	国際的
+zh2en	就係	+	that is	exactly	just
+zh2ja	就係	=	つまり	まさに
+zh2ja	設計	=	設計	デザイン
+zh2ja	別人	=	他人	他の人
+zh2ja	完成	=	完成	完了	仕上げる
+zh2ja	建立	=	設立	築く	確立
+zh2en	不錯	+	not bad	good	nice
+zh2ja	不錯	=	悪くない	いい	なかなか
+zh2ja	功能	=	機能	働き
+zh2en	中心	+	centre	center
+zh2ja	中心	=	中心	センター
+zh2ja	大學	=	大学
+zh2ja	教育	=	教育
+zh2ja	許多	+	多く	たくさん
+zh2ja	人們	+	人々	人
+zh2ja	女人	=	女	女性	女の人
+zh2en	晚上	+	evening	night
+zh2ja	晚上	=	夜	晩
+zh2ja	記得	=	覚える	覚えている	思い出す
+zh2en	謝謝	+	thank you	thanks
+zh2ja	謝謝	=	ありがとう	感謝
+zh2en	提出	=	put forward	submit	propose
+zh2ja	提出	=	提出	出す	提案
+zh2ja	環境	=	環境
+zh2ja	因此	+	そのため	従って
+zh2en	先生	+	Mr.	sir	husband
+zh2ja	先生	=	さん	旦那	主人
+zh2ja	用戶	=	ユーザー	利用者	使用者
+zh2ja	關於	=	について	に関して	関する
+zh2en	辦法	+	way	method	means
+zh2ja	辦法	=	方法	手段	仕方
+zh2en	後來	+	later	afterwards
+zh2ja	後來	=	その後	後で	後に
+zh2en	以為	+	thought	assume	believe
+zh2ja	成功	=	成功
+zh2en	梗係	+	of course	sure
+zh2ja	梗係	=	もちろん	当然
+zh2ja	那裏	=	そこ	あそこ
+zh2en	作用	+	effect	function	role
+zh2ja	作用	=	作用	効果	働き
+zh2ja	點樣	=	どう	どうやって	どのように
+zh2en	處理	+	handle	deal with	process
+zh2ja	處理	=	処理	扱う	対処
+zh2ja	男人	+	男	男性	男の人
+zh2en	真的	+	really	true	real
+zh2ja	真的	=	本当に	本当	本物
+zh2ja	形成	=	形成	形作る
+zh2ja	考慮	=	考慮	考える	検討
+zh2ja	實現	=	実現	達成	果たす
+zh2en	我國	=	our country	my country	homeland
+zh2ja	我國	=	我が国	自国
+zh2ja	原因	=	原因	理由	訳
+zh2ja	專業	=	専門	プロ	専門的
+zh2en	是不是	=	is it	whether
+zh2ja	是不是	=	かどうか
+zh2en	我的	=	my	mine
+zh2ja	我的	=	私の
+zh2ja	告訴	=	伝える	言う	教える
+zh2ja	有些	=	いくつか	一部	少し
+zh2ja	各種	+	様々	色々	各種
+zh2ja	單位	=	単位	部屋
+zh2en	提高	+	improve	raise	increase
+zh2ja	提高	+	高める	向上
+zh2en	唔知	=	don't know	not know	no idea
+zh2ja	唔知	=	知らない	分からない
+zh2ja	一齊	=	一緒に	一緒	共に
+zh2en	幾多	+	how much	how many
+zh2ja	幾多	=	いくら	いくつ	どれくらい
+zh2ja	哪裏	=	どこ	どちら
+zh2en	經過	+	pass	go through	after
+zh2ja	經過	=	経過	通る	経る
+zh2ja	了解	=	理解	分かる	知る
+zh2ja	甚至	=	さえ	まで	更に
+zh2en	規定	+	regulation	rule	stipulate
+zh2ja	存在	=	存在	ある	いる
+zh2ja	是否	=	かどうか	か否か
+zh2ja	一切	=	一切	全て	すべて
+zh2en	工程	+	engineering	project	works
+zh2ja	工程	=	工事	工学	エンジニアリング
+zh2ja	數據	=	データ	数値
+zh2en	人哋	=	others	other people
+zh2ja	人哋	=	他人	人	他の人
+zh2en	過來	+	come over	come
+zh2en	估計	+	estimate	guess	reckon
+zh2ja	估計	=	推定	見積もり	推測
+zh2en	產生	+	produce	generate	arise
+zh2ja	產生	=	生じる	生み出す	発生
+zh2en	不如	+	might as well	rather	not as good as
+zh2ja	不如	=	むしろ	いっそ	及ばない
+zh2ja	更加	+	さらに	もっと	一層
+zh2ja	清楚	+	はっきり	明確	明らか
+zh2en	聯繫	+	contact	connection	link
+zh2ja	聯繫	=	連絡	関係	つながり
+zh2ja	制度	=	制度	システム
+zh2en	負責	+	be responsible	in charge	responsible
+zh2ja	負責	=	担当	責任がある
+zh2ja	不斷	=	絶えず	絶え間なく	次々
+zh2ja	如此	=	このように	こんな	そんなに
+zh2ja	部門	=	部門	部署	部
+zh2ja	資源	+	資源	リソース
+zh2ja	你的	=	あなたの	君の
+zh2ja	第二	=	第二	二番目
+zh2ja	獲得	+	獲得	得る
+zh2ja	法律	+	法律	法
+zh2ja	學院	=	学院	大学	学部
+zh2en	見到	+	see	meet
+zh2ja	見到	+	見る	会う
+zh2en	政治	+	politics	political
+zh2ja	表現	=	パフォーマンス	振る舞い	表現
+zh2ja	老婆	=	妻	奥さん	嫁
+zh2ja	相信	=	信じる	信用
+zh2en	容易	=	easy	easily	likely
+zh2ja	容易	+	簡単	容易
+zh2en	相關	+	related	relevant	correlate
+zh2ja	相關	=	関連	関係	関する
+zh2en	注意	+	pay attention	attention	note
+zh2en	湖北	=	Hubei
+zh2ja	湖北	=	湖北	湖北省
+zh2ja	終於	=	やっと	ついに	とうとう
+zh2en	努力	+	effort	work hard	strive
+zh2ja	國內	=	国内	国内の
+zh2ja	資料	+	資料	情報	データ
+zh2en	一啲	+	some	a little	a bit
+zh2ja	通常	=	通常	普通	普段
+zh2ja	下載	=	ダウンロード
+zh2ja	軟件	=	ソフトウェア	ソフト
+zh2en	認識	+	know	meet	recognize
+zh2ja	認識	=	知る	知り合う	認識
+zh2ja	天安門	=	天安門
+zh2ja	條件	=	条件
+zh2ja	麻煩	=	面倒	迷惑	厄介
+zh2en	下來	+	come down	down	descend
+zh2ja	下來	=	降りる	下りる
+zh2en	這是	=	this is
+zh2ja	這是	=	これは
+zh2en	係咪	=	is it	isn't it
+zh2ja	係咪	=	ですか	でしょう
+zh2en	只能	+	can only	only	have to
+zh2ja	只能	=	しかできない	だけ	しかない
+zh2ja	基礎	=	基礎	基本	土台
+zh2ja	達到	=	達する	達成	到達
+zh2en	消息	+	news	message	information
+zh2ja	消息	=	ニュース	知らせ	情報
+zh2ja	接受	=	受け入れる	受ける	受け取る
+zh2ja	反正	=	どうせ	とにかく	いずれにせよ
+zh2ja	標準	=	標準	基準	スタンダード
+zh2en	之一	=	one of
+zh2ja	之一	=	の一つ	一つ
+zh2en	說話	+	speak	talk
+zh2ja	說話	=	話す	話	言う
+zh2ja	工業	=	工業	産業
+zh2ja	本來	=	本来	元々
+zh2en	淨係	=	only	just	merely
+zh2ja	淨係	=	だけ	ばかり	ただ
+zh2en	委員會	+	committee	commission	council
+zh2en	大陸	+	mainland	continent	mainland China
+zh2ja	大陸	+	中国本土	大陸
+zh2ja	新聞	+	ニュース	報道
+zh2ja	精神	=	精神	気力	心
+zh2en	的話	=	if	in case
+zh2ja	的話	=	なら	ならば	場合
+zh2ja	文件	=	文書	書類	ファイル
+zh2ja	機構	+	機関	機構	組織
+zh2en	所謂	=	so-called	what is called
+zh2ja	所謂	=	いわゆる	所謂
+zh2en	運動	+	exercise	sport	movement
+zh2ja	運動	=	運動	スポーツ	動き
+zh2en	英國	=	United Kingdom	Britain	UK	England
+zh2en	最好	+	best	had better	preferably
+zh2ja	顯示	+	示す	表示
+zh2en	不好	+	not good	bad
+zh2ja	不好	+	良くない	悪い
+zh2en	有點	+	a bit	a little	somewhat
+zh2ja	有點	+	ちょっと	少し
+zh2en	廣州	=	Guangzhou	Canton
+zh2ja	廣州	=	広州
+zh2ja	呢度	=	ここ	こちら
+zh2ja	附近	=	付近	近く	近所
+zh2en	職業	+	occupation	profession	job
+zh2ja	職業	=	職業	仕事
+zh2en	集團	+	group	conglomerate
+zh2ja	集團	=	グループ	集団	企業グループ
+zh2en	剛才	+	just now	a moment ago	just
+zh2ja	剛才	=	さっき	先ほど
+zh2ja	好的	=	はい	いいよ	了解
+zh2en	武漢	=	Wuhan
+zh2ja	武漢	=	武漢
+zh2en	石首	=	Shishou
+zh2en	嘅話	=	if	in case
+zh2ja	嘅話	=	なら	ならば
+zh2ja	目標	=	目標	ターゲット	狙い
+zh2ja	增長	=	成長	増加	伸び
+zh2en	吃飯	+	eat	have a meal	dine
+zh2ja	吃飯	=	食事	ご飯を食べる	食べる
+zh2en	價值	+	value	worth
+zh2ja	價值	=	価値
+zh2ja	變化	=	変化	変わる
+zh2en	保持	+	keep	maintain	retain
+zh2ja	保持	=	保つ	維持	保持
+zh2ja	似乎	=	ようだ	らしい	みたい
+zh2en	人家	+	others	household	family
+zh2ja	人家	=	他人	人	家
+zh2en	水平	+	level	standard	horizontal
+zh2ja	水平	=	レベル	水準	水平
+zh2en	利用	+	use	utilize	exploit
+zh2ja	利用	=	利用	使う
+zh2en	好好	+	well	properly	nicely
+zh2ja	好好	+	ちゃんと	よく
+zh2en	具體	+	specific	concrete
+zh2ja	具體	=	具体的	具体
+zh2ja	唔會	=	しない	ないだろう
+zh2ja	整個	=	全体	全部	丸ごと
+zh2ja	採用	=	採用	使う	取り入れる
+zh2ja	改變	=	変える	変わる	変化
+zh2en	上面	+	above	on top	upper
+zh2en	於是	+	so	then	thereupon
+zh2ja	於是	+	そこで	すると
+zh2ja	除了	=	以外	除いて	ほかに
+zh2en	編輯	+	edit	editor	editing
+zh2ja	速度	+	速度	スピード	速さ
+zh2en	給我	=	give me	for me
+zh2en	這次	=	this time
+zh2ja	這次	=	今回	今度
+zh2en	真正	+	real	true	genuine
+zh2ja	真正	=	本当の	本物	真の
+zh2en	不知	=	don't know	not know
+zh2ja	不知	=	知らない	分からない
+zh2ja	小時	=	時間
+zh2en	少少	+	a little	a bit
+zh2ja	客戶	=	顧客	客	クライアント
+zh2ja	意見	=	意見	考え
+zh2en	不用	=	no need	don't need	don't have to
+zh2ja	不用	=	不要	必要ない	いらない
+zh2en	每天	=	every day	daily	everyday
+zh2ja	每天	=	毎日	日々
+zh2ja	業務	=	業務	仕事	ビジネス
+zh2ja	比賽	=	試合	競技	コンテスト
+zh2en	按照	=	according to	in accordance with	follow
+zh2ja	按照	=	に従って	に基づいて	によって
+zh2en	來說	=	for	speaking of
+zh2ja	來說	=	にとって
+zh2en	讀書	+	study	read	go to school
+zh2ja	讀書	=	勉強	読書
+zh2en	辛苦	+	hard	tough	toil
+zh2ja	辛苦	+	つらい	苦労
+zh2ja	經常	=	よく	しばしば	常に
+zh2ja	十分	=	とても	非常に	極めて
+zh2en	左右	+	about	around	left and right
+zh2ja	左右	+	くらい	約	左右
+zh2ja	同事	=	同僚
+zh2ja	平時	=	普段	いつも	平時
+zh2en	嚴重	+	serious	severe
+zh2ja	嚴重	=	深刻	重大	厳しい
+zh2en	位置	+	position	location
+zh2ja	位置	=	位置	場所
+zh2ja	思想	=	思想	考え
+zh2ja	時代	=	時代
+zh2ja	時期	=	時期	期間
+zh2en	行政	+	administration	administrative	executive
+zh2ja	行政	=	行政
+zh2ja	空間	=	空間	スペース
+zh2en	亦都	=	also	too
+zh2ja	亦都	=	も	また
+zh2ja	效果	=	効果
+zh2en	還要	=	still need	also need	even more
+zh2ja	還要	=	さらに
+zh2en	旅遊	+	travel	tourism	tour
+zh2ja	旅遊	+	旅行	観光
+zh2ja	老闆	=	社長	上司	オーナー
+zh2en	堅持	+	insist	persist	stick to
+zh2ja	堅持	=	こだわる	続ける	貫く
+zh2ja	文章	+	文章	記事
+zh2ja	幫助	=	助け	手伝う	助ける
+zh2en	超過	+	exceed	over	surpass
+zh2ja	超過	=	超える	超過	上回る
+zh2ja	安排	=	手配	アレンジ	段取り
+zh2en	民族	+	ethnic group	nation	ethnic
+zh2ja	民族	=	民族
+zh2ja	找到	=	見つける	見つかる	発見
+zh2ja	說明	=	説明	解説
+zh2en	行為	+	behaviour	behavior	act
+zh2ja	行為	=	行為	行動	振る舞い
+zh2en	心裏	=	in one's heart	inside	mind
+zh2ja	心裏	=	心の中	内心
+zh2ja	面積	=	面積
+zh2ja	形式	=	形式	形	フォーマット
+zh2ja	離開	=	離れる	去る	出る
+zh2en	照片	+	photo	photograph	picture
+zh2en	聲音	+	sound	voice
+zh2ja	你好	=	こんにちは
+zh2ja	組成	=	構成	組成	成る
+zh2en	一天	+	a day	one day	day
+zh2ja	一天	=	一日	ある日
+zh2ja	受到	=	受ける	受け取る
+zh2ja	理論	=	理論	説
+zh2ja	解釋	+	説明	解釈
+zh2ja	最大	+	最大	最高
+zh2en	給你	=	give you	for you
+zh2en	就算	=	even if	even though
+zh2ja	就算	=	たとえ	としても
+zh2ja	改革	=	改革
+zh2en	主席	+	chairman	president	chair
+zh2ja	主席	=	主席	議長	会長
+zh2ja	到底	+	一体	結局
+zh2en	重新	+	again	anew
+zh2ja	重新	=	改めて	再び	もう一度
+zh2ja	舉行	=	開催	行う
+zh2en	廣告	+	advertisement	ad	advertising
+zh2ja	變成	=	なる	変わる
+zh2en	唔可以	+	can't	cannot	not allowed
+zh2ja	唔可以	=	できない	だめ
+zh2en	重點	+	key point	emphasis	focus
+zh2ja	重點	=	ポイント	重点	要点
+zh2ja	本身	=	自体	それ自体	自身
+zh2en	正在	=	be doing	in the process of	currently
+zh2ja	正在	=	ところ	今
+zh2ja	實際	=	実際	実際の	現実
+zh2ja	科技	+	科学技術	技術	テクノロジー
+zh2ja	邊度	=	どこ	どちら
+zh2en	第一次	=	first time	for the first time
+zh2ja	第一次	=	初めて	一回目
+zh2ja	應用	=	応用	適用	アプリ
+zh2en	真是	=	really	truly	indeed
+zh2ja	真是	=	本当に	実に
+zh2ja	測試	=	テスト	試験	検査
+zh2ja	圖片	+	画像	写真
+zh2ja	執行	=	実行	執行	実施
+zh2ja	結構	=	構造	仕組み	構成
+zh2ja	專家	=	専門家	エキスパート
+zh2en	回去	+	go back	return
+zh2ja	回去	+	帰る	戻る
+zh2ja	都會	=	都会	都市
+zh2en	方案	+	plan	proposal	scheme
+zh2ja	方案	=	案	プラン	方案
+zh2en	電視	+	TV	television
+zh2en	造成	=	cause	result in	create
+zh2ja	造成	=	もたらす	引き起こす	生じる
+zh2en	幾乎	+	almost	nearly
+zh2ja	幾乎	=	ほとんど	ほぼ	殆ど
+zh2en	程序	+	procedure	process	program
+zh2ja	程序	=	手順	手続き	プログラム
+zh2ja	他的	=	彼の
+zh2ja	幾時	=	いつ
+zh2ja	需求	=	需要	ニーズ	要求
+zh2ja	看見	=	見る	見える	目撃
+zh2ja	慢慢	=	ゆっくり	徐々に	だんだん
+zh2en	請問	=	excuse me	may I ask
+zh2ja	請問	=	すみません	お尋ねします
+zh2ja	統一	=	統一	統合
+zh2ja	以下	=	以下	下記
+zh2en	人民代表大會	=	People's Congress
+zh2ja	人民代表大會	=	人民代表大会
+zh2en	期間	+	period	during
+zh2en	設置	+	set up	install	establish
+zh2en	那樣	=	like that	so	that way
+zh2ja	那樣	=	あのように	そう	そんな
+zh2en	擁有	+	have	own	possess
+zh2ja	擁有	=	持つ	所有	有する
+zh2ja	網上	=	オンライン	ネット上	ネットで
+zh2en	確定	+	confirm	sure	certain
+zh2ja	確定	=	確定	確認	確か
+zh2ja	名字	=	名前	名
+zh2en	叫做	+	be called	call	named
+zh2ja	叫做	=	と呼ぶ	という	呼ぶ
+zh2ja	也許	=	たぶん	もしかしたら	かもしれない
+zh2en	傳統	+	tradition	traditional
+zh2en	我想	=	I think	I want
+zh2ja	我想	=	と思う	したい
+zh2en	群眾	+	the masses	the public	crowd
+zh2en	不僅	=	not only	not just
+zh2ja	不僅	=	だけでなく	のみならず
+zh2en	不少	+	quite a few	many	a lot of
+zh2ja	不少	+	少なくない	多くの	多い
+zh2ja	討論	+	議論	討論	話し合う
+zh2en	身上	+	on one's body	on	body
+zh2ja	身上	=	体	身
+zh2ja	範圍	=	範囲
+zh2ja	申請	+	申請	申し込む
+zh2en	媽媽	+	mum	mother	mom
+zh2ja	媽媽	+	お母さん	母	ママ
+zh2en	作品	+	work	works
+zh2ja	作品	=	作品
+zh2en	看來	+	it seems	seem	apparently
+zh2ja	看來	=	ようだ	らしい	見たところ
+zh2en	加強	+	strengthen	enhance	reinforce
+zh2en	並且	+	and	moreover	furthermore
+zh2ja	並且	=	しかも	かつ	さらに
+zh2ja	人生	=	人生	一生
+zh2en	確實	+	indeed	really	certainly
+zh2ja	確實	+	確かに	確か
+zh2ja	實在	=	本当に	実に	まったく
+zh2en	上次	+	last time	last	previous
+zh2ja	上次	=	前回	この前
+zh2ja	狀態	=	状態	様子
+zh2en	大量	+	a large amount	massive	mass
+zh2ja	大量	=	大量	大量の	たくさん
+zh2ja	首先	=	まず	最初に	先ず
+zh2ja	實施	+	実施	施行
+zh2en	唔識	+	don't know how	can't	don't know
+zh2ja	唔識	=	できない	知らない	分からない
+zh2ja	未來	=	未来	将来
+zh2ja	引起	=	引き起こす	招く	起こす
+zh2ja	眼睛	=	目	眼
+zh2ja	它們	=	それら	それらの
+zh2en	修改	+	modify	revise	amend
+zh2ja	修改	+	修正	直す	変更
+zh2ja	安裝	=	インストール	取り付ける	設置
+zh2en	我要	=	I want	I need
+zh2ja	我要	=	欲しい	したい
+zh2en	竟然	=	unexpectedly	actually	to one's surprise
+zh2ja	竟然	=	意外にも	なんと	まさか
+zh2en	咱們	=	we	us
+zh2ja	咱們	=	私たち	我々
+zh2en	關注	+	attention	concern	follow
+zh2ja	關注	=	注目	関心	フォロー
+zh2en	曾經	+	once	ever	used to
+zh2ja	曾經	+	かつて	一度	以前
+zh2en	無論	+	no matter	regardless	whether
+zh2ja	無論	=	にかかわらず	どんなに	たとえ
+zh2en	不行	=	no way	not OK	won't do
+zh2ja	不行	=	だめ	いけない	無理
+zh2en	呢樣	=	this	this thing
+zh2ja	呢樣	=	これ	このこと
+zh2ja	同樣	+	同様	同じ
+zh2en	每個	+	every	each
+zh2ja	每個	=	それぞれ	各	毎
+zh2ja	理解	=	理解	分かる
+zh2ja	擔心	=	心配	不安
+zh2ja	醫生	+	医者	医師
+zh2en	股票	+	shares	stock	share
+zh2en	不敢	=	dare not	not dare
+zh2ja	不敢	=	勇気がない
+zh2ja	總是	+	いつも	常に
+zh2ja	感到	=	感じる	覚える
+zh2en	年代	+	decade	era	years
+zh2ja	年代	=	年代	時代
+zh2ja	理由	=	理由	訳
+zh2ja	設備	=	設備	装置	機器
+zh2en	絕對	+	absolutely	absolute	definitely
+zh2ja	絕對	=	絶対	絶対に
+zh2en	落去	+	go down	down	continue
+zh2ja	落去	=	降りる	下りる	続ける
+zh2ja	成立	=	設立	成立	創立
+zh2en	隨著	=	along with	as	following
+zh2ja	隨著	=	につれて	に伴って	とともに
+zh2ja	壓力	+	プレッシャー	ストレス	圧力
+zh2en	各級	=	all levels	at all levels
+zh2ja	各級	=	各級	各レベル
+zh2en	發表	+	announce	publish	issue
+zh2ja	發表	=	発表	公表
+zh2en	意義	+	significance	meaning
+zh2ja	意義	=	意義	意味
+zh2en	一條	=	one	a
+zh2ja	一條	=	一本	一つ
+zh2en	取得	+	obtain	achieve	get
+zh2ja	取得	+	取得	得る
+zh2en	哎吔	=	ouch	oops	oh
+zh2ja	哎吔	=	あら	あっ
+zh2ja	材料	=	材料	素材
+zh2en	拼音	=	pinyin	spelling
+zh2ja	拼音	=	ピンイン
+zh2en	主任	+	director	head	supervisor
+zh2ja	主任	=	主任	責任者
+zh2ja	證明	=	証明
+zh2ja	生命	=	生命	命
+zh2ja	操作	=	操作
+zh2en	實行	+	carry out	implement	execute
+zh2ja	實行	=	実行	実施	行う
+zh2en	結婚	+	marry	get married	marriage
+zh2en	銷售	+	sales	sell	selling
+zh2ja	收到	=	受け取る	届く	受ける
+zh2en	一位	=	one	a
+zh2ja	一位	=	一人	一名
+zh2en	飛機	+	plane	aircraft	airplane
+zh2ja	飛機	=	飛行機
+zh2ja	健康	=	健康
+zh2ja	即刻	=	すぐ	直ちに	即刻
+zh2en	三個	=	three
+zh2ja	三個	=	三つ	三個
+zh2ja	穩定	=	安定	安定した
+zh2en	心中	=	in one's heart	in mind
+zh2ja	心中	=	心の中	内心
+zh2ja	其它	=	その他	他
+zh2en	對方	+	the other party	the other side	counterpart
+zh2ja	對方	=	相手	相手方
+zh2en	導致	+	lead to	cause	result in
+zh2ja	導致	=	招く	引き起こす	もたらす
+zh2en	家裏	+	home	at home	family
+zh2en	難道	=	could it be	surely not	don't tell me
+zh2ja	難道	=	まさか	もしかして
+zh2ja	領域	+	分野	領域
+zh2ja	信心	=	自信	確信
+zh2en	一年	+	a year	one year	year
+zh2ja	一年	=	一年	一年間
+zh2ja	相當	=	かなり	相当	結構
+zh2en	農村	+	countryside	rural area	village
+zh2ja	農村	=	農村	田舎
+zh2en	建築	+	building	architecture	construction
+zh2ja	建築	=	建築	建物
+zh2ja	程度	=	程度	レベル
+zh2en	而是	=	but rather	rather	instead
+zh2ja	而是	=	ではなく	むしろ
+zh2ja	階段	=	段階	時期	フェーズ
+zh2ja	加入	=	加入	参加	加わる
+zh2ja	收入	=	収入	所得
+zh2en	比如	=	for example	for instance	such as
+zh2en	資金	+	funds	capital	funding
+zh2en	位於	+	be located	located in	situate
+zh2ja	位於	=	位置する	にある
+zh2ja	面對	=	向き合う	直面	立ち向かう
+zh2en	究竟	+	what on earth	actually	after all
+zh2ja	究竟	=	一体	結局	果たして
+zh2ja	故事	=	物語	話	ストーリー
+zh2ja	聽到	+	聞こえる	聞く
+zh2en	身邊	+	by one's side	around	nearby
+zh2ja	身邊	=	そば	身の回り	身近
+zh2en	後面	+	behind	back	rear
+zh2ja	後面	=	後ろ	裏	後
+zh2ja	版本	+	バージョン	版
+zh2en	制定	+	formulate	draw up	enact
+zh2ja	制定	=	制定	策定	定める
+zh2en	參與	+	participate	take part	involvement
+zh2en	及其	=	and its	and their
+zh2ja	及其	=	及びその
+zh2en	積極	+	active	positive	proactive
+zh2ja	積極	=	積極的	前向き
+zh2ja	怎樣	=	どう	どのように
+zh2ja	推薦	+	おすすめ	推薦	推奨
+zh2ja	下面	=	下	以下	下の
+zh2ja	仍然	=	まだ	依然として	相変わらず
+zh2en	深圳	=	Shenzhen
+zh2ja	深圳	=	深セン	深圳
+zh2en	質量	+	quality	mass
+zh2ja	質量	=	品質	質	質量
+zh2en	上班	=	go to work	work
+zh2ja	上班	=	出勤	仕事に行く
+zh2ja	小心	=	気をつけて	注意	用心
+zh2en	發佈	+	release	publish	announce
+zh2ja	發佈	=	発表	公開	リリース
+zh2en	冇得	=	can't	there's no	not available
+zh2ja	冇得	=	ない	できない
+zh2en	全面	+	comprehensive	overall	all-round
+zh2ja	全面	=	全面	全面的	総合的
+zh2en	共同	+	joint	common	together
+zh2ja	共同	=	共同	共通	一緒に
+zh2en	下去	+	go on	continue	go down
+zh2ja	方向	=	方向	向き
+zh2en	大概	+	probably	roughly	about
+zh2ja	大概	=	多分	だいたい	およそ
+zh2ja	地址	=	住所	アドレス
+zh2en	無聊	+	boring	bored	dull
+zh2ja	無聊	+	つまらない	退屈
+zh2en	緊要	+	important	vital	critical
+zh2ja	緊要	=	重要	大事	肝心
+zh2en	先至	=	only then	just	not until
+zh2ja	先至	=	やっと	ようやく	初めて
+zh2en	有效	+	effective	valid
+zh2ja	有效	=	有効	効果的
+zh2ja	休息	=	休憩	休む	休み
+zh2en	有無	=	is there	whether there is
+zh2ja	有無	=	有無	あるかどうか
+zh2ja	事件	=	事件	出来事
+zh2ja	戰爭	=	戦争	戦い
+zh2en	等等	+	etc.	and so on	wait
+zh2ja	等等	=	など	等	待って
+zh2en	成績	+	results	grades	performance
+zh2ja	成績	=	成績	点数
+zh2en	不可	=	cannot	must not	not allowed
+zh2ja	不可	=	不可	してはいけない	できない
+zh2ja	哪個	=	どれ	どの
+zh2ja	媒體	=	メディア	媒体
+zh2en	適合	+	suitable	suit	fit
+zh2ja	適合	+	適する	合う	向いている
+zh2en	長期	+	long-term	long period	prolonged
+zh2ja	長期	=	長期	長期的
+zh2en	看著	=	looking at	watching
+zh2ja	看著	=	見ながら	見つめる
+zh2en	始終	+	all along	consistently	from start to finish
+zh2ja	始終	=	終始	ずっと	一貫して
+zh2en	政體	+	form of government	regime	government
+zh2ja	政體	=	政体
+zh2en	面前	+	in front of	before	presence
+zh2ja	面前	+	目の前	前
+zh2en	一句	=	a sentence	one sentence	a word
+zh2ja	一句	=	一言	一文
+zh2en	啱啱	+	just now	just	exactly
+zh2ja	啱啱	=	さっき	ちょうど	たった今
+zh2ja	歐洲	=	ヨーロッパ	欧州
+zh2ja	差唔多	=	ほとんど	だいたい	ほぼ
+zh2en	多謝	+	thank you	thanks
+zh2ja	多謝	=	ありがとう	どうも	感謝
+zh2en	那種	=	that kind of	such
+zh2ja	那種	=	あのような	そんな	ああいう
+zh2en	外國	+	foreign country	foreign	overseas
+zh2ja	外國	=	外国	海外
+zh2en	快樂	+	happy	happiness	joy
+zh2ja	快樂	=	楽しい	幸せ	喜び
+zh2ja	湖北省	=	湖北省
+zh2ja	檢查	=	検査	チェック	調べる
+zh2en	父母	=	parents	parent
+zh2ja	父母	=	両親	親	父母
+zh2en	就要	=	about to	going to	will
+zh2ja	就要	=	もうすぐ	まもなく
+zh2ja	周圍	=	周り	周囲	あたり
+zh2en	即使	=	even if	even though
+zh2ja	即使	=	たとえ	としても	でも
+zh2ja	幸福	=	幸福	幸せ
+zh2en	頭先	+	just now	a moment ago
+zh2ja	頭先	=	さっき	先ほど
+zh2en	日子	+	days	day	life
+zh2ja	日子	=	日	日々	日にち
+zh2en	稱為	+	be called	call	known as
+zh2ja	稱為	=	と呼ばれる	呼ぶ	称する
+zh2en	不想	=	don't want	not want
+zh2ja	不想	=	したくない	嫌だ
+zh2ja	老公	=	夫	旦那	主人
+zh2ja	之中	=	中	うち	中で
+zh2en	每年	+	every year	yearly	annual
+zh2ja	百度	=	百度	バイドゥ
+zh2en	剛剛	+	just now	just	only just
+zh2ja	剛剛	=	たった今	さっき	ちょうど
+zh2en	採取	+	take	adopt
+zh2ja	採取	+	取る	採用	講じる
+zh2en	小學	+	primary school	elementary school
+zh2en	前面	+	front	ahead	in front
+zh2ja	軍事	=	軍事
+zh2ja	獨立	=	独立	独立した
+zh2ja	才能	=	才能	能力
+zh2ja	基本上	=	基本的に	ほとんど	大体
+zh2ja	報道	=	報道	ニュース	記事
+zh2en	個個	+	everyone	each	every one
+zh2ja	個個	=	みんな	一人一人	それぞれ
+zh2ja	先進	=	先進	先進的
+zh2ja	經歷	=	経験	経歴	体験
+zh2en	人類	+	humanity	mankind	human
+zh2ja	人類	=	人類	人間
+zh2en	文字	+	text	writing	characters
+zh2ja	文字	=	文字	テキスト	字
+zh2en	有沒有	=	is there	have you	do you have
+zh2ja	有沒有	=	ありますか	あるかどうか
+zh2en	到了	=	arrived	reached
+zh2ja	到了	=	着いた
+zh2en	讓我	=	let me
+zh2ja	讓我	=	させて
+zh2en	居然	+	unexpectedly	actually	to one's surprise
+zh2ja	居然	=	意外にも	なんと	まさか
+zh2en	遇到	+	encounter	meet	run into
+zh2ja	遇到	=	出会う	遭遇	会う
+zh2ja	權力	=	権力	権限
+zh2en	犀利	+	awesome	amazing	impressive
+zh2ja	犀利	=	すごい	すばらしい	鋭い
+zh2en	不管	+	no matter	regardless	whatever
+zh2ja	不管	=	にかかわらず	どんなに	構わず
+zh2en	國務院	=	State Council
+zh2ja	國務院	=	国務院
+zh2en	交流	+	exchange	communicate	interact
+zh2ja	交流	=	交流	コミュニケーション
+zh2ja	歡迎	+	ようこそ	歓迎
+zh2en	關鍵	+	key	crucial	critical
+zh2ja	關鍵	=	鍵	重要	カギ
+zh2ja	地位	=	地位	立場
+zh2en	一係	+	or	either	or else
+zh2ja	一係	=	または	もしくは	それか
+zh2en	垃圾	+	rubbish	garbage	trash
+zh2ja	垃圾	=	ゴミ	くず
+zh2en	放棄	+	give up	abandon	relinquish
+zh2ja	放棄	=	諦める	放棄	捨てる
+zh2en	社會主義	+	socialism	socialist
+zh2en	來自	+	come from	from
+zh2ja	來自	=	から来る	出身	由来
+zh2en	人物	=	figure	character	person
+zh2ja	人物	=	人物	キャラクター
+zh2en	億元	=	hundred million yuan
+zh2ja	億元	=	億元
+zh2ja	通知	=	通知	知らせる	お知らせ
+zh2ja	中間	=	中間	真ん中	間
+zh2en	我是	=	I am
+zh2ja	我是	=	私は
+zh2en	樣子	+	appearance	look	manner
+zh2ja	樣子	=	様子	見た目	姿
+zh2ja	行動	=	行動
+zh2en	從來	+	always	ever	never
+zh2ja	從來	=	今まで	これまで	従来
+zh2ja	現實	+	現実
+zh2en	責任	+	responsibility	duty	obligation
+zh2ja	責任	=	責任
+zh2en	好了	=	OK	all right	that's enough
+zh2ja	好了	=	よし	もういい
+zh2ja	自動	=	自動	自動的
+zh2en	例如	=	for example	for instance	such as
+zh2ja	差不多	=	ほとんど	だいたい	ほぼ
+zh2en	上去	=	go up	up
+zh2ja	上去	=	上がる	上る
+zh2en	事業	+	business	career	undertaking
+zh2ja	她們	=	彼女たち	彼女ら
+zh2en	特色	+	characteristic	feature	special
+zh2ja	奇怪	=	変	おかしい	不思議
+zh2en	為主	=	mainly	primarily
+zh2ja	為主	=	主に	中心
+zh2ja	願意	=	喜んで	したい	進んで
+zh2en	每次	=	every time	each time
+zh2ja	每次	=	毎回	いつも
+zh2en	咁多	=	so much	so many
+zh2ja	咁多	=	そんなに	こんなに
+zh2en	一家	=	family	the whole family
+zh2ja	一家	=	一家	家族
+zh2en	重大	+	major	significant	serious
+zh2ja	重大	=	重大	重要
+zh2en	感情	+	emotion	feeling	affection
+zh2ja	感情	=	感情	気持ち
+zh2en	一邊	=	while	one side	at the same time
+zh2ja	一邊	=	ながら	一方	片方
+zh2en	中學	+	secondary school	high school	middle school
+zh2ja	中學	=	中学校	高校	中学
+zh2ja	最終	=	最終	最終的	結局
+zh2ja	態度	=	態度
+zh2en	困難	+	difficulty	difficult	hardship
+zh2ja	困難	=	困難	難しい
+zh2ja	複雜	+	複雑
+zh2en	睇下	=	have a look	take a look	check
+zh2ja	睇下	=	見てみる	ちょっと見る
+zh2en	反對	+	oppose	against	object
+zh2ja	反對	=	反対
+zh2ja	牛肉	+	牛肉	ビーフ
+zh2ja	成本	=	コスト	原価	費用
+zh2ja	類似	=	類似	似ている	似た
+zh2en	一陣	+	a while	a moment	a burst
+zh2ja	一陣	=	しばらく	一陣	ひとしきり
+zh2en	選舉	+	election	elect	vote
+zh2ja	選舉	=	選挙
+zh2en	推出	+	launch	release	introduce
+zh2ja	推出	+	発売	出す	リリース
+zh2ja	記錄	=	記録
+zh2en	去年	=	last year
+zh2ja	去年	=	去年	昨年
+zh2ja	暫時	+	一時的	しばらく	とりあえず
+zh2en	未必	+	not necessarily	may not	unlikely
+zh2ja	未必	=	とは限らない
+zh2en	數量	+	quantity	amount	number
+zh2ja	數量	=	数量	量	数
+zh2en	心理	+	psychology	mental	psychological
+zh2ja	心理	=	心理	心理的
+zh2ja	反而	=	かえって	むしろ	逆に
+zh2en	當年	+	back then	in those days	that year
+zh2ja	利益	=	利益	得
+zh2en	要是	=	if	in case
+zh2ja	要是	=	もし	なら
+zh2ja	心情	+	気持ち	気分
+zh2en	模式	+	mode	pattern	model
+zh2ja	模式	=	モード	パターン	様式
+zh2en	返嚟	+	come back	return
+zh2ja	返嚟	+	帰ってくる	戻る
+zh2ja	馬上	=	すぐ	直ちに	早速
+zh2ja	正確	=	正確	正しい
+zh2en	一路	+	all the way	along the way	throughout
+zh2ja	一路	=	ずっと	道中	途中
+zh2en	宣傳	+	publicity	promote	propaganda
+zh2ja	宣傳	=	宣伝	広報
+zh2en	上網	+	go online	surf the internet	online
+zh2ja	上網	=	ネット	オンライン
+zh2ja	現代	=	現代
+zh2en	沒事	=	it's nothing	no problem	fine
+zh2ja	沒事	=	大丈夫	何でもない
+zh2en	工資	+	salary	wage	pay
+zh2ja	工資	+	給料	給与	賃金
+zh2en	不再	+	no longer	anymore	not again
+zh2ja	不再	=	もはや	二度と
+zh2en	類型	+	type	kind	category
+zh2ja	類型	=	タイプ	種類	類型
+zh2ja	因素	=	要因	要素	因子
+zh2en	人民政府	=	people's government
+zh2ja	人民政府	=	人民政府
+zh2en	部隊	+	troops	army	unit
+zh2ja	部隊	=	部隊	軍隊
+zh2ja	優勢	=	優勢	優位	強み
+zh2en	專門	+	specially	specialized	specifically
+zh2ja	專門	=	専門	特に	わざわざ
+zh2en	打算	+	plan	intend	intention
+zh2ja	打算	=	つもり	予定	計画
+zh2ja	頭髮	=	髪	髪の毛	頭髪
+zh2en	百科	=	encyclopedia
+zh2ja	百科	=	百科	百科事典
+zh2ja	越來越	=	ますます	どんどん	次第に
+zh2en	放在	=	put in	place on
+zh2ja	放在	=	に置く
+zh2ja	品牌	=	ブランド	銘柄
+zh2ja	培訓	=	研修	トレーニング	訓練
+zh2en	完善	+	improve	perfect	complete
+zh2ja	完善	=	整備	完備	完璧
+zh2ja	購買	+	購入	買う
+zh2en	以來	=	since
+zh2ja	以來	=	以来
+zh2en	人士	+	people	personage	person
+zh2ja	人士	=	人士	人々	関係者
+zh2ja	滿足	+	満足	満たす
+zh2en	很大	+	very big	large	huge
+zh2ja	很大	=	とても大きい	大きい
+zh2ja	同志	=	同志	仲間
+zh2ja	從而	=	それによって	従って
+zh2en	這一	=	this
+zh2ja	這一	=	この
+zh2en	數字	+	number	figure	digit
+zh2ja	數字	=	数字	数
+zh2ja	產業	=	産業	業界
+zh2en	開展	=	carry out	launch	develop
+zh2ja	開展	=	展開	実施	行う
+zh2ja	失敗	=	失敗
+zh2en	之外	+	besides	apart from	except
+zh2ja	之外	=	以外	ほか	外
+zh2ja	視頻	+	動画	ビデオ	映像
+zh2en	隨便	+	whatever	as you like	casually
+zh2ja	隨便	=	適当	どうでもいい	気軽に
+zh2en	禮拜	+	week	worship	Sunday
+zh2ja	禮拜	=	週	週間	礼拝
+zh2en	我也	=	me too	I also
+zh2ja	我也	=	私も
+zh2ja	相對	+	相対的	比較的
+zh2en	嗰邊	=	over there	there
+zh2ja	嗰邊	=	あそこ	向こう
+zh2en	戰略	+	strategy	strategic
+zh2en	必要	+	necessary	need	essential
+zh2en	加上	+	plus	in addition	add
+zh2ja	加上	=	さらに	加えて	それに
+zh2ja	那邊	=	あちら	そこ	向こう
+zh2en	經營	+	run	operate	management
+zh2ja	反映	+	反映	示す
+zh2en	全省	=	whole province	province-wide
+zh2ja	全省	=	全省
+zh2en	員工	+	employee	staff	worker
+zh2ja	員工	+	従業員	スタッフ	社員
+zh2ja	正是	=	まさに	正に
+zh2en	各位	=	everyone	ladies and gentlemen
+zh2ja	各位	=	皆様	皆さん	各位
+zh2ja	措施	=	措置	対策	手段
+zh2ja	往往	=	しばしば	往々にして	よく
+zh2en	一張	=	a	one	a sheet
+zh2ja	一張	=	一枚
+zh2ja	打電話	=	電話する	電話をかける
+zh2en	人工	+	artificial	salary	wages
+zh2ja	人工	=	人工	給料	人工的
+zh2en	太多	=	too much	too many
+zh2ja	太多	=	多すぎる
+zh2en	服務器	=	server
+zh2ja	服務器	=	サーバー
+zh2en	小姐	+	Miss	lady	young lady
+zh2ja	小姐	=	さん	お嬢さん	女性
+zh2en	仲有	+	also	still	in addition
+zh2ja	仲有	=	それに	まだ	さらに
+zh2en	南京	=	Nanjing	Nanking
+zh2ja	南京	=	南京
+zh2en	用於	+	be used for	use	apply
+zh2ja	用於	=	に使う	用いる	使用
+zh2en	內部	+	inside	internal	interior
+zh2ja	內部	=	内部	中
+zh2ja	一半	=	半分	半
+zh2en	一隻	=	a	one
+zh2ja	一隻	=	一匹	一つ
+zh2en	儘管	+	although	despite	even though
+zh2ja	儘管	=	にもかかわらず	けれども	遠慮なく
+zh2en	哥哥	+	elder brother	big brother	brother
+zh2ja	哥哥	=	兄	お兄さん
+zh2ja	工具	=	道具	ツール	工具
+zh2en	返工	=	go to work	work
+zh2ja	返工	=	出勤	仕事に行く
+zh2ja	翻譯	+	翻訳	訳す	通訳
+zh2en	訓練	+	training	train	drill
+zh2ja	訓練	=	訓練	トレーニング
+zh2en	女性	+	woman	female	women
+zh2ja	女性	=	女性	女
+zh2en	裝備	+	equipment	gear	equip
+zh2ja	裝備	=	装備	設備
+zh2ja	緊張	=	緊張	緊張する
+zh2en	搞笑	+	funny	hilarious	comic
+zh2en	廣東	=	Guangdong	Canton
+zh2ja	廣東	=	広東
+zh2en	巨大	+	huge	enormous	big
+zh2ja	巨大	=	巨大	大きい
+zh2en	而已	+	that's all	only	just
+zh2ja	而已	=	だけ	に過ぎない
+zh2ja	綜合	=	総合	総合的	合わせて
+zh2ja	促進	=	促進	推進
+zh2ja	女仔	=	女の子	少女
+zh2en	今次	=	this time
+zh2ja	今次	=	今回	今度
+zh2ja	免費	=	無料	ただ
+zh2ja	工人	=	労働者	作業員	工員
+zh2en	食飯	+	eat	have a meal	dine
+zh2ja	食飯	=	ご飯を食べる	食事	食べる
+zh2en	投入	+	put into	invest	devote
+zh2ja	投入	=	投入	注ぐ	つぎ込む
+zh2en	限制	+	limit	restrict	restriction
+zh2ja	限制	=	制限	限定
+zh2ja	平台	=	プラットフォーム	台	壇
+zh2en	製作	+	produce	make	production
+zh2ja	製作	=	制作	製作	作る
+zh2en	想到	=	think of	occur to	expect
+zh2ja	想到	=	思いつく	考えつく	予想
+zh2en	自治區	=	autonomous region
+zh2ja	自治區	=	自治区
+zh2ja	既然	=	以上	からには
+zh2en	這時	=	at this time	then
+zh2ja	這時	=	この時	その時
+zh2ja	全球	+	全世界	世界中	グローバル
+zh2en	交易	+	trade	deal	transaction
+zh2ja	交易	=	取引	交易	売買
+zh2ja	人才	=	人材	才能
+zh2en	連續	+	continuous	consecutive	in a row
+zh2ja	連續	=	連続	続く
+zh2en	不得	=	must not	may not	not allowed
+zh2ja	不得	=	してはならない	禁止
+zh2en	唔該	+	please	thank you	excuse me
+zh2ja	唔該	=	すみません	お願いします	ありがとう
+zh2ja	基地	=	基地
+zh2ja	升級	=	アップグレード	昇格	格上げ
+zh2ja	舒服	+	気持ちいい	快適
+zh2en	召開	+	hold	convene
+zh2ja	召開	=	開催	招集
+zh2en	商業	+	commerce	business	commercial
+zh2ja	商業	=	商業	ビジネス
+zh2ja	分佈	=	分布
+zh2en	有得	=	there is	can	available
+zh2ja	有得	=	ある	できる
+zh2en	雙方	+	both sides	both parties	bilateral
+zh2ja	雙方	=	双方	両者
+zh2en	勞動	+	labour	labor	work
+zh2ja	勞動	=	労働
+zh2en	愛情	=	love	affection	romance
+zh2ja	更多	=	もっと	より多くの	さらに
+zh2en	係唔係	=	is it	whether	isn't it
+zh2ja	係唔係	=	ですか	かどうか
+zh2en	聽說	+	heard	hear	it is said
+zh2ja	聽說	+	聞く	らしい	そうだ
+zh2ja	生意	=	商売	ビジネス	取引
+zh2en	厲害	+	awesome	impressive	severe
+zh2ja	厲害	=	すごい	ひどい	激しい
+zh2en	下次	+	next time	next
+zh2ja	下次	=	次回	今度	次
+zh2en	作出	=	make	produce	come up with
+zh2ja	作出	=	出す	行う	下す
+zh2en	阿媽	+	mum	mother	mom
+zh2ja	阿媽	+	お母さん	母	ママ
+zh2en	博客	=	blog
+zh2ja	博客	=	ブログ
+zh2ja	指導	=	指導	ガイダンス
+zh2en	漂亮	+	pretty	beautiful	good-looking
+zh2ja	漂亮	+	きれい	美しい	可愛い
+zh2ja	開放	=	開放	オープン
+zh2en	有限公司	=	limited company	Ltd.	company
+zh2ja	有限公司	=	有限会社	株式会社
+zh2ja	風險	=	リスク	危険
+zh2en	香港人	+	Hongkonger	Hong Kong people	Hongkongers
+zh2ja	香港人	=	香港人
+zh2ja	實際上	+	実際には	実際	実は
+zh2ja	唯一	=	唯一	ただ一つ
+zh2en	節目	+	programme	program	show
+zh2en	美女	+	beautiful woman	beauty
+zh2en	怎麼樣	=	how	how about	how is it
+zh2ja	怎麼樣	=	どう	どうですか	いかが
+zh2en	唔想	=	don't want	not want
+zh2ja	唔想	=	したくない	嫌だ
+zh2en	韓國	=	South Korea	Korea	Korean
+zh2en	可惜	+	what a pity	unfortunately	pity
+zh2ja	可惜	=	残念	惜しい	あいにく
+zh2ja	當地	=	現地	地元	当地
+zh2en	做嘢	=	work	do things	do
+zh2ja	做嘢	+	仕事する	働く
+zh2en	公民	+	citizen	civic	civil
+zh2ja	公民	+	公民	市民
+zh2en	針對	=	target	aim at	in response to
+zh2ja	針對	=	に対して	対象	狙う
+zh2ja	表達	=	表現	伝える	表す
+zh2en	高級	+	high-class	senior	advanced
+zh2ja	高級	=	高級	上級
+zh2en	依然	=	still	as before
+zh2ja	依然	=	依然として	相変わらず	まだ
+zh2en	一塊	=	a piece	together	one dollar
+zh2ja	一塊	=	一つ	一緒に	一個
+zh2ja	費用	=	費用	コスト	料金
+zh2en	幾天	=	a few days	how many days
+zh2ja	幾天	=	数日	何日
+zh2ja	特殊	+	特殊	特別
+zh2en	鐵路	+	railway	railroad	rail
+zh2ja	教師	+	教師	先生	教員
+zh2en	兒童	+	children	child	kid
+zh2ja	兒童	+	子供	児童
+zh2en	維護	+	maintain	safeguard	maintenance
+zh2ja	維護	=	維持	擁護	保守
+zh2en	良好	+	good	favourable	fine
+zh2ja	良好	=	良好	良い
+zh2en	本人	+	oneself	in person	myself
+zh2ja	本人	=	本人	自分	私
+zh2ja	計算機	=	計算機	電卓	コンピューター
+zh2ja	畢竟	+	やはり	結局	何しろ
+zh2en	幫我	=	help me
+zh2ja	幫我	=	手伝って	助けて
+zh2en	只係	+	just	only	merely
+zh2ja	只係	=	ただ	だけ	単に
+zh2en	指出	+	point out	indicate
+zh2ja	指出	=	指摘	示す
+zh2ja	權利	=	権利
+zh2en	細個	=	when young	as a child	small
+zh2ja	細個	=	子供の頃	小さい頃	小さい
+zh2en	北方	+	north	northern
+zh2ja	北方	=	北方	北	北部
+zh2en	人大	=	National People's Congress
+zh2ja	人大	=	全人代
+zh2en	一片	+	a piece	a slice	a stretch
+zh2ja	一片	=	一枚	一切れ	一面
+zh2ja	感受	=	感じ	感覚	受け止め
+zh2ja	如今	+	今	現在	今日
+zh2ja	競爭	=	競争	競う
+zh2ja	創造	=	創造	作り出す
+zh2en	發揮	=	bring into play	display	exert
+zh2ja	將來	=	将来	未来
+zh2en	印度	=	India	Indian
+zh2ja	多次	=	何度も	度々	再三
+zh2en	大部分	+	most	majority	largely
+zh2ja	大部分	=	大部分	ほとんど
+zh2ja	體系	=	体系	システム
+zh2en	輸入	+	input	import	enter
+zh2ja	輸入	+	入力	輸入	インポート
+zh2en	一份	+	a copy	a portion	a share
+zh2ja	一份	=	一部	一つ	一人前
+zh2ja	否則	=	さもないと	でなければ	そうしないと
+zh2en	還在	=	still	still there
+zh2ja	還在	=	まだ	まだいる
+zh2en	總之	+	in short	anyway	in a word
+zh2ja	總之	+	とにかく	要するに
+zh2en	不夠	+	not enough	insufficient	inadequate
+zh2ja	不夠	+	足りない	不足
+zh2ja	推廣	=	普及	推進	宣伝
+zh2en	對象	+	target	object	partner
+zh2ja	對象	=	対象	相手	ターゲット
+zh2ja	及時	=	タイムリー	すぐに	時宜を得た
+zh2en	並不	=	not	not at all
+zh2ja	並不	=	全く	決して
+zh2ja	辦公室	+	オフィス	事務所
+zh2en	高興	+	happy	glad	pleased
+zh2ja	嗰陣	+	その時	当時
+zh2ja	民主	+	民主	民主主義
+zh2ja	移動	=	移動	動く
+zh2en	網友	=	netizen	online friend
+zh2ja	網友	=	ネット友達	ネットユーザー
+zh2en	很快	+	soon	quickly	very fast
+zh2ja	很快	=	すぐ	まもなく	速い
+zh2ja	溝通	=	コミュニケーション	意思疎通
+zh2en	比例	+	proportion	ratio	scale
+zh2ja	比例	=	比例	比率	割合
+zh2en	確認	+	confirm	confirmation	identify
+zh2en	幹嘛	=	what are you doing	why
+zh2ja	幹嘛	=	なんで	何をする
+zh2ja	手段	=	手段	方法
+zh2ja	關心	=	関心	気遣い	気にかける
+zh2en	先後	=	successively	one after another	order
+zh2ja	先後	=	前後	順番	相次いで
+zh2en	係噉	+	keep on	continuously	endlessly
+zh2ja	係噉	=	ずっと	ひたすら	絶えず
+zh2en	幹部	=	cadre	executive	official
+zh2ja	幹部	=	幹部
+zh2en	或許	+	perhaps	maybe	possibly
+zh2ja	或許	=	もしかしたら	たぶん	あるいは
+zh2en	訪問	+	visit	interview
+zh2ja	訪問	=	訪問	訪れる	インタビュー
+zh2en	公開	+	public	open	publicly
+zh2ja	公開	=	公開	公	オープン
+zh2en	做到	+	achieve	accomplish	manage
+zh2ja	做到	=	やり遂げる	達成	実現
+zh2en	運行	+	run	operate	running
+zh2ja	運行	=	運行	運転	動く
+zh2en	統計	+	statistics	statistical
+zh2en	至於	=	as for	as to	regarding
+zh2ja	至於	=	については	に関しては
+zh2en	廣泛	+	wide	extensive	broad
+zh2ja	廣泛	=	広範	幅広い	広い
+zh2en	軍隊	+	army	military	troops
+zh2ja	軍隊	=	軍隊	軍
+zh2en	應當	+	should	ought to
+zh2ja	應當	=	べき	はず
+zh2en	最新	+	latest	newest	recent
+zh2ja	最新	=	最新
+zh2ja	創作	=	創作	作品
+zh2en	樓主	=	original poster	OP
+zh2ja	樓主	=	スレ主	投稿者
+zh2en	姐姐	+	elder sister	big sister	sister
+zh2ja	姐姐	=	姉	お姉さん
+zh2en	爸爸	+	dad	father	daddy
+zh2ja	爸爸	=	お父さん	父	パパ
+zh2en	還沒	+	not yet	yet
+zh2ja	還沒	=	まだ	未だ
+zh2en	人數	=	number of people
+zh2ja	人數	=	人数
+zh2en	講嘢	+	talk	speak
+zh2ja	講嘢	=	話す	しゃべる
+zh2ja	規劃	=	計画	企画	プラン
+zh2ja	充分	=	十分	充分
+zh2en	強調	+	emphasize	emphasise	stress
+zh2en	返來	=	come back	return
+zh2ja	返來	=	帰ってくる	戻る
+zh2en	這位	=	this person
+zh2ja	這位	=	こちらの方	この方
+zh2en	一場	=	a	one	a match
+zh2ja	一場	=	一回	一場
+zh2en	很好	+	very good	great	fine
+zh2ja	很好	=	とても良い	いい	大丈夫
+zh2en	一會	+	a moment	a while
+zh2ja	一會	=	しばらく	ちょっと	少し
+zh2en	接觸	+	contact	touch	exposure
+zh2ja	接觸	+	接触	触れる
+zh2ja	立即	=	すぐに	直ちに	即座に
+zh2en	進來	+	come in	enter
+zh2ja	真實	=	真実	本当	本物
+zh2en	那是	=	that is
+zh2ja	那是	=	それは	あれは
+zh2en	翻版	+	pirated copy	replica	copy
+zh2ja	翻版	=	海賊版	コピー	複製
+zh2en	想法	+	idea	thought	notion
+zh2ja	想法	=	考え	アイデア	発想
+zh2ja	咖啡	=	コーヒー	珈琲
+zh2ja	地球	=	地球
+zh2ja	這邊	=	こちら	ここ	こっち
+zh2ja	道路	=	道路	道
+zh2ja	進步	=	進歩	向上
+zh2en	符合	+	conform to	meet	match
+zh2ja	符合	=	合う	適合	一致
+zh2ja	消費	=	消費
+zh2ja	星期	+	週	曜日	週間
+zh2en	上市	+	go public	be listed	launch
+zh2ja	上市	=	上場	発売
+zh2en	某些	+	certain	some
+zh2ja	某些	=	ある	一部の	いくつかの
+zh2en	天天	=	every day	daily
+zh2ja	天天	=	毎日	日々
+zh2en	一段	+	a period	a section	a passage
+zh2ja	一段	=	一段	一時期	一節
+zh2ja	概念	=	概念	コンセプト
+zh2ja	多數	+	多数	大多数
+zh2en	襄陽	=	Xiangyang
+zh2ja	襄陽	=	襄陽
+zh2en	保障	+	guarantee	security	safeguard
+zh2ja	保障	=	保障	保証
+zh2ja	配合	=	協力	合わせる	連携
+zh2en	大會	+	conference	convention	congress
+zh2ja	大會	=	大会	総会
+zh2en	唔明	=	don't understand
+zh2ja	唔明	=	分からない
+zh2ja	適應	=	適応	慣れる
+zh2ja	角度	=	角度	視点
+zh2en	之類	+	and so on	etc.	such as
+zh2ja	之類	=	など	のような
+zh2en	掌握	+	master	grasp	have a good command
+zh2ja	掌握	=	把握	掌握	マスター
+zh2en	坐在	=	sitting at	sit on
+zh2ja	坐在	=	に座る
+zh2ja	吸引	+	引き付ける	魅了
+zh2en	臉上	=	on the face
+zh2ja	臉上	=	顔に
+zh2en	從事	+	be engaged in	work in	pursue
+zh2ja	從事	=	従事	携わる
+zh2en	規範	+	norm	standard	regulate
+zh2ja	規範	=	規範	基準	規則
+zh2en	原本	+	originally	original
+zh2ja	原本	=	元々	本来	もともと
+zh2ja	配置	=	構成	設定	配置
+zh2en	此時	+	at this time	now	at this moment
+zh2ja	此時	=	この時	今
+zh2en	處於	+	be in	be located	stand
+zh2ja	處於	=	にある	置かれている
+zh2ja	命令	=	命令	指示
+zh2en	展開	+	launch	carry out	unfold
+zh2ja	展開	=	展開	繰り広げる	開始
+zh2en	萬元	=	ten thousand yuan
+zh2ja	萬元	=	万元
+zh2ja	大型	=	大型	大規模
+zh2ja	製造	=	製造	作る
+zh2ja	相應	=	相応	対応する	それに応じた
+zh2ja	新的	=	新しい	新たな
+zh2en	作戰	+	fight	combat	battle
+zh2ja	作戰	+	作戦	戦い	戦闘
+zh2ja	各個	=	各	それぞれ
+zh2ja	熟悉	=	詳しい	よく知っている	慣れ親しむ
+zh2ja	回覆	+	返信	返事	回答
+zh2ja	整體	=	全体	全体的
+zh2en	定係	=	or	or else
+zh2ja	定係	=	それとも	または
+zh2en	持續	+	continue	last	sustain
+zh2ja	持續	+	続く	持続	続ける
+zh2en	多年	=	many years	for years
+zh2ja	多年	=	長年	多年	何年も
+zh2en	主動	+	on one's own initiative	active	proactive
+zh2ja	主動	=	自発的	主体的	積極的
+zh2ja	變得	=	なる	変わる
+zh2en	然之後	+	and then	then	after that
+zh2ja	然之後	+	それから	そして
+zh2ja	好玩	=	楽しい	面白い
+zh2ja	勝利	=	勝利
+zh2ja	統治	=	統治	支配
+zh2en	卻是	+	but	however	yet
+zh2en	兩種	=	two kinds	two types
+zh2ja	兩種	=	二種類
+zh2ja	公佈	=	公表	発表
+zh2en	美麗	+	beautiful	pretty	beauty
+zh2ja	美麗	=	美しい	きれい
+zh2en	鬱悶	+	frustrated	depressed	gloomy
+zh2ja	鬱悶	=	憂鬱	気がめいる	もやもや
+zh2en	核心	+	core	key	heart
+zh2ja	核心	=	核心	中核
+zh2en	有錢	+	rich	wealthy	affluent
+zh2ja	有錢	=	金持ち	裕福
+zh2en	物質	+	material	substance	matter
+zh2ja	物質	=	物質	物
+zh2en	顏色	+	colour	color
+zh2en	更是	=	even more	all the more
+zh2ja	更是	=	さらに	なおさら
+zh2en	發出	+	send out	issue	emit
+zh2ja	官員	=	官僚	役人	当局者
+zh2en	培養	+	cultivate	train	foster
+zh2ja	培養	+	育てる	養成	培養
+zh2en	姑娘	+	girl	young lady	miss
+zh2ja	姑娘	=	娘	お嬢さん	女の子
+zh2en	重視	+	value	attach importance to	emphasize
+zh2ja	重視	=	重視	重んじる
+zh2ja	名稱	=	名称	名前
+zh2ja	入面	=	中	内側
+zh2en	好睇	+	good-looking	pretty	nice to watch
+zh2ja	好睇	=	きれい	かっこいい	面白い
+zh2ja	協議	=	協議	合意	協定
+zh2ja	國外	=	国外	海外
+zh2ja	食品	=	食品	食べ物
+zh2ja	普遍	=	普遍的	一般的	広く
+zh2en	公路	+	highway	road
+zh2ja	公路	=	道路	幹線道路	公道
+zh2ja	合理	=	合理的	妥当
+zh2ja	代碼	+	コード	ソースコード
+zh2ja	天下	+	天下	世界
+zh2en	門口	+	entrance	doorway	door
+zh2ja	門口	=	玄関	入口	戸口
+zh2en	做好	=	do well	get done	finish
+zh2ja	做好	=	ちゃんとやる	仕上げる	完成させる
+zh2ja	青年	+	青年	若者
+zh2en	去到	=	arrive at	go to	reach
+zh2ja	去到	=	着く	行く
+zh2ja	別的	=	他の	別の
+zh2ja	經典	=	古典	名作	クラシック
+zh2en	各地	+	everywhere	all over	various places
+zh2ja	各地	=	各地	あちこち
+zh2ja	分享	+	シェア	共有	分かち合う
+zh2en	痛苦	+	pain	suffering	agony
+zh2ja	痛苦	+	苦痛	苦しみ	辛い
+zh2en	味道	+	taste	flavour	smell
+zh2ja	味道	=	味	風味
+zh2ja	規則	=	規則	ルール
+zh2en	唔得	=	can't	no way	not OK
+zh2ja	唔得	=	だめ	無理	できない
+zh2en	大哥	=	big brother	elder brother	boss
+zh2ja	大哥	=	兄貴	お兄さん	兄
+zh2ja	太陽	=	太陽	日
+zh2ja	創新	=	イノベーション	革新	刷新
+zh2en	那就	=	then	in that case
+zh2ja	那就	=	それなら	じゃあ
+zh2en	是啊	=	yes	right	indeed
+zh2ja	是啊	=	そうだね	そうですね
+zh2ja	拒絕	=	拒否	断る	拒絶
+zh2en	一件	=	a piece	one	an item
+zh2ja	一件	=	一つ	一件	一着
+zh2en	感謝	+	thank	gratitude	appreciation
+zh2ja	優秀	=	優秀	優れた
+zh2en	高速	=	high-speed	highway	expressway
+zh2ja	高速	=	高速	高速道路
+zh2en	大佬	+	big brother	boss	elder brother
+zh2ja	大佬	=	兄貴	ボス	兄
+zh2ja	古代	=	古代	昔
+zh2en	充滿	+	be full of	fill	abound
+zh2ja	充滿	=	満ちる	いっぱい	溢れる
+zh2en	畀我	=	give me	let me
+zh2ja	畀我	=	ください
+zh2en	再說	+	besides	moreover	later
+zh2ja	再說	=	それに	しかも	後で話す
+zh2en	美元	=	US dollar	dollar	USD
+zh2ja	美元	+	米ドル	ドル
+zh2en	得閒	+	free	available	have time
+zh2ja	得閒	=	暇	空いている	時間がある
+zh2en	來了	=	here comes	coming	came
+zh2ja	來了	=	来た
+zh2ja	的確	=	確かに	本当に
+zh2ja	下降	=	下降	低下	下がる
+zh2ja	性格	=	性格	人柄
+zh2en	想起	+	recall	remember	think of
+zh2ja	想起	=	思い出す	思い起こす
+zh2ja	體現	=	体現	具現
+zh2en	那天	=	that day
+zh2ja	那天	=	その日	あの日
+zh2en	看了	=	saw	watched	read
+zh2ja	看了	=	見た
+zh2ja	發達	=	発達	発展	先進
+zh2ja	適當	=	適切	ふさわしい	適当
+zh2ja	年齡	=	年齢	年
+zh2en	果然	+	sure enough	as expected	indeed
+zh2ja	果然	=	やはり	案の定	さすが
+zh2ja	距離	=	距離
+zh2ja	聊天	=	おしゃべり	雑談	チャット
+zh2ja	追求	=	追求	追い求める
+zh2ja	連接	=	接続	つなぐ	連結
+zh2ja	不然	=	さもないと	でなければ	そうでなければ
+zh2ja	女孩	=	女の子	少女
+zh2ja	實踐	=	実践	実行
+zh2en	可憐	+	pitiful	poor	pathetic
+zh2ja	可憐	=	かわいそう	哀れ	気の毒
+zh2ja	多啲	=	もっと	もう少し	多めに
+zh2en	高度	+	height	altitude	high degree
+zh2ja	高度	+	高さ	高度
+zh2en	直程	=	simply	totally	practically
+zh2ja	直程	=	まさに	全く
+zh2en	地下	+	underground	ground floor	basement
+zh2ja	地下	=	地下	1階
+zh2en	毛澤東	=	Mao Zedong	Mao Tse-tung
+zh2en	主題	+	theme	topic	subject
+zh2ja	主題	=	テーマ	主題
+zh2ja	得意	=	かわいい	面白い
+zh2ja	文明	+	文明	文化
+zh2ja	食物	=	食べ物	食物	食料
+zh2en	多種	+	many kinds	various	multiple
+zh2ja	多種	=	多種	様々	いろいろな
+zh2ja	閱讀	+	読む	読書	閲覧
+zh2en	全市	=	whole city	citywide
+zh2ja	全市	=	全市	市全体
+zh2en	實力	=	strength	capability	ability
+zh2ja	實力	=	実力
+zh2en	試試	=	try	have a try
+zh2ja	試試	=	試してみる	やってみる
+zh2ja	快速	+	速い	高速	素早い
+zh2ja	瞭解	=	理解	分かる
+zh2en	輸入法	=	input method
+zh2ja	輸入法	=	入力方式	入力システム
+zh2ja	上午	=	午前	朝
+zh2en	你是	=	you are
+zh2ja	你是	=	あなたは
+zh2ja	一致	=	一致	同じ
+zh2en	國民黨	=	Kuomintang	KMT
+zh2ja	國民黨	=	国民党
+zh2ja	甚麼	=	何	なに
+zh2ja	風格	=	スタイル	風格	作風
+zh2en	數學	+	mathematics	maths	math
+zh2en	帖子	+	post	thread
+zh2ja	帖子	=	投稿	スレッド	書き込み
+zh2ja	亞洲	=	アジア
+zh2en	還好	+	not bad	fortunately	okay
+zh2ja	還好	=	まあまあ	幸い	よかった
+zh2en	皇上	=	Your Majesty	the emperor
+zh2ja	皇上	=	陛下	皇帝
+zh2en	到時	+	by then	then	at that time
+zh2ja	到時	=	その時	その際
+zh2en	放假	+	have a holiday	be on holiday	day off
+zh2ja	放假	=	休み	休暇	休日
+zh2ja	評論	+	評論	コメント	論評
+zh2ja	她的	=	彼女の
+zh2ja	廣大	+	広大	広い
+zh2en	情緒	+	emotion	mood	feelings
+zh2ja	情緒	=	感情	気分	情緒
+zh2ja	涉及	=	関わる	及ぶ	関係する
+zh2en	老人	+	elderly	old people	old man
+zh2ja	老人	=	老人	お年寄り	高齢者
+zh2ja	構成	=	構成	成る
+zh2ja	危險	=	危険	危ない
+zh2en	推動	+	promote	push	drive
+zh2ja	推動	=	推進	促す	押し進める
+zh2en	杭州	=	Hangzhou
+zh2ja	杭州	=	杭州
+zh2ja	尊重	=	尊重	尊敬
+zh2ja	突出	=	突出	目立つ	際立つ
+zh2ja	理想	=	理想	理想的
+zh2en	西方	+	the West	western	west
+zh2ja	西方	=	西洋	西方	西
+zh2en	深入	+	in-depth	deep	thorough
+zh2ja	深入	=	深く	踏み込んだ	掘り下げた
+zh2en	法規	+	regulations	laws	statute
+zh2ja	法規	=	法規	法令
+zh2ja	背景	=	背景	バックグラウンド
+zh2ja	提醒	=	注意	思い出させる	リマインド
+zh2en	自身	+	oneself	self	one's own
+zh2en	荊州	=	Jingzhou
+zh2ja	荊州	=	荊州
+zh2en	在於	=	lie in	depend on	consist in
+zh2ja	在於	=	にある	による
+zh2en	眾人	+	everyone	everybody	the crowd
+zh2ja	眾人	=	みんな	人々	皆
+zh2en	較大	=	larger	relatively large
+zh2ja	較大	=	比較的大きい	大きめ
+zh2en	考生	+	examinee	candidate	test taker
+zh2ja	考生	=	受験生	受験者
+zh2en	很少	+	rarely	few	very little
+zh2ja	很少	=	めったに	ほとんど	少ない
+zh2en	上來	=	come up
+zh2ja	上來	=	上がってくる	上がる
+zh2en	互相	+	each other	mutually	mutual
+zh2ja	互相	+	互いに	相互
+zh2en	旁邊	+	next to	beside	side
+zh2ja	旁邊	=	隣	そば	横
+zh2en	妹妹	+	younger sister	little sister	sister
+zh2ja	妹妹	=	妹
+zh2ja	懷疑	=	疑う	疑い	疑問
+zh2en	幾年	=	a few years	how many years
+zh2ja	幾年	=	数年	何年
+zh2ja	出版	=	出版	発行
+zh2en	體育	+	sports	physical education	PE
+zh2ja	體育	+	体育	スポーツ
+zh2ja	動作	=	動作	動き
+zh2en	推進	+	promote	push forward	advance
+zh2ja	推進	+	推進	進める	促進
+zh2ja	蘋果	=	りんご	リンゴ	林檎
+zh2ja	鬥爭	=	闘争	戦い
+zh2ja	上述	=	上述	前述	上記
+zh2en	身份	+	identity	status
+zh2ja	身份	=	身分	アイデンティティ
+zh2ja	家長	+	保護者	親
+zh2en	患者	+	patient	sufferer
+zh2en	發言人	+	spokesperson	spokesman
+zh2ja	發言人	=	報道官	スポークスマン
+zh2ja	徹底	=	徹底的	完全に	徹底
+zh2ja	參考	=	参考	参照
+zh2en	尋找	+	look for	seek	search
+zh2ja	尋找	=	探す	捜す	探し求める
+zh2ja	承認	=	認める	承認
+zh2en	唔通	=	could it be that	don't tell me
+zh2ja	唔通	=	まさか	もしかして
+zh2en	沒什麼	=	nothing	it's nothing	never mind
+zh2ja	沒什麼	=	何でもない	大丈夫
+zh2ja	號碼	=	番号	ナンバー
+zh2en	分為	+	be divided into	divide	split
+zh2ja	分為	=	分ける	分かれる
+zh2en	查詢	+	enquiry	inquire	query
+zh2ja	查詢	=	問い合わせ	照会	検索
+zh2ja	語音	=	音声	ボイス
+zh2en	提升	+	improve	enhance	boost
+zh2ja	提升	=	向上	高める	アップ
+zh2ja	此外	=	また	さらに	その他
+zh2ja	教學	=	教育	授業	指導
+zh2ja	貢獻	=	貢献
+zh2ja	投訴	=	苦情	クレーム	不満を言う
+zh2en	短信	+	text message	SMS	message
+zh2ja	短信	+	ショートメッセージ	メール	メッセージ
+zh2ja	道理	=	道理	理屈
+zh2en	去了	=	went
+zh2ja	去了	=	行った
+zh2en	一名	=	one	a
+zh2ja	一名	=	一名	一人
+zh2en	表明	+	show	indicate	make clear
+zh2en	一面	=	one side	one face	while
+zh2ja	一面	=	一面	一方
+zh2ja	入邊	=	中	内側
+zh2en	授權	+	authorize	authorise	license
+zh2ja	授權	=	許可	授権	認可
+zh2ja	有限	=	有限	限られた
+zh2en	只好	=	have to	can only	have no choice but
+zh2ja	只好	=	仕方なく	しかない
+zh2en	成都	=	Chengdu
+zh2ja	成都	=	成都
+zh2ja	立刻	=	すぐに	直ちに	即座に
+zh2en	有所	=	somewhat	to some extent
+zh2ja	有所	=	ある程度	多少
+zh2en	隨時	=	at any time	anytime	whenever
+zh2ja	隨時	=	いつでも	随時
+zh2en	網頁	+	web page	webpage	website
+zh2ja	紅色	=	赤	赤色	レッド
+zh2en	等於	+	equal to	equal	amount to
+zh2ja	等於	=	等しい	イコール	同じ
+zh2en	為咗	+	in order to	for
+zh2ja	為咗	=	ために	ため
+zh2en	入去	=	go in	go inside	into
+zh2ja	入去	=	入る	入っていく
+zh2en	委員	+	committee member	commissioner	member
+zh2ja	委員	=	委員
+zh2en	俄羅斯	=	Russia	Russian
+zh2en	天津	=	Tianjin
+zh2ja	天津	=	天津
+zh2ja	答案	=	答え	解答
+zh2en	不在	+	not in	absent	away
+zh2ja	嗰時	=	その時	当時
+zh2en	合適	+	suitable	appropriate	fitting
+zh2ja	合適	=	適切	ちょうどいい	ふさわしい
+zh2ja	表面	=	表面	うわべ
+zh2ja	損失	=	損失	損害
+zh2en	可愛	+	cute	lovely	adorable
+zh2ja	可愛	+	かわいい	可愛い
+zh2en	幫忙	+	help	do a favour	favour
+zh2ja	幫忙	=	手伝う	助ける	手伝い
+zh2ja	年紀	+	年齢	年
+zh2ja	隔離	=	隔離
+zh2en	股市	=	stock market
+zh2ja	股市	=	株式市場	株価
+zh2ja	常常	=	よく	しばしば	いつも
+zh2ja	利潤	=	利益	利潤
+zh2ja	鏈接	=	リンク
+zh2en	三年	=	three years
+zh2ja	三年	=	三年
+zh2ja	儘量	+	できるだけ	なるべく
+zh2ja	接近	=	接近	近づく	近い
+zh2en	品種	+	variety	breed	species
+zh2ja	品種	=	品種	種類
+zh2ja	打擊	=	打撃	攻撃	取り締まり
+zh2ja	缺乏	+	不足	欠如	欠乏
+zh2en	您的	=	your
+zh2ja	您的	=	あなたの
+zh2en	做出	+	make	produce	perform
+zh2ja	做出	=	出す	行う	作る
+zh2en	早已	+	already	long ago
+zh2ja	早已	+	とっくに	既に
+zh2en	顯得	+	seem	appear	look
+zh2en	傷害	+	hurt	harm	injury
+zh2ja	傷害	=	傷つける	傷害	害
+zh2ja	貨幣	=	通貨	貨幣
+zh2ja	仲係	+	まだ	依然として	未だに
+zh2ja	最多	=	最多	一番多い
+zh2ja	路線	=	路線	ルート	コース
+zh2ja	足夠	=	十分	足りる
+zh2en	你唔好	=	don't
+zh2ja	你唔好	=	しないで
+zh2ja	啲人	+	人たち	人々
+zh2en	重慶	=	Chongqing
+zh2ja	重慶	=	重慶
+zh2ja	大道	=	大通り	大道
+zh2en	使得	=	make	cause	so that
+zh2ja	使得	=	させる	ようにする
+zh2en	股份	+	shares	stake	equity
+zh2ja	股份	+	株式	株	持ち分
+zh2en	留意	+	pay attention	notice	keep an eye on
+zh2ja	留意	+	注意	留意
+zh2en	詞條	=	entry	dictionary entry
+zh2ja	詞條	=	項目	見出し語
+zh2en	總理	+	Premier	Prime Minister	premier
+zh2en	補充	+	add	supplement	complement
+zh2ja	補充	+	補足	補う	補充
+zh2ja	偉大	=	偉大	素晴らしい
+zh2en	功課	+	homework	assignment	lesson
+zh2ja	功課	=	宿題	課題
+zh2en	機械	+	machine	machinery	mechanical
+zh2en	手中	=	in hand	in one's hands
+zh2ja	手中	=	手の中	手中
+zh2en	承擔	+	bear	take on	undertake
+zh2ja	承擔	=	負担	引き受ける	担う
+zh2ja	第三	=	第三	三番目
+zh2en	相比	+	compared with	compare	comparison
+zh2ja	相比	+	比べる	比較
+zh2ja	乾淨	+	きれい	清潔
+zh2en	接著	+	then	next	following
+zh2ja	接著	=	続いて	次に	それから
+zh2en	爭取	+	strive for	fight for	try to win
+zh2ja	爭取	=	勝ち取る	目指す	努める
+zh2en	指揮	+	command	conduct	conductor
+zh2ja	指揮	=	指揮	指図
+zh2ja	機制	=	仕組み	メカニズム	制度
+zh2en	臨時	+	temporary	provisional	interim
+zh2ja	臨時	+	臨時	一時的
+zh2ja	全國人民代表大會	=	全国人民代表大会
+zh2ja	只不過	=	ただ	に過ぎない	単に
+zh2en	區別	+	difference	distinction	distinguish
+zh2ja	區別	=	区別	違い
+zh2en	開會	+	have a meeting	meeting	hold a meeting
+zh2ja	開會	=	会議	会議をする	集まる
+zh2ja	想要	=	欲しい	したい	望む
+zh2en	城邦	=	city-state
+zh2ja	城邦	=	都市国家
+zh2en	之下	+	under	beneath	below
+zh2ja	之下	=	下	の下で	もと
+zh2ja	白色	+	白	白色	白い
+zh2en	輕鬆	+	relaxed	easy	light
+zh2ja	輕鬆	=	気楽	楽	リラックス
+zh2en	一把	+	a	one	a handful
+zh2en	分配	+	allocate	distribute	assign
+zh2ja	分配	=	分配	割り当て	配分
+zh2en	好耐	=	a long time	for a long time
+zh2ja	好耐	=	長い間	久しぶり
+zh2en	成了	=	became
+zh2ja	成了	=	になった
+zh2en	啟動	+	start	launch	activate
+zh2ja	啟動	=	起動	始動	開始
+zh2en	擔任	+	serve as	hold the post of	assume
+zh2ja	擔任	=	務める	担当	就任
+zh2en	點知	+	who knew	unexpectedly	how would I know
+zh2ja	點知	=	意外にも	まさか	なんと
+zh2en	不乖	=	naughty	disobedient
+zh2ja	不乖	=	言うことを聞かない	いたずら
+zh2en	算了	=	forget it	never mind	let it go
+zh2ja	算了	=	もういい	やめよう	まあいい
+zh2ja	眾多	+	多くの	多数の	多い
+zh2en	唔見	=	lost	missing	gone
+zh2ja	唔見	=	なくなる	見当たらない
+zh2ja	除非	=	でない限り	以外は
+zh2en	即可	+	will do	is enough	simply
+zh2ja	即可	=	だけでよい	ればよい
+zh2ja	允許	+	許可	許す	認める
+zh2en	四個	=	four
+zh2ja	四個	=	四つ	四個
+zh2en	唔夠	+	not enough	insufficient
+zh2ja	唔夠	+	足りない	不足
+zh2en	面臨	=	face	be faced with	confront
+zh2ja	面臨	=	直面	面する	迎える
+zh2en	域名	+	domain name	domain
+zh2ja	域名	=	ドメイン名	ドメイン
+zh2en	演出	+	performance	show	perform
+zh2ja	演出	=	公演	上演	出演
+zh2ja	鼓勵	=	励ます	奨励	激励
+zh2en	逐步	+	step by step	gradually	progressively
+zh2ja	逐步	=	徐々に	段階的に	一歩ずつ
+zh2ja	流行	=	流行	人気	はやり
+zh2en	發覺	+	realize	discover	find
+zh2ja	發覺	=	気付く	発見
+zh2en	日日	+	every day	daily
+zh2ja	就業	+	就業	就職	雇用
+zh2en	山東	=	Shandong
+zh2ja	山東	=	山東
+zh2ja	本地	=	地元	現地	ローカル
+zh2en	搞到	+	make	cause	get
+zh2ja	搞到	=	させる	引き起こす	手に入れる
+zh2ja	邀請	+	招待	招く	誘う
+zh2en	寶貝	+	darling	baby	treasure
+zh2ja	寶貝	=	宝物	ダーリン	赤ちゃん
+zh2ja	互聯網	+	インターネット	ネット
+zh2ja	大學生	=	大学生	学生
+zh2en	代理	+	agent	proxy	acting
+zh2en	多個	+	several	multiple	many
+zh2ja	多個	=	複数	いくつもの	多数の
+zh2en	韋小寶	=	Wei Xiaobao
+zh2ja	韋小寶	=	韋小宝
+zh2en	師父	=	master	teacher	sifu
+zh2ja	師父	=	師匠	師
+zh2en	好處	+	benefit	advantage	good
+zh2ja	好處	=	利点	メリット	長所
+zh2ja	確保	=	確実にする	保証	確保
+zh2ja	禮物	=	プレゼント	贈り物	ギフト
+zh2en	登錄	+	log in	register	sign in
+zh2ja	登錄	+	ログイン	登録
+zh2ja	想像	=	想像	思い描く
+zh2en	出發	+	set off	depart	leave
+zh2ja	出發	=	出発	出かける
+zh2ja	上升	+	上昇	上がる
+zh2ja	總結	=	まとめ	総括	要約
+zh2en	眼前	+	before one's eyes	in front of	at present
+zh2ja	眼前	=	目の前	眼前	目先
+zh2en	講真	+	honestly	to be honest	in fact
+zh2ja	講真	=	正直	本当に	実は
+zh2en	快啲	+	hurry up	quickly	faster
+zh2ja	快啲	=	早く	急いで
+zh2en	睇到	+	see	saw	notice
+zh2en	一套	+	a set	set	a suit
+zh2ja	一套	=	一式	セット	一揃い
+zh2ja	來源	=	出所	源	ソース
+zh2en	後尾	+	later	in the end	at the back
+zh2ja	後尾	=	後で	結局	後ろ
+zh2en	增強	+	strengthen	enhance	boost
+zh2en	保存	+	save	preserve	keep
+zh2ja	妻子	=	妻	妻子	奥さん
+zh2ja	添加	=	追加	加える	添加
+zh2en	女生	+	girl	female student
+zh2ja	女生	+	女の子	女子	女子学生
+zh2ja	房間	=	部屋	室
+zh2en	下班	=	get off work	finish work
+zh2ja	下班	=	退勤	仕事が終わる
+zh2ja	強大	+	強大	強い
+zh2en	規律	+	regularity	law	pattern
+zh2ja	規律	=	法則	規則性	パターン
+zh2en	財政	+	finance	fiscal	financial
+zh2ja	財政	=	財政
+zh2en	進攻	+	attack	offensive	offense
+zh2ja	嘗試	=	試み	試す	チャレンジ
+zh2ja	話題	=	話題	トピック
+zh2en	此次	=	this time
+zh2ja	此次	=	今回
+zh2ja	大約	+	約	だいたい	およそ
+zh2ja	總統	+	大統領	総統
+zh2en	負責人	+	person in charge	head	leader
+zh2ja	負責人	=	責任者	担当者
+zh2en	滿意	+	satisfied	content	pleased
+zh2ja	滿意	=	満足
+zh2ja	戰士	=	戦士	兵士
+zh2en	顯然	+	obviously	evidently	clearly
+zh2ja	顯然	=	明らかに	明らか
+zh2en	具備	+	have	possess	meet
+zh2ja	具備	=	備える	具備	持つ
+zh2ja	夢想	=	夢	夢想
+zh2en	似的	=	as if	like
+zh2ja	似的	=	ようだ	みたい
+zh2en	給予	+	give	grant	provide
+zh2ja	給予	=	与える	授ける
+zh2en	回頭	+	look back	turn around	later
+zh2en	一生	+	lifetime	all one's life	whole life
+zh2en	兩位	=	two	both
+zh2ja	兩位	=	お二人	二人
+zh2ja	三十	=	三十
+zh2en	當前	+	current	at present	now
+zh2ja	當前	=	当面	現在	目下
+zh2en	兩年	=	two years
+zh2ja	兩年	=	二年
+zh2ja	秘密	=	秘密	内緒
+zh2en	高中	+	high school	senior high school
+zh2ja	黑色	+	黒	黒色	黒い
+zh2en	走去	=	go to	run to
+zh2ja	走去	=	行く	出かける
+zh2ja	同一	+	同一	同じ
+zh2ja	地面	=	地面	地上	床
+zh2en	辦理	+	handle	process	deal with
+zh2ja	辦理	+	手続き	処理	扱う
+zh2en	據說	+	it is said	reportedly	supposedly
+zh2ja	據說	=	だそうだ	らしい	噂では
+zh2en	完美	+	perfect	ideal	perfection
+zh2ja	完美	=	完璧	完全
+zh2en	問問	=	ask
+zh2ja	問問	=	聞いてみる	尋ねる
+zh2en	每日	+	every day	daily
+zh2ja	貸款	=	ローン	融資	貸付
+zh2en	刺激	+	exciting	stimulate	stimulation
+zh2ja	刺激	+	刺激的	刺激
+zh2ja	會員	=	会員	メンバー
+zh2ja	維持	=	維持	保つ
+zh2ja	頁面	=	ページ
+zh2en	上邊	+	above	on top	upstairs
+zh2en	保留	+	keep	reserve	retain
+zh2ja	保留	=	保留	残す	保持
+zh2en	轉移	+	transfer	shift	move
+zh2ja	轉移	=	移転	移す	転移
+zh2en	二人	=	two people	both
+zh2ja	二人	=	二人
+zh2ja	戰鬥	+	戦闘	戦い
+zh2ja	貿易	=	貿易	取引
+zh2ja	觀察	=	観察	観測
+zh2en	不但	=	not only
+zh2ja	不但	=	だけでなく	ばかりでなく
+zh2en	加油	=	come on	go for it	add oil	refuel
+zh2ja	加油	=	頑張れ	頑張って	給油
+zh2en	有時候	+	sometimes	every so often
+zh2en	事務	+	affairs	business	matters
+zh2ja	事務	=	事務	業務	用事
+zh2en	一時	+	for a moment	temporarily	at one time
+zh2ja	一時	=	一時	一時的	しばらく
+zh2ja	輕輕	+	そっと	軽く	優しく
+zh2en	地理	+	geography	geographical
+zh2ja	回憶	=	思い出	記憶	回想
+zh2en	貌似	+	seemingly	seem	appear
+zh2ja	貌似	=	ようだ	らしい	一見
+zh2ja	浪費	+	浪費	無駄
+zh2ja	保險	=	保険	安全
+zh2en	運用	+	use	apply	utilize
+zh2ja	運用	=	運用	活用	利用
+zh2en	要不	=	otherwise	or	how about
+zh2ja	要不	=	それとも	でなければ	なんなら
+zh2en	直轄市	=	municipality
+zh2ja	直轄市	=	直轄市
+zh2en	整理	+	tidy up	organise	organize
+zh2ja	整理	=	整理	片付ける	まとめる
+zh2en	返去	+	go back	return
+zh2ja	返去	+	帰る	戻る
+zh2en	婦女	+	women	woman
+zh2ja	婦女	=	女性	婦女	婦人
+zh2en	並非	=	is not	not	by no means
+zh2ja	並非	=	ではない	わけではない
+zh2en	欣賞	+	appreciate	admire	enjoy
+zh2ja	欣賞	=	鑑賞	評価	楽しむ
+zh2en	加快	+	speed up	accelerate	quicken
+zh2ja	加快	=	加速	速める
+zh2en	靚女	+	pretty girl	beautiful woman	beauty
+zh2ja	靚女	=	美女	美人	きれいな女性
+zh2en	平民	+	civilian	common people	commoner
+zh2ja	平民	=	平民	庶民	民間人
+zh2en	各類	+	all kinds of	various	every kind
+zh2ja	各類	+	各種	様々	色々
+zh2en	簡直	+	simply	literally	practically
+zh2ja	簡直	+	まるで	全く	本当に
+zh2ja	角色	+	役	役割	キャラクター
+zh2en	必然	+	inevitably	inevitable	necessarily
+zh2ja	必然	+	必然	必ず	必然的
+zh2ja	價錢	=	値段	価格
+zh2ja	印象	+	印象	感じ
+zh2en	雙手	=	both hands	hands
+zh2ja	雙手	=	両手
+zh2en	在線	=	online
+zh2ja	在線	=	オンライン
+zh2en	而言	=	for	as for
+zh2ja	而言	=	にとって	としては
+zh2en	照顧	+	take care of	look after	care
+zh2ja	照顧	=	世話	面倒を見る	ケア
+zh2ja	明星	=	スター	有名人	芸能人
+zh2ja	愛國	=	愛国	愛国的
+zh2ja	協調	=	協調	調整	調和
+zh2en	趕緊	+	hurry	quickly	hasten
+zh2ja	趕緊	=	急いで	すぐに	早く
+zh2en	電力	+	electricity	electric power	power
+zh2en	體制	+	system	regime	structure
+zh2ja	體制	=	体制	制度	システム
+zh2en	四川	=	Sichuan
+zh2ja	四川	=	四川
+zh2ja	冠軍	=	優勝	チャンピオン	優勝者
+zh2ja	曉得	=	知る	分かる
+zh2en	日常	+	everyday	daily	routine
+zh2ja	日常	=	日常	日常的	普段
+zh2en	做法	+	way	method	approach
+zh2ja	做法	=	やり方	方法	手法
+zh2ja	挑戰	=	挑戦	チャレンジ
+zh2ja	傳播	=	伝播	広める	広がる
+zh2en	東方	+	East	eastern	Orient
+zh2ja	東方	=	東洋	東方	東
+zh2en	一座	=	a	one
+zh2ja	一座	=	一つ	一棟	一座
+zh2ja	花園	=	庭園	庭	花園
+zh2en	內心	+	inner heart	heart	inner
+zh2ja	內心	=	内心	心	心の中
+zh2ja	東北	+	北東	東北
+zh2ja	生存	=	生存	生き残る	生きる
+zh2ja	為何	=	なぜ	どうして
+zh2ja	點擊	=	クリック
+zh2en	奶茶	=	milk tea
+zh2ja	奶茶	=	ミルクティー
+zh2en	就像	=	just like	like
+zh2ja	就像	=	まるで	のように	みたい
+zh2en	路上	+	on the way	on the road	on the street
+zh2ja	路上	=	途中	道中	路上
+zh2en	成果	+	results	achievement	outcome
+zh2ja	成果	=	成果	結果	実り
+zh2en	地上	+	on the ground	on the floor	floor
+zh2ja	地上	+	地面	床	地上
+zh2ja	影片	+	動画	映像	映画
+zh2en	提示	+	hint	prompt	reminder
+zh2ja	提示	=	ヒント	指示	提示
+zh2en	大聲	+	loudly	loud	aloud
+zh2ja	大聲	=	大声	大きな声で
+zh2ja	牌子	=	ブランド	銘柄	看板
+zh2ja	兩次	=	二回	二度
+zh2en	職工	=	staff	workers	employees
+zh2ja	職工	=	職員	従業員
+zh2en	紛紛	=	one after another	in succession
+zh2ja	紛紛	=	次々と	相次いで
+zh2en	幾次	=	several times	how many times
+zh2ja	幾次	=	何回か	何度
+zh2ja	開頭	+	冒頭	初め	最初
+zh2en	對手	+	opponent	rival	competitor
+zh2en	提前	+	in advance	ahead of time	beforehand
+zh2ja	提前	+	前もって	事前に	予め
+zh2en	返學	=	go to school
+zh2ja	返學	=	登校	学校に行く
+zh2en	對了	+	by the way	that's right	right
+zh2ja	對了	=	そうだ	ところで	その通り
+zh2ja	句子	=	文	文章	一文
+zh2en	武功	=	martial arts	kung fu
+zh2ja	武功	=	武術	カンフー
+zh2ja	蘇聯	+	ソ連	ソビエト
+zh2ja	最佳	+	最高	最適	ベスト
+zh2en	論文	+	paper	thesis	dissertation
+zh2ja	論文	=	論文
+zh2en	夫人	=	Mrs.	madam	wife
+zh2ja	夫人	=	夫人	奥様
+zh2en	對我	=	to me	for me
+zh2ja	對我	=	私に	私にとって
+zh2en	建成	=	be completed	build
+zh2ja	建成	=	完成	建設
+zh2en	展示	+	display	show	exhibit
+zh2ja	展示	=	展示	披露
+zh2en	首次	=	first time	for the first time
+zh2ja	首次	=	初めて	初
+zh2en	試驗	+	test	experiment	trial
+zh2ja	試驗	=	試験	実験
+zh2en	全身	=	whole body	all over
+zh2ja	全身	=	全身
+zh2ja	表情	=	表情
+zh2ja	不久	=	まもなく	間もなく	すぐ
+zh2en	學會	+	learn	master	society
+zh2ja	學會	+	覚える	身につける	学会
+zh2en	一批	+	a batch	a group	a lot
+zh2ja	一批	=	一群	一団	一陣
+zh2ja	老細	=	社長	ボス	上司
+zh2en	十年	+	ten years	decade
+zh2en	仲要	=	also need	even more	still have to
+zh2ja	仲要	=	さらに	それに	まだ
+zh2ja	冇人	=	誰もいない	誰も
+zh2en	留言	+	leave a message	message	comment
+zh2ja	留言	+	伝言	コメント	メッセージ
+zh2en	媽咪	+	mummy	mum	mommy
+zh2ja	媽咪	=	ママ	お母さん
+zh2en	從此	=	from then on	since then
+zh2ja	從此	=	それ以来	これから
+zh2en	除咗	+	apart from	except	besides
+zh2ja	除咗	=	以外	除いて	ほかに
+zh2ja	火車	+	列車	電車	汽車
+zh2en	僅僅	+	only	merely	just
+zh2ja	僅僅	=	わずか	たった	ただ
+zh2en	合格	+	qualified	pass	up to standard
+zh2ja	合格	=	合格	適格
+zh2ja	趨勢	=	傾向	トレンド	趨勢
+zh2ja	順利	+	順調	うまく	無事に
+zh2en	期待	+	look forward to	expect	anticipation
+zh2ja	期待	=	期待	楽しみ
+zh2ja	航空	=	航空
+zh2en	各項	=	each item	various
+zh2ja	各項	=	各項目	各種
+zh2en	很難	=	very difficult	hard
+zh2ja	很難	=	とても難しい	難しい
+zh2en	宿舍	+	dormitory	hostel	dorm
+zh2ja	宿舍	=	寮	宿舎
+zh2en	問道	+	asked	ask
+zh2ja	問道	=	尋ねる	聞く
+zh2en	正好	=	just right	exactly	happen to
+zh2ja	正好	=	ちょうど	ちょうどいい
+zh2ja	微軟	=	マイクロソフト
+zh2en	收費	+	charge	fee	toll
+zh2ja	收費	=	料金	有料	課金
+zh2ja	日期	=	日付	日にち
+zh2ja	氣候	=	気候
+zh2en	若干	+	some	several	a number of
+zh2ja	若干	=	若干	いくらか	いくつか
+zh2en	我家	=	my home	my family
+zh2ja	我家	=	我が家	うち
+zh2ja	客人	+	お客さん	客	来客
+zh2ja	公共	=	公共	公共の
+zh2en	親自	+	personally	in person	oneself
+zh2ja	親自	=	自ら	直接	自分で
+zh2ja	黃金	+	金	黄金	ゴールド
+zh2ja	課程	+	コース	課程	講座
+zh2ja	微笑	=	微笑み	笑顔	微笑
+zh2ja	病人	+	患者	病人
+zh2en	賺錢	+	make money	earn money	profitable
+zh2ja	賺錢	=	稼ぐ	儲ける	お金を稼ぐ
+zh2en	舉辦	+	hold	organize	host
+zh2en	兩天	=	two days	a couple of days
+zh2ja	兩天	=	二日	二日間
+zh2en	一級	=	first class	level one	first-rate
+zh2ja	一級	=	一級	一流
+zh2ja	更好	+	もっと良い	より良い
+zh2en	沒法	=	no way	can't	unable
+zh2ja	沒法	=	どうしようもない	できない
+zh2en	思維	+	thinking	mindset	mentality
+zh2ja	思維	=	思考	考え方
+zh2ja	到處	=	至る所	あちこち	どこでも
+zh2ja	因而	=	従って	そのため
+zh2ja	上漲	+	上昇	値上がり	上がる
+zh2ja	現有	=	既存	現有
+zh2en	幹什麼	=	what are you doing	why
+zh2ja	幹什麼	=	何をしている	なんで
+zh2en	害怕	+	be afraid	fear	scared
+zh2ja	害怕	=	怖い	恐れる	怖がる
+zh2ja	採訪	=	取材	インタビュー
+zh2en	暑假	=	summer holiday	summer vacation
+zh2ja	暑假	=	夏休み
+zh2ja	裝置	=	装置	デバイス
+zh2en	分子	+	molecule	molecular	element
+zh2ja	形勢	+	情勢	状況	形勢
+zh2ja	疾病	=	病気	疾患	疾病
+zh2en	主張	+	advocate	claim	assertion
+zh2en	不停	+	non-stop	endlessly	constantly
+zh2ja	不停	=	絶えず	止まらない	ずっと
+zh2en	一部	=	a	part	one
+zh2ja	一部	=	一部	一本
+zh2en	不見	+	disappear	gone	missing
+zh2ja	不見	+	なくなる	消える	見えない
+zh2en	做乜	=	what are you doing	why
+zh2ja	做乜	=	何してる	なんで
+zh2en	作業	+	homework	assignment	operation
+zh2ja	作業	=	宿題	作業	課題
+zh2ja	死亡	=	死亡	死
+zh2en	熱情	+	enthusiasm	passion	enthusiastic
+zh2ja	熱情	=	熱意	情熱	熱心
+zh2en	時刻	+	moment	at all times	always
+zh2ja	時刻	=	時刻	常に	時
+zh2en	無人	+	nobody	unmanned	deserted
+zh2ja	無人	=	無人	誰もいない
+zh2en	最初	+	at first	initially	first
+zh2ja	最初	=	最初	初め
+zh2en	一眼	+	a glance	at a glance	glimpse
+zh2ja	一眼	=	一目	ひと目で
+zh2en	包含	+	include	contain
+zh2en	描述	+	describe	description
+zh2ja	描述	+	描写	記述	描く
+zh2ja	發行	=	発行	発売	配信
+zh2en	各自	+	each	respective	one's own
+zh2ja	各自	=	各自	それぞれ
+zh2ja	命運	=	運命	命運
+zh2ja	丈夫	=	夫	旦那	主人
+zh2en	主持	+	host	preside	chair
+zh2ja	帳號	=	アカウント	口座番号
+zh2en	道德	+	morality	moral	ethics
+zh2ja	道德	=	道徳	倫理	モラル
+zh2en	預計	+	expected	estimate	anticipate
+zh2ja	預計	=	見込み	予定	予想
+zh2en	素質	=	quality	calibre	qualities
+zh2ja	素質	=	素質	資質	質
+zh2en	當中	+	among	in the middle of	in
+zh2ja	當中	+	中	うち	その中
+zh2ja	記憶	=	記憶	思い出
+zh2ja	仔細	+	丁寧に	注意深く	細かく
+zh2en	老大	=	boss	eldest	big brother
+zh2ja	老大	=	ボス	長男	親分
+zh2en	糧食	=	food	grain	provisions
+zh2ja	糧食	=	食糧	穀物
+zh2en	河南	=	Henan
+zh2ja	河南	=	河南
+zh2ja	綠色	=	緑	緑色	グリーン
+zh2en	海軍	+	navy	naval
+zh2en	即將	+	about to	soon	forthcoming
+zh2ja	即將	=	まもなく	間もなく	もうすぐ
+zh2en	算是	+	considered	kind of	more or less
+zh2ja	算是	=	と言える	一応	まあ
+zh2en	至今	+	so far	until now	to date
+zh2ja	至今	=	今まで	これまで	現在まで
+zh2en	指標	+	indicator	index	target
+zh2ja	準確	=	正確	的確
+zh2en	收購	+	acquire	acquisition	buy
+zh2ja	收購	=	買収	買い取り	購入
+zh2en	答應	+	agree	promise	answer
+zh2ja	答應	=	承諾	約束	引き受ける
+zh2en	意外	+	accident	unexpected	surprise
+zh2ja	意外	+	事故	意外	思いがけない
+zh2en	買了	=	bought
+zh2ja	買了	=	買った
+zh2en	做了	=	did	done
+zh2ja	做了	=	した
+zh2en	手術	+	operation	surgery
+zh2ja	哪些	=	どれ	どの	どんな
+zh2en	改造	+	transform	reform	renovate
+zh2ja	改造	=	改造	改革	改装
+zh2ja	自從	=	以来	から
+zh2en	心態	+	mindset	mentality	attitude
+zh2ja	心態	=	心理	心構え	考え方
+zh2ja	面試	=	面接
+zh2en	人民幣	=	renminbi	yuan	RMB
+zh2ja	人民幣	=	人民元	元
+zh2ja	組合	=	組み合わせ	グループ	組
+zh2en	說法	+	way of saying	version	claim
+zh2ja	說法	=	言い方	説	見解
+zh2en	心想	=	think to oneself
+zh2ja	心想	=	心の中で思う	思う
+zh2ja	大大	=	大いに	大幅に	ずっと
+zh2en	高手	+	master	expert	ace
+zh2ja	高手	+	達人	名人	上手
+zh2en	動力	+	power	motivation	impetus
+zh2ja	動力	=	動力	原動力	モチベーション
+zh2ja	停止	=	停止	止める	止まる
+zh2en	變態	+	pervert	perverted	metamorphosis
+zh2ja	傳說	=	伝説	言い伝え
+zh2ja	部長	=	大臣	部長
+zh2en	看過	=	have seen	have read
+zh2ja	看過	=	見たことがある
+zh2en	係咩	=	really	is it
+zh2ja	係咩	=	本当	そうなの
+zh2en	呢種	+	this kind of	such
+zh2ja	呢種	=	このような	こういう	こんな
+zh2en	會唔會	=	will it	would it
+zh2ja	會唔會	=	だろうか	かな
+zh2ja	它的	=	その	それの
+zh2ja	模型	+	模型	モデル
+zh2ja	營養	=	栄養
+zh2ja	現代化	=	近代化	現代化
+zh2ja	證據	=	証拠	根拠
+zh2en	招聘	+	recruit	recruitment	hiring
+zh2ja	招聘	+	募集	採用	求人
+zh2en	如下	=	as follows
+zh2ja	如下	=	以下の通り	次の通り
+zh2ja	威脅	=	脅威	脅す
+zh2en	檢察院	=	procuratorate
+zh2ja	檢察院	=	検察院
+zh2en	依據	=	basis	according to	based on
+zh2ja	依據	=	根拠	に基づいて	によって
+zh2en	全體	+	whole	all	entire
+zh2ja	全體	=	全体	全員
+zh2en	隨後	+	afterwards	subsequently	then
+zh2ja	隨後	=	その後	続いて	直後
+zh2en	手裏	=	in hand	in one's hands
+zh2ja	手裏	=	手の中	手に
+zh2en	表演	+	performance	perform	show
+zh2ja	表演	+	公演	演技	演じる
+zh2en	老子	+	Laozi	father	I
+zh2ja	老子	=	老子
+zh2en	好彩	+	luckily	lucky	fortunately
+zh2ja	好彩	=	運よく	幸い	ラッキー
+zh2en	靚仔	+	handsome	good-looking guy	handsome boy
+zh2ja	靚仔	=	イケメン	格好いい	ハンサム
+zh2en	院長	+	director	dean	president
+zh2ja	院長	=	院長	学長	所長
+zh2en	點算	=	what to do	how about
+zh2ja	點算	=	どうしよう	どうする
+zh2en	人人	=	everyone	everybody
+zh2ja	人人	=	誰もが	みんな	皆
+zh2en	帶著	=	with	carrying	bring
+zh2ja	帶著	=	持って	連れて
+zh2en	不好意思	+	sorry	excuse me	embarrassed
+zh2ja	不好意思	=	すみません	恥ずかしい	申し訳ない
+zh2ja	透露	=	明かす	漏らす	公表
+zh2ja	技能	=	技能	スキル	技術
+zh2ja	財富	=	富	財産	財富
+zh2en	的	=	of
+zh2ja	的	=	の
+zh2ja	我	=	私	僕	俺
+zh2ja	一	+	一	一つ
+zh2en	係	=	is	yes	be
+zh2ja	係	=	です	である	はい
+zh2en	是	=	be	is	yes
+zh2ja	是	=	である	です	はい
+zh2ja	有	+	ある	持つ	いる
+zh2ja	不	=	ない	不
+zh2ja	你	=	あなた	君
+zh2en	個	=	one	a	individual
+zh2ja	個	=	個	つ
+zh2en	人	+	person	people	human
+zh2ja	人	+	人	人間
+zh2en	了	=	finish	understand	completed
+zh2ja	了	=	終わる	分かる
+zh2ja	好	=	いい	良い	よく
+zh2en	在	+	at	in	exist
+zh2ja	在	=	にある	いる	で
+zh2ja	就	=	すぐ	まさに	それなら
+zh2ja	唔	=	ない
+zh2en	都	=	also	all	even	capital
+zh2ja	都	=	も	全部	都
+zh2en	大	+	big	large	great
+zh2ja	大	=	大きい	大	大きな
+zh2ja	要	=	要る	欲しい	必要
+zh2en	到	+	arrive	reach	to
+zh2ja	到	=	着く	到着	まで
+zh2en	呢	=	this
+zh2ja	呢	=	これ	この
+zh2en	以	=	with	by	by means of
+zh2ja	以	=	で	もって	以
+zh2en	會	+	will	can	meeting
+zh2ja	會	=	できる	会	会議
+zh2en	上	+	up	on	above
+zh2ja	上	+	上	上がる
+zh2en	中	=	middle	centre	China
+zh2ja	中	+	中	真ん中
+zh2ja	這	=	この	これ
+zh2en	啊	=	ah	oh
+zh2ja	啊	=	あ	ああ
+zh2en	為	+	for	become	be
+zh2ja	為	=	ために	として	なる
+zh2en	時	=	time	hour	when
+zh2ja	時	=	時	時間
+zh2en	可	=	can	may	but
+zh2ja	可	=	可	できる	よい
+zh2en	多	+	many	much	more
+zh2ja	和	=	と	和	そして
+zh2en	嘅	=	of
+zh2ja	嘅	=	の
+zh2en	去	=	go	to	remove
+zh2ja	去	=	行く	去る
+zh2en	過	+	pass	cross	spend
+zh2ja	過	+	過ぎる	通る	過ごす
+zh2en	噉	+	so	like this	that way
+zh2ja	噉	=	そう	こう	そのように
+zh2en	下	+	down	under	below
+zh2ja	下	=	下	下がる	次
+zh2en	他	+	he	him	his
+zh2ja	他	=	彼
+zh2en	佢	+	he	she	him
+zh2ja	佢	=	彼	彼女	それ
+zh2en	出	+	out	go out	exit
+zh2en	地	+	ground	land	place
+zh2ja	地	=	地	土地	地面
+zh2ja	用	=	使う	用いる	使用
+zh2ja	能	=	できる	能力	可能
+zh2en	生	+	life	give birth	raw
+zh2ja	生	=	生	生まれる	生きる
+zh2en	麼	=	what
+zh2ja	麼	-
+zh2ja	也	=	も	また
+zh2ja	日	+	日	太陽
+zh2en	自	=	self	from	oneself
+zh2ja	自	=	自	自分	から
+zh2ja	說	+	言う	話す
+zh2en	同	+	and	with	same
+zh2ja	同	=	と	同じ	一緒に
+zh2en	後	+	after	behind	back
+zh2ja	後	=	後	後ろ	後で
+zh2en	點	+	point	dot	o'clock
+zh2ja	點	+	点	時
+zh2en	成	+	become	succeed	complete
+zh2ja	成	=	なる	成る	成功
+zh2en	對	+	right	correct	to	pair
+zh2ja	對	=	正しい	対	に対して
+zh2en	沒	+	not	no	without
+zh2ja	沒	=	ない	無い
+zh2en	天	+	sky	day	heaven
+zh2ja	天	=	天	空	日
+zh2en	話	+	speech	say	words
+zh2ja	話	=	話	言う	言葉
+zh2en	發	+	send	issue	emit
+zh2ja	發	+	出す	発する	送る
+zh2en	樣	+	appearance	kind	way
+zh2ja	樣	=	様子	様	形
+zh2ja	那	=	あの	あれ	それ
+zh2en	啦	-
+zh2ja	啦	-
+zh2en	行	+	walk	go	row
+zh2ja	行	=	行く	歩く	行
+zh2en	還	+	still	also	return
+zh2ja	還	=	まだ	さらに	返す
+zh2en	道	=	road	way	say
+zh2ja	道	=	道	言う	方法
+zh2en	即	+	immediately	namely	that is
+zh2ja	即	+	すぐ	即	即ち
+zh2en	如	+	like	as	if
+zh2ja	如	=	如く	ように	もし
+zh2en	看	+	look	see	watch
+zh2ja	看	=	見る	観る	看る
+zh2en	嗰	=	that	those
+zh2ja	嗰	=	あの	その
+zh2en	開	+	open	start	turn on
+zh2ja	開	=	開く	開ける	始める
+zh2en	而	+	and	but	whereas
+zh2ja	而	=	そして	しかし	一方
+zh2en	又	+	again	also	and
+zh2ja	又	=	また	再び	又
+zh2en	做	+	do	make
+zh2ja	做	=	する	作る	やる
+zh2en	之	=	of	it
+zh2ja	之	=	の
+zh2ja	但	+	しかし	でも	だが
+zh2en	經	+	through	via	pass
+zh2ja	經	=	経る	経	通じて
+zh2en	實	=	real	solid	true	fruit
+zh2ja	實	=	実	実際	本当
+zh2en	方	+	side	direction	square
+zh2ja	方	=	方	方向	四角
+zh2en	本	+	book	origin	this
+zh2ja	本	=	本	元	この
+zh2ja	作	=	作る	作	作品
+zh2en	其	=	its	their	that
+zh2ja	其	=	その	それ
+zh2en	㗎	-
+zh2ja	㗎	-
+zh2ja	心	=	心	ハート
+zh2en	現	+	now	current	appear
+zh2ja	現	=	現	今	現れる
+zh2en	於	=	at	in	on
+zh2ja	於	=	に	で	於いて
+zh2ja	工	=	仕事	工	作業
+zh2en	幾	+	how many	a few	quite
+zh2ja	幾	=	いくつ	いくら	かなり
+zh2en	分	+	divide	minute	point
+zh2ja	分	+	分	分ける
+zh2en	定	+	decide	fix	definitely
+zh2ja	定	=	決める	定める	必ず
+zh2en	事	+	thing	matter	affair
+zh2ja	事	+	こと	事
+zh2ja	小	+	小さい	小
+zh2en	公	+	public	male	fair
+zh2ja	公	=	公	公共	雄
+zh2en	所	+	place	so	institute
+zh2en	真	+	really	true	real
+zh2en	著	+	write	wear	notable
+zh2ja	著	=	書く	着る	著
+zh2en	前	+	front	before	ago
+zh2ja	前	=	前	前に	前の
+zh2en	然	=	so	like that	however
+zh2ja	然	=	そう	然し
+zh2en	業	+	industry	business	profession
+zh2ja	業	=	業	業界	事業
+zh2ja	嘢	+	もの	こと	物
+zh2ja	最	=	最も	一番	最
+zh2en	冇	+	not have	no	without
+zh2ja	冇	+	ない	無い
+zh2en	法	+	law	method	France
+zh2ja	法	=	法	方法	法律
+zh2ja	機	+	機械	機	機会
+zh2en	主	+	main	master	owner
+zh2en	等	+	wait	etc.	equal
+zh2ja	等	+	待つ	など	等
+zh2ja	問	+	聞く	問う	尋ねる
+zh2en	部	+	part	department	ministry
+zh2ja	部	=	部	部分	部門
+zh2en	理	+	reason	manage	care about
+zh2ja	理	=	理	理由	構う
+zh2en	間	+	between	room	interval
+zh2ja	間	=	間	部屋	間隔
+zh2en	全	+	all	whole	complete
+zh2ja	全	=	全て	全	全部
+zh2en	長	+	long	grow	chief
+zh2ja	長	+	長い	長	成長
+zh2ja	動	+	動く	動かす
+zh2ja	新	=	新しい	新
+zh2en	回	+	return	go back	time
+zh2ja	回	+	戻る	回	回答
+zh2en	先	+	first	before	earlier
+zh2ja	先	=	先	まず	先に
+zh2en	覺	+	feel	sleep	realize
+zh2ja	覺	=	感じる	覚える	眠り
+zh2en	文	+	writing	text	language
+zh2ja	文	=	文	文章	文字
+zh2en	囉	-
+zh2ja	囉	-
+zh2en	明	+	bright	clear	understand
+zh2ja	明	=	明るい	明らか	分かる
+zh2en	民	+	people	citizen	folk
+zh2ja	民	=	民	国民	人民
+zh2en	講	+	speak	say	talk
+zh2ja	講	+	話す	言う
+zh2en	無	+	no	without	nothing
+zh2ja	無	+	ない	無
+zh2en	起	+	rise	get up	start
+zh2ja	起	=	起きる	起こる	立つ
+zh2ja	很	=	とても	非常に	すごく
+zh2en	重	+	heavy	weight	important
+zh2en	因	=	because	cause	reason
+zh2ja	因	=	原因	因	ため
+zh2en	進	+	enter	advance	go in
+zh2ja	進	=	進む	入る	進める
+zh2ja	己	=	自分	己
+zh2en	電	+	electricity	electric	power
+zh2en	兩	+	two	both	tael
+zh2ja	兩	=	二つ	両	二
+zh2ja	老	=	年寄り	古い	老いる
+zh2en	咗	-
+zh2ja	咗	-
+zh2en	當	+	when	as	serve as
+zh2ja	當	=	時	として	当たる
+zh2en	打	+	hit	beat	play
+zh2ja	打	+	打つ	叩く	殴る
+zh2en	哋	-
+zh2ja	哋	-
+zh2en	力	+	power	strength	force
+zh2en	次	+	time	times	next
+zh2ja	次	+	回	次	度
+zh2ja	頭	=	頭	頭部	最初
+zh2en	什	=	what	miscellaneous
+zh2ja	什	-
+zh2en	邊	+	side	edge	which
+zh2ja	邊	+	側	辺	縁
+zh2ja	已	=	既に	もう
+zh2ja	只	=	だけ	ただ	只
+zh2en	應	+	should	respond	answer
+zh2ja	應	+	べき	応える	応じる
+zh2en	關	+	close	shut	turn off
+zh2ja	關	=	閉める	閉じる	関
+zh2en	者	=	person	one who
+zh2ja	者	=	者	人
+zh2en	種	+	kind	type	seed
+zh2ja	種	+	種類	種
+zh2en	情	+	feeling	emotion	love
+zh2ja	情	=	情	感情	気持ち
+zh2en	見	+	see	meet
+zh2ja	見	=	見る	会う	見える
+zh2en	體	+	body	form	style
+zh2ja	體	=	体	身体
+zh2en	入	+	enter	into	go in
+zh2en	正	+	right	correct	just
+zh2ja	正	=	正しい	正	ちょうど
+zh2en	比	+	compare	than	ratio
+zh2en	產	+	produce	give birth	product
+zh2ja	產	=	産む	生産	産
+zh2en	通	+	through	pass	open
+zh2ja	通	=	通じる	通る	通
+zh2ja	與	=	と	及び	与える
+zh2ja	門	=	門	ドア	戸
+zh2en	吧	+	bar
+zh2en	表	+	table	form	watch
+zh2en	咁	+	so	such	like this
+zh2ja	咁	=	こんなに	そんなに	こう
+zh2ja	名	+	名前	名
+zh2en	少	+	few	little	less
+zh2ja	少	=	少ない	少し	少
+zh2ja	給	=	与える	あげる	くれる
+zh2en	她	+	she	her
+zh2ja	她	=	彼女
+zh2en	乜	=	what	whatever
+zh2ja	乜	=	何	なに
+zh2en	將	+	will	shall	going to
+zh2ja	將	=	まさに	将	を
+zh2en	些	+	some	a few	a little
+zh2ja	些	=	いくつか	少し	些か
+zh2ja	區	+	区	地区	地域
+zh2en	內	+	inside	within	inner
+zh2ja	內	=	内	中	内部
+zh2en	相	+	photo	each other	appearance
+zh2ja	相	=	写真	相互	相
+zh2en	代	+	generation	era	on behalf of
+zh2ja	代	+	世代	代	時代
+zh2en	使	+	make	use	envoy
+zh2ja	使	=	使う	させる	使者
+zh2en	解	+	solve	explain	untie
+zh2ja	解	=	解く	解	解決
+zh2en	政	+	politics	government	administration
+zh2ja	政	=	政	政治	政府
+zh2ja	從	=	から	より	従う
+zh2en	合	+	combine	fit	close
+zh2en	喺	+	at	in	be at
+zh2ja	喺	=	で	に	いる
+zh2ja	嚟	=	来る
+zh2en	今	=	now	today	this
+zh2en	位	+	position	place	seat
+zh2ja	位	=	位	位置	席
+zh2en	女	+	woman	female	girl
+zh2ja	女	=	女	女性	女子
+zh2en	場	+	place	field	venue
+zh2en	再	+	again	once more	then
+zh2ja	再	=	再び	また	再
+zh2en	睇	+	look	see	watch
+zh2ja	睇	=	見る	読む	看る
+zh2en	題	+	question	topic	title
+zh2ja	題	=	題	問題	タイトル
+zh2en	性	+	nature	sex	character
+zh2en	平	+	cheap	flat	level
+zh2ja	平	+	安い	平ら	平
+zh2en	路	+	road	way	path
+zh2ja	路	=	道	路	道路
+zh2en	常	+	often	usual	always
+zh2ja	常	=	常に	よく	常
+zh2en	安	+	safe	peaceful	install
+zh2ja	安	=	安	安全	安心
+zh2en	把	+	hold	handle	grasp
+zh2ja	把	=	持つ	握る	把
+zh2en	數	+	count	number	several
+zh2ja	數	+	数	数える
+zh2en	化	+	change	transform	melt
+zh2ja	化	+	化	変わる	変化
+zh2en	喎	-
+zh2ja	喎	-
+zh2en	信	+	letter	believe	trust
+zh2ja	信	=	手紙	信じる	信
+zh2ja	或	=	或いは	または	或
+zh2ja	該	=	べき	その	該当
+zh2ja	建	=	建てる	建設	建
+zh2ja	員	=	員	メンバー
+zh2en	務	+	affairs	must	task
+zh2ja	務	=	務	務める
+zh2ja	太	=	あまりに	太い	太
+zh2ja	二	=	二	二つ
+zh2en	原	+	original	origin	plain
+zh2ja	原	=	原	元	原来
+zh2en	資	+	capital	resources	funds
+zh2ja	資	=	資	資金	資源
+zh2en	司	+	manage	department	control
+zh2ja	司	=	司	司る
+zh2ja	食	=	食べる	食	食事
+zh2en	提	+	mention	lift	raise
+zh2ja	提	=	持ち上げる	提	言及
+zh2en	網	+	net	web	internet
+zh2ja	網	+	網	ネット
+zh2en	別	+	don't	other	leave
+zh2ja	別	=	別	他の	別れる
+zh2en	計	+	count	calculate	plan
+zh2ja	計	=	計	計る	計画
+zh2en	利	+	benefit	profit	sharp
+zh2ja	利	=	利	利益	鋭い
+zh2en	由	+	from	by	reason
+zh2ja	由	=	由	から	より
+zh2en	被	=	by	quilt	be
+zh2ja	被	=	被	される	布団
+zh2en	字	+	character	word	letter
+zh2ja	字	=	字	文字
+zh2en	及	=	and	reach	in time
+zh2ja	及	=	及び	と	及ぶ
+zh2ja	教	=	教える	教	教え
+zh2en	完	+	finish	end	complete
+zh2en	更	+	more	even more	change
+zh2ja	更	=	さらに	もっと	更
+zh2ja	此	=	この	これ	此
+zh2en	品	+	product	article	quality
+zh2ja	品	=	品	品物	製品
+zh2en	件	+	piece	item	case
+zh2ja	件	=	件	一件	着
+zh2en	直	+	straight	direct	directly
+zh2ja	直	=	まっすぐ	直接	直
+zh2en	接	+	connect	receive	catch
+zh2ja	接	=	接続	受ける	迎える
+zh2en	喇	-
+zh2ja	喇	-
+zh2en	走	+	walk	run	leave
+zh2ja	走	=	歩く	走る	去る
+zh2en	記	+	remember	record	note
+zh2ja	記	=	覚える	記す	記録
+zh2ja	感	=	感じる	感
+zh2en	放	+	put	release	place
+zh2ja	放	+	置く	放す	放つ
+zh2en	氣	+	air	gas	anger
+zh2ja	氣	+	気	空気	怒り
+zh2ja	快	=	速い	早い	快
+zh2ja	跟	=	と	ついていく	従う
+zh2ja	死	+	死ぬ	死
+zh2en	量	+	amount	quantity	measure
+zh2ja	書	=	本	書	書く
+zh2en	任	+	appoint	post	allow
+zh2ja	任	=	任	任せる	任命
+zh2en	程	+	journey	process	rule
+zh2ja	程	=	程	道のり	過程
+zh2ja	變	=	変わる	変える	変
+zh2en	特	+	special	especially	particularly
+zh2ja	特	=	特に	特別	特
+zh2ja	收	=	受け取る	収める	集める
+zh2ja	錢	+	お金	金	銭
+zh2ja	軍	=	軍	軍隊
+zh2ja	似	=	似る	似ている	ようだ
+zh2en	返	+	return	go back	go to
+zh2ja	返	=	帰る	戻る	返す
+zh2en	並	+	and	also	not at all
+zh2ja	並	=	並びに	並ぶ	そして
+zh2en	才	+	only then	just	talent
+zh2ja	才	=	やっと	才能	才
+zh2en	設	+	set up	establish	design
+zh2ja	設	+	設ける	設置	設定
+zh2en	展	+	exhibition	show	spread out
+zh2ja	展	=	展	展示	展覧会
+zh2ja	向	+	向かう	向く	に向けて
+zh2en	未	+	not yet	yet	not
+zh2ja	未	=	未	まだ	未だ
+zh2en	城	+	city	castle	town
+zh2ja	城	=	城	都市	街
+zh2en	制	+	system	control	make
+zh2ja	制	=	制	制度	制する
+zh2ja	保	=	保つ	守る	保護
+zh2ja	請	=	ください	招く	頼む
+zh2en	總	+	always	total	general
+zh2ja	總	+	総	常に	いつも
+zh2en	活	+	live	alive	living
+zh2ja	活	=	生きる	活	生活
+zh2en	怎	=	how	why
+zh2ja	怎	=	どう	どうして
+zh2ja	改	+	改める	変える	直す
+zh2ja	難	+	難しい	難
+zh2en	結	+	tie	knot	end
+zh2ja	結	+	結ぶ	結	結び
+zh2en	考	+	exam	test	consider
+zh2ja	考	=	考える	試験	考
+zh2en	處	+	place	department	handle
+zh2ja	處	=	所	処	処理
+zh2en	交	+	hand in	submit	exchange
+zh2ja	交	=	渡す	提出	交わる
+zh2en	叫	+	call	shout	order
+zh2ja	叫	=	呼ぶ	叫ぶ	注文
+zh2en	管	+	manage	tube	care about
+zh2ja	管	+	管	管理	気にする
+zh2ja	世	=	世	世界	世代
+zh2en	識	+	know	know how	recognize
+zh2ja	識	=	知る	識	できる
+zh2en	算	+	calculate	count	consider
+zh2ja	算	=	計算	数える	算
+zh2en	條	+	strip	article	item
+zh2ja	條	=	条	本	筋
+zh2en	讓	+	let	allow	yield
+zh2ja	讓	=	させる	譲る	許す
+zh2en	張	+	sheet	open	stretch
+zh2ja	張	=	張る	枚	張
+zh2en	色	+	colour	color
+zh2en	立	+	stand	establish	immediately
+zh2ja	立	=	立つ	立	立てる
+zh2en	報	+	report	newspaper	repay
+zh2ja	報	+	報告	新聞	報
+zh2en	反	+	anti	reverse	oppose
+zh2ja	反	=	反	反対	逆
+zh2en	吖	-
+zh2ja	吖	-
+zh2en	單	+	single	bill	list
+zh2ja	單	=	単	一つ	伝票
+zh2en	式	+	style	form	ceremony
+zh2ja	式	=	式	方式	スタイル
+zh2en	至	+	to	until	most
+zh2ja	至	=	至る	まで	至
+zh2en	院	+	institute	courtyard	hospital
+zh2ja	院	=	院	病院	庭
+zh2en	帶	+	bring	take	belt
+zh2ja	帶	=	持っていく	連れる	帯
+zh2en	認	+	recognize	admit	identify
+zh2ja	認	=	認める	認識	見分ける
+zh2en	統	+	unite	govern	system
+zh2ja	統	=	統	統べる	統一
+zh2ja	價	=	価格	値段	価
+zh2en	語	+	language	words	speech
+zh2ja	語	+	語	言語	言葉
+zh2en	受	+	receive	suffer	accept
+zh2ja	受	=	受ける	受け取る	被る
+zh2ja	試	=	試す	試み	試験
+zh2ja	白	+	白	白い
+zh2en	咪	+	mic	microphone	don't
+zh2ja	清	=	清い	澄んだ	清
+zh2en	覆	+	cover	reply	overturn
+zh2en	咩	=	what
+zh2ja	咩	=	何
+zh2en	埋	+	bury	close to	together
+zh2en	論	+	theory	discuss	argument
+zh2ja	論	=	論	論じる	理論
+zh2ja	戰	+	戦争	戦い	戦う
+zh2en	便	+	convenient	then	cheap
+zh2ja	便	=	便利	便	すぐ
+zh2ja	友	=	友	友達	友人
+zh2ja	思	=	思う	考える	思い
+zh2en	科	+	department	subject	branch of study
+zh2ja	科	=	科	課	学科
+zh2en	師	+	teacher	master	division
+zh2ja	師	+	師	先生	師匠
+zh2ja	愛	=	愛	愛する	好き
+zh2en	香	+	fragrant	incense	aroma
+zh2ja	香	+	香り	香	香ばしい
+zh2en	線	+	line	thread	wire
+zh2ja	嗯	=	うん	ええ
+zh2en	何	+	what	how	which
+zh2ja	何	=	何	なぜ	どう
+zh2en	影	+	shadow	image	take a photo
+zh2en	台	+	platform	table	Taiwan
+zh2ja	台	=	台	テーブル	台湾
+zh2en	求	+	seek	request	beg
+zh2ja	求	=	求める	頼む	願う
+zh2en	服	+	clothes	garment	obey
+zh2ja	服	=	服	衣服	服従
+zh2en	格	+	grid	style	pattern
+zh2ja	格	=	格	格子	マス
+zh2en	元	+	dollar	yuan	first
+zh2ja	元	=	元	ドル
+zh2en	花	+	flower	spend	blossom
+zh2ja	花	=	花	費やす	使う
+zh2ja	街	=	街	通り	街路
+zh2en	系	+	system	department	faculty
+zh2ja	系	+	系	学科	システム
+zh2ja	早	=	早い	早く	朝
+zh2en	像	+	like	resemble	image
+zh2ja	像	=	似る	像	ような
+zh2ja	吃	=	食べる	食う
+zh2en	社	+	society	agency	club
+zh2ja	社	=	社	会社	社会
+zh2en	運	+	transport	luck	carry
+zh2ja	運	+	運ぶ	運	運送
+zh2en	企	+	stand	enterprise	hope
+zh2ja	企	=	立つ	企て	企業
+zh2en	俾	+	give	let	by
+zh2ja	俾	=	あげる	与える	させる
+zh2en	港	+	harbour	port	Hong Kong
+zh2ja	港	+	港	香港
+zh2en	光	+	light	bright	only
+zh2ja	光	=	光	明るい	光る
+zh2en	據	+	according to	based on	evidence
+zh2ja	據	=	によると	に基づいて	証拠
+zh2en	兒	+	child	son	kid
+zh2ja	兒	=	子供	児	息子
+zh2ja	轉	=	回る	転じる	変える
+zh2en	望	+	look	hope	gaze
+zh2ja	望	=	望む	眺める	望
+zh2en	治	+	govern	treat	cure
+zh2ja	治	=	治める	治す	治療
+zh2en	落	+	fall	go down	get off
+zh2ja	落	+	落ちる	降りる	下がる
+zh2ja	錯	=	間違い	間違える	誤り
+zh2ja	導	=	導く	導	指導
+zh2en	片	+	piece	slice	film
+zh2ja	片	=	片	一枚	映画
+zh2en	整	+	fix	make	whole
+zh2ja	整	+	整える	直す	全
+zh2en	商	+	business	commerce	merchant
+zh2ja	商	=	商	商売	商業
+zh2en	傳	+	pass	spread	transmit
+zh2ja	隊	+	隊	チーム
+zh2en	組	=	group	team	set
+zh2ja	組	=	組	グループ	組む
+zh2en	決	+	decide	definitely	determine
+zh2ja	決	=	決める	決	絶対に
+zh2ja	眼	+	目	眼
+zh2en	指	+	finger	point	indicate
+zh2ja	指	=	指	指す	指示
+zh2en	術	+	technique	art	method
+zh2en	空	+	empty	sky	free
+zh2en	州	+	state	prefecture	province
+zh2ja	州	=	州
+zh2ja	達	=	達する	至る	届く
+zh2en	權	+	right	power	authority
+zh2en	它	=	it	its
+zh2ja	它	=	それ
+zh2ja	調	=	調整	調べる	調
+zh2ja	江	+	川	江
+zh2ja	幫	=	助ける	手伝う	幫
+zh2en	省	+	province	save	omit
+zh2ja	省	+	省	省く	節約
+zh2en	華	+	Chinese	China	splendid
+zh2ja	華	=	華	中華	華やか
+zh2en	規	+	rule	regulation	compasses
+zh2ja	規	=	規	規則	規定
+zh2en	類	+	kind	type	class
+zh2ja	類	=	類	種類	類い
+zh2en	非	+	not	wrong
+zh2ja	非	=	非	非常	ではない
+zh2en	議	+	discuss	debate	opinion
+zh2ja	議	=	議	議論	論じる
+zh2en	專	+	special	specialized	specifically
+zh2ja	專	=	専	専門	もっぱら
+zh2en	界	+	boundary	world	circle
+zh2ja	界	=	界	境界	世界
+zh2en	義	+	justice	righteousness	meaning
+zh2ja	義	=	義	正義	意味
+zh2ja	聯	=	連	連合	つなぐ
+zh2en	笑	+	laugh	smile	laughter
+zh2ja	笑	+	笑う	笑	笑い
+zh2en	神	+	god	spirit	divine
+zh2en	仔	+	son	boy	young
+zh2ja	仔	=	子	息子	仔
+zh2en	包	+	bag	bun	wrap
+zh2ja	包	=	包む	袋	包み
+zh2en	裝	+	pack	install	clothing
+zh2ja	裝	+	装う	詰める	装
+zh2en	首	+	head	first	song
+zh2ja	首	=	首	頭	最初
+zh2en	息	+	breath	rest	interest
+zh2ja	息	=	息	休息	利息
+zh2en	客	+	guest	customer	client
+zh2ja	客	=	客	お客	顧客
+zh2en	備	+	prepare	equip	ready
+zh2ja	備	=	備える	準備	備
+zh2en	容	+	contain	allow	appearance
+zh2ja	容	=	容	入れる	許す
+zh2en	功	+	merit	achievement	skill
+zh2ja	功	=	功	功績	手柄
+zh2ja	讀	=	読む	読み	読書
+zh2en	費	+	fee	cost	spend
+zh2ja	費	=	費	費用	費やす
+zh2en	英	+	English	Britain	hero
+zh2ja	英	=	英	英語	英国
+zh2ja	校	=	校	学校
+zh2en	視	+	look at	view	regard
+zh2ja	視	=	視	見る	視る
+zh2en	京	+	capital	Beijing
+zh2ja	京	=	京	都	首都
+zh2en	搞	+	do	make	mess with
+zh2ja	搞	=	する	やる	いじる
+zh2en	哦	+	oh	ooh
+zh2ja	哦	=	おお	ああ	へえ
+zh2en	言	+	say	speech	word
+zh2ja	言	+	言う	言	言葉
+zh2en	找	+	look for	find	give change
+zh2ja	找	=	探す	見つける	お釣り
+zh2en	連	+	even	connect	link
+zh2ja	連	=	連	連なる	つなぐ
+zh2en	恩	+	grace	kindness	favour
+zh2ja	恩	=	恩	恩恵	恵み
+zh2en	告	+	sue	tell	announce
+zh2ja	告	=	告げる	訴える	告訴
+zh2en	領	+	lead	receive	collar
+zh2ja	領	=	受け取る	領	率いる
+zh2en	樂	+	happy	music	joy
+zh2ja	樂	=	楽しい	楽	音楽
+zh2en	細	+	small	thin	fine
+zh2ja	細	+	小さい	細い	細かい
+zh2en	共	+	together	common	total
+zh2ja	共	=	共	共に	一緒
+zh2en	圖	+	picture	diagram	chart
+zh2ja	命	+	命	生命
+zh2en	必	+	must	certainly	necessarily
+zh2ja	必	=	必ず	必	必要
+zh2ja	武	=	武	武術	武力
+zh2ja	飯	=	ご飯	飯	食事
+zh2en	股	+	share	stock	thigh
+zh2ja	股	=	株	股	もも
+zh2en	辦	+	handle	do	manage
+zh2ja	辦	=	処理	扱う	する
+zh2en	委	+	appoint	entrust	committee
+zh2ja	委	=	委	委ねる	委員会
+zh2en	質	+	quality	nature	substance
+zh2ja	質	=	質	品質	物質
+zh2en	晚	+	evening	night	late
+zh2ja	晚	=	晩	夜	遅い
+zh2en	份	+	share	portion	copy
+zh2ja	份	=	分	部	一人前
+zh2ja	八	=	八	八つ
+zh2en	站	+	station	stop	stand
+zh2en	標	+	mark	label	standard
+zh2ja	標	=	標	印	目標
+zh2en	緊	+	tight	tense	urgent
+zh2ja	緊	=	きつい	緊	急
+zh2en	器	+	device	tool	utensil
+zh2ja	器	=	器	器具	装置
+zh2en	確	+	indeed	certainly	true
+zh2ja	確	=	確か	確かに	確
+zh2ja	根	=	根	根本	根元
+zh2ja	半	+	半	半分
+zh2en	陣	+	a while	array	formation
+zh2ja	陣	=	しばらく	陣	一陣
+zh2en	漢	+	Han	Chinese	man
+zh2ja	漢	=	漢	漢字	中国
+zh2en	嘞	-
+zh2ja	嘞	-
+zh2en	遊	+	travel	tour	play
+zh2ja	遊	=	遊ぶ	旅	遊
+zh2en	謝	+	thank	thanks	wither
+zh2ja	謝	=	感謝	謝る	謝
+zh2ja	夠	+	十分	足りる
+zh2en	證	+	proof	certificate	evidence
+zh2ja	證	=	証	証明	証拠
+zh2en	支	+	support	branch	pay
+zh2ja	支	=	支える	支	支払う
+zh2en	府	+	government office	mansion	prefecture
+zh2ja	府	=	府	役所	官邸
+zh2ja	步	=	歩	一歩	歩く
+zh2en	查	+	check	investigate	look up
+ja2zh	あと	=	之後	後來	剩下
+ja2en	あと	=	after	later	remaining
+ja2zh	あの	=	那個	那	嗰個
+ja2en	あの	=	that	um
+ja2zh	ある	+	有	存在	在
+ja2en	ある	+	there is	have	exist
+ja2zh	いま	=	現在	而家
+ja2en	いま	=	now
+ja2zh	いる	+	在	有	存在
+ja2en	いる	=	be	exist	stay
+ja2zh	おける	=	在	於
+ja2en	おける	=	in	at
+ja2zh	が	=	但是	不過
+ja2en	が	=	but	however
+ja2zh	くる	=	來	嚟
+ja2en	くる	=	come
+ja2zh	こう	=	這樣	噉樣
+ja2en	こう	=	like this	so	thus
+ja2zh	この	=	這個	呢個	這
+ja2en	この	=	this
+ja2zh	こんな	=	這樣的	咁嘅	如此
+ja2en	こんな	=	such	like this
+ja2zh	さらに	=	更加	再者	更
+ja2en	さらに	=	further	moreover	even more
+ja2zh	すぐ	=	馬上	立即	即刻
+ja2en	すぐ	=	immediately	soon	right away
+ja2zh	すべて	=	全部	所有	一切
+ja2en	すべて	=	all	everything
+ja2en	する	+	do	make
+ja2zh	そう	=	這樣	是	噉
+ja2en	そう	=	so	like that	yes
+ja2zh	その	=	那個	嗰個	其
+ja2en	その	=	that	the
+ja2zh	そんな	=	那樣的	咁嘅
+ja2en	そんな	=	such	like that
+ja2zh	で	=	那麼	於是
+ja2en	で	=	then	so
+ja2zh	できる	=	可以	能夠	會
+ja2en	できる	=	can	be able to	be made
+ja2zh	とある	=	某	某個
+ja2en	とある	=	a certain
+ja2zh	どう	=	怎樣	點樣	如何
+ja2en	どう	=	how	what
+ja2zh	どの	=	哪個	邊個
+ja2en	どの	=	which
+ja2zh	どんな	=	怎樣的	什麼樣
+ja2en	どんな	=	what kind of	what
+ja2zh	ない	=	沒有	不	冇
+ja2en	ない	=	not	no	none
+ja2zh	なぜ	=	為什麼	點解
+ja2en	なぜ	=	why
+ja2zh	なる	=	成為	變成	會
+ja2en	なる	=	become
+ja2zh	なんでも	=	什麼都	無論什麼
+ja2en	なんでも	=	anything	whatever
+ja2zh	はなし	=	話	故事	談話
+ja2en	はなし	=	talk	story
+ja2zh	ほん	=	書
+ja2en	ほん	=	book
+ja2zh	まだ	=	還	仲	尚未
+ja2en	まだ	=	still	yet	not yet
+ja2zh	もう	=	已經	再	快要
+ja2en	もう	=	already	more	soon
+ja2zh	よい	=	好	良好
+ja2en	よい	=	good
+ja2zh	よく	=	經常	好好	常常
+ja2en	よく	=	often	well
+ja2zh	より	=	更	比
+ja2en	より	=	more	than
+ja2zh	よる	=	根據	由於
+ja2en	よる	=	depend on	be due to
+ja2zh	わが	=	我們的	我的
+ja2en	わが	=	our	my
+ja2zh	わたし	=	我
+ja2en	わたし	=	I	me
+ja2zh	ホッ	=	鬆一口氣
+ja2en	ホッ	=	relieved
+ja2zh	仕様	=	規格	方法	辦法
+ja2en	仕様	=	specification	spec	way
+ja2zh	何でも	=	什麼都	無論什麼
+ja2en	何でも	=	anything	whatever
+ja2zh	口座	=	戶口	賬戶
+ja2en	口座	=	account	bank account
+ja2zh	変換	+	轉換	變換
+ja2en	変換	+	conversion	convert	change
+ja2zh	女史	=	女士
+ja2en	女史	=	Ms.	madam
+ja2zh	我が	=	我們的	我的
+ja2en	我が	=	our	my
+ja2en	東京	=	Tokyo
+ja2zh	機関	+	機構	機關
+ja2en	機関	+	organization	institution	engine
+ja2zh	試用	=	試用
+ja2en	試用	=	trial	trial use
+ja2zh	講座	=	講座	課程
+ja2en	講座	=	course	lecture
+ja2en	駅	+	station	railway station
+ja2zh	場合	=	情況	時候	場合
+ja2zh	いう	=	說	叫做
+ja2en	いう	=	say	called
+ja2zh	機器	=	機器	設備
+ja2en	機器	=	equipment	device
+ja2zh	くれる	=	給	給我
+ja2en	くれる	=	give
+ja2zh	いつ	=	什麼時候	幾時
+ja2en	いつ	=	when
+ja2zh	気	=	心情	氣	精神
+ja2en	気	=	spirit	mood	feeling
+ja2zh	上京	=	上京	進京
+ja2en	上京	=	go to Tokyo	go to the capital
+ja2zh	目	=	眼睛	眼	目
+ja2en	目	=	eye	eyes
+ja2zh	得	=	好處	利益	得
+ja2en	得	+	benefit	profit	gain
+ja2zh	話	+	話	談話	故事
+ja2en	話	+	talk	story	conversation
+ja2zh	行う	=	進行	舉行	做
+ja2en	行う	=	do	carry out	hold
+ja2zh	やってくる	=	到來	來
+ja2en	やってくる	=	come	arrive
+ja2zh	ご覧	=	看	請看
+ja2en	ご覧	=	look	see
+ja2zh	みんな	=	大家	所有人
+ja2en	みんな	=	everyone	everybody
+ja2zh	乞う	=	請求	乞求
+ja2en	乞う	=	beg	ask
+ja2zh	こちら	=	這邊	這裏	這位
+ja2en	こちら	=	this way	here	this one
+ja2en	前	+	before	front	ago
+ja2zh	件	=	事	件	事件
+ja2en	件	=	matter	case	affair
+ja2zh	何処	=	哪裏	邊度
+ja2en	何処	=	where
+ja2zh	いらっしゃる	=	來	在	去
+ja2en	いらっしゃる	=	come	be	go
+ja2zh	他	=	其他	別的
+ja2en	他	=	other	another
+ja2zh	私	=	我
+ja2en	私	=	I	me
+ja2zh	木	+	樹	木	木材
+ja2zh	良い	=	好	良好
+ja2en	良い	=	good
+ja2zh	ここ	=	這裏	呢度
+ja2en	ここ	=	here
+ja2en	関する	+	concern	relate to
+ja2zh	対	+	對	一對	對立
+ja2en	対	+	pair	versus	against
+ja2zh	子	=	子	孩子	兒童
+ja2en	子	=	child	kid
+ja2zh	ゆく	=	去	走
+ja2en	ゆく	=	go
+ja2zh	これ	=	這個	呢個
+ja2en	これ	=	this
+ja2zh	かっこいい	=	帥	好看	型
+ja2en	かっこいい	=	cool	good-looking
+ja2zh	何事	=	什麼事	何事
+ja2en	何事	=	what	anything
+ja2zh	下	=	下	下面	底下
+ja2en	下	=	under	below	bottom
+ja2zh	それ	=	那個	嗰個	它
+ja2en	それ	=	that	it
+ja2zh	兼	=	兼
+ja2en	兼	=	and	also	concurrently
+ja2zh	ありがとう	=	多謝	謝謝
+ja2en	ありがとう	=	thank you	thanks
+ja2zh	そこ	=	那裏	嗰度
+ja2en	そこ	=	there
+ja2zh	どこ	=	哪裏	邊度
+ja2en	どこ	=	where
+ja2zh	対する	+	對	對於	面對
+ja2en	対する	+	toward	against	face
+ja2zh	出来る	=	可以	能夠	完成
+ja2en	出来る	=	can	be able to	be completed
+ja2zh	いく	=	去
+ja2en	いく	=	go
+ja2zh	おっしゃる	=	說
+ja2en	おっしゃる	=	say
+ja2zh	ええ	=	是	嗯
+ja2en	ええ	=	yes	yeah
+ja2zh	何者	=	什麼人	誰
+ja2en	何者	=	who	what kind of person
+ja2zh	また	=	又	再	還有
+ja2en	また	=	again	also	and
+ja2zh	何れ	=	哪個	遲早
+ja2en	何れ	=	which	sooner or later
+ja2zh	カッコいい	=	帥	好看
+ja2en	カッコいい	=	cool
+ja2zh	どちら	=	哪個	哪邊	哪位
+ja2en	どちら	=	which	where	who
+ja2zh	選手	+	運動員	選手
+ja2en	選手	+	player	athlete
+ja2zh	あなた	=	你	您
+ja2en	あなた	=	you
+ja2zh	試用期間	=	試用期
+ja2en	試用期間	=	trial period	probation
+ja2zh	ありがとうございます	=	多謝	謝謝	非常感謝
+ja2en	ありがとうございます	=	thank you	thank you very much
+ja2zh	気持ちいい	=	舒服	爽
+ja2en	気持ちいい	=	feels good	comfortable
+ja2zh	何	=	什麼	乜嘢
+ja2en	何	=	what
+ja2zh	ピンとくる	=	明白	有感覺
+ja2en	ピンとくる	=	click	ring a bell
+ja2zh	そういう	=	那樣的	那種
+ja2en	そういう	=	such	that kind of
+ja2zh	危機感	=	危機感
+ja2en	危機感	=	sense of crisis
+ja2en	違う	+	different	wrong	differ
+ja2zh	彼	=	他	男朋友
+ja2en	彼	=	he	him	boyfriend
+ja2en	沖縄	=	Okinawa
+ja2zh	同じよう	=	一樣	同樣
+ja2en	同じよう	=	similarly	same way
+ja2zh	そして	=	然後	而且	於是
+ja2en	そして	+	and	then	and then
+ja2zh	カッコイイ	=	帥
+ja2en	カッコイイ	=	cool
+ja2zh	くださる	=	給
+ja2en	くださる	=	give
+ja2zh	高い	+	高	貴
+ja2en	高い	+	high	tall	expensive
+ja2en	その他	+	others	etc.	other
+ja2zh	なさる	=	做
+ja2en	なさる	=	do
+ja2zh	でる	=	出
+ja2en	でる	=	come out	leave
+ja2zh	皆	=	大家	皆	所有人
+ja2en	皆	=	everyone	all
+ja2zh	こんにちは	=	你好
+ja2en	こんにちは	=	hello	good afternoon
+ja2zh	ありがとうございました	=	多謝	謝謝
+ja2en	ありがとうございました	=	thank you
+ja2en	自分	+	oneself	myself	self
+ja2zh	僕	=	我
+ja2en	僕	=	I	me
+ja2zh	こういう	=	這樣的	這種
+ja2en	こういう	=	such	this kind of
+ja2zh	これら	=	這些
+ja2en	これら	=	these
+ja2zh	とても	=	很	非常	好
+ja2en	とても	=	very
+ja2zh	俺	=	我
+ja2en	俺	=	I	me
+ja2en	中国	=	China	Chinese
+ja2zh	楽しい	+	開心	快樂	愉快
+ja2zh	難しい	+	難	困難
+ja2zh	誰	=	誰	邊個
+ja2en	誰	=	who
+ja2zh	彼女	=	她	女朋友
+ja2en	彼女	=	she	her	girlfriend
+ja2zh	どっち	=	哪個	哪邊
+ja2en	どっち	=	which	which one
+ja2zh	アメリカ	=	美國
+ja2en	アメリカ	=	America	United States
+ja2zh	ここから	=	從這裏
+ja2en	ここから	=	from here
+ja2zh	ちょっと	=	一點	稍微	一下
+ja2en	ちょっと	=	a little	a bit	just a moment
+ja2en	見る	+	see	look	watch
+ja2zh	でも	=	但是	不過
+ja2en	でも	=	but	however
+ja2zh	または	=	或者	或
+ja2en	または	=	or
+ja2zh	美味しい	=	好吃	好味	美味
+ja2en	美味しい	=	delicious	tasty
+ja2zh	素晴らしい	=	極好	了不起	精彩
+ja2en	素晴らしい	=	wonderful	excellent	great
+ja2zh	いただく	=	收下	吃	領受
+ja2en	いただく	=	receive	eat
+ja2zh	何色	=	什麼顏色
+ja2en	何色	=	what colour
+ja2zh	美しい	+	美麗	漂亮	靚
+ja2zh	こうした	=	這樣的	這種
+ja2en	こうした	=	such	these
+ja2zh	しっかり	=	好好	牢固	踏實
+ja2en	しっかり	=	firmly	properly	steadily
+ja2zh	千葉	=	千葉
+ja2en	千葉	=	Chiba
+ja2en	結果的	+	as a result	consequently
+ja2zh	何物	=	什麼東西
+ja2en	何物	=	what	what thing
+ja2zh	わがまま	=	任性	自私
+ja2en	わがまま	=	selfish	self-indulgent
+ja2zh	及び	=	及	以及	和
+ja2en	及び	=	and	as well as
+ja2zh	自己紹介	=	自我介紹
+ja2en	自己紹介	=	self-introduction
+ja2zh	可愛い	=	可愛	得意	靚
+ja2en	可愛い	=	cute	lovely	pretty
+ja2zh	どうする	=	怎麼辦	點算
+ja2en	どうする	=	what to do
+ja2zh	どれ	=	哪個	邊個
+ja2en	どれ	=	which
+ja2zh	自己責任	=	自己負責	個人責任
+ja2en	自己責任	=	personal responsibility
+ja2zh	令和	=	令和
+ja2en	令和	=	Reiwa
+ja2en	除く	+	remove	exclude	except
+ja2zh	いろんな	=	各種	各式各樣
+ja2en	いろんな	=	various
+ja2zh	あらゆる	=	所有	一切
+ja2en	あらゆる	=	every	all
+ja2zh	平成	=	平成
+ja2en	平成	=	Heisei
+ja2zh	特に	+	特別	尤其
+ja2zh	こっち	=	這邊	呢邊
+ja2en	こっち	=	this way	here
+ja2zh	機械学習	=	機器學習
+ja2en	機械学習	=	machine learning
+ja2zh	何台	=	幾台	幾部
+ja2en	何台	=	how many
+ja2zh	試用期間中	=	試用期內
+ja2en	試用期間中	=	during the trial period
+ja2zh	彼ら	=	他們	佢哋
+ja2en	彼ら	=	they	them
+ja2zh	昭和	=	昭和
+ja2en	昭和	=	Showa
+ja2zh	新潟	=	新潟
+ja2en	新潟	=	Niigata
+ja2zh	奈良	=	奈良
+ja2en	奈良	=	Nara
+ja2zh	熊本	=	熊本
+ja2en	熊本	=	Kumamoto
+ja2zh	静岡	=	靜岡
+ja2en	静岡	=	Shizuoka
+ja2zh	どういう	=	怎樣的	什麼樣的
+ja2en	どういう	=	what kind of	how
+ja2zh	どうして	=	為什麼	點解	怎樣
+ja2en	どうして	=	why	how
+ja2zh	ただ	=	只是	不過	但
+ja2en	ただ	=	just	only	but
+ja2zh	つく	=	到達	附著	點著
+ja2en	つく	=	arrive	stick	turn on
+ja2zh	岡山	=	岡山
+ja2en	岡山	=	Okayama
+ja2zh	社長	=	社長	總裁	老闆
+ja2en	社長	=	president	CEO
+ja2zh	今回	=	這次	今次
+ja2en	今回	=	this time
+ja2zh	なん	=	什麼
+ja2en	なん	=	what
+ja2zh	ああ	=	啊	嗯	那樣
+ja2en	ああ	=	ah	oh	like that
+ja2zh	本当に	+	真的	真係	非常
+ja2zh	これから	=	今後	從現在起	之後
+ja2en	これから	=	from now on	in the future
+ja2zh	優しい	+	溫柔	親切
+ja2en	優しい	+	kind	gentle	soft
+ja2zh	少ない	=	少	不多
+ja2en	少ない	=	few	little
+ja2zh	悪い	+	壞	差	不好
+ja2zh	いくつ	=	幾個	多少	幾歲
+ja2en	いくつ	=	how many	how old
+ja2zh	まぁ	=	嗯	算了	好吧
+ja2en	まぁ	=	well	oh well
+ja2en	買う	+	buy	purchase
+ja2zh	いわゆる	=	所謂
+ja2en	いわゆる	=	so-called
+ja2zh	基づく	=	根據	基於
+ja2en	基づく	=	be based on	be founded on
+ja2zh	および	=	及	以及
+ja2en	および	=	and	as well as
+ja2zh	期間中	=	期間	期間內
+ja2en	期間中	=	during	during the period
+ja2zh	持つ	+	拿	有	持有
+ja2en	持つ	+	have	hold	own
+ja2zh	みな	=	大家	皆
+ja2en	みな	=	everyone	all
+ja2zh	そちら	=	那邊	您那邊
+ja2en	そちら	=	there	that way	you
+ja2zh	期間限定	=	限時	期間限定
+ja2en	期間限定	=	limited time	limited-time offer
+ja2zh	そうそう	=	對對	是啊
+ja2en	そうそう	=	right	yes yes
+ja2zh	あ	=	啊
+ja2en	あ	=	ah	oh
+ja2zh	以下	=	以下
+ja2en	以下	=	below	the following	less than
+ja2zh	はい	=	是	係	好
+ja2en	はい	=	yes	OK
+ja2zh	あまり	=	不太	太	剩餘
+ja2en	あまり	=	not very	too	remainder
+ja2zh	ぜひ	=	一定	務必
+ja2en	ぜひ	=	by all means	definitely
+ja2zh	色んな	=	各種	各式各樣
+ja2en	色んな	=	various
+ja2zh	ちょっとした	=	小小的	一點點	不錯的
+ja2en	ちょっとした	=	slight	small	quite a
+ja2zh	歩く	+	走路	行	走
+ja2en	歩く	+	walk
+ja2zh	鹿児島	=	鹿兒島
+ja2en	鹿児島	=	Kagoshima
+ja2zh	又は	=	或者	或
+ja2en	又は	=	or
+ja2zh	うん	=	嗯	係	好
+ja2en	うん	=	yeah	yes	uh-huh
+ja2zh	埼玉	=	埼玉
+ja2en	埼玉	=	Saitama
+ja2zh	おめでとう	=	恭喜
+ja2en	おめでとう	=	congratulations
+ja2zh	神奈川	=	神奈川
+ja2en	神奈川	=	Kanagawa
+ja2zh	いずれ	=	遲早	總有一天	哪個
+ja2en	いずれ	=	sooner or later	eventually	either
+ja2zh	君	=	你	君
+ja2en	君	=	you
+ja2zh	自己分析	=	自我分析
+ja2en	自己分析	=	self-analysis
+ja2zh	秋田	=	秋田
+ja2en	秋田	=	Akita
+ja2zh	いつも	=	總是	經常	成日
+ja2en	いつも	=	always	usually
+ja2zh	すごい	=	厲害	犀利	了不起
+ja2en	すごい	=	amazing	great	awesome
+ja2zh	もっと	=	更	更加
+ja2en	もっと	=	more
+ja2zh	何月	=	幾月
+ja2en	何月	=	what month
+ja2zh	自社	=	本公司	自家公司
+ja2en	自社	=	our company
+ja2zh	そういった	=	那樣的	那種
+ja2en	そういった	=	such
+ja2zh	限り	=	限度	只要	範圍
+ja2en	限り	+	limit	as long as	as far as
+ja2zh	試用版	=	試用版
+ja2en	試用版	=	trial version
+ja2zh	口座開設	=	開戶
+ja2en	口座開設	=	opening an account
+ja2zh	抵抗感	=	抗拒感	抵觸
+ja2en	抵抗感	=	resistance	reluctance
+ja2zh	みなさん	=	大家	各位
+ja2en	みなさん	=	everyone	everybody
+ja2zh	まずは	=	首先	先
+ja2en	まずは	=	first	first of all
+ja2zh	何人	=	幾個人	多少人
+ja2en	何人	=	how many people
+ja2zh	福島	=	福島
+ja2en	福島	=	Fukushima
+ja2zh	もちろん	=	當然	梗係
+ja2en	もちろん	=	of course
+ja2zh	もう一つ	=	還有一個	再一個
+ja2en	もう一つ	=	one more	another
+ja2zh	初めて	=	第一次	首次	初次
+ja2en	初めて	=	for the first time	first
+ja2zh	おいしい	=	好吃	好味
+ja2en	おいしい	=	delicious	tasty
+ja2zh	届く	=	送到	收到	到達
+ja2en	届く	=	arrive	reach	be delivered
+ja2zh	口座振替	=	自動轉賬
+ja2en	口座振替	=	direct debit	bank transfer
+ja2zh	ただし	=	但是	不過
+ja2en	ただし	=	however	but
+ja2en	会長	+	chairman	president
+ja2zh	そうした	=	那樣的	那種
+ja2en	そうした	=	such
+ja2zh	なかなか	=	相當	頗	不容易
+ja2en	なかなか	=	quite	rather	not easily
+ja2zh	かなり	=	相當	頗
+ja2en	かなり	=	quite	fairly	considerably
+ja2zh	作る	+	做	製造	作
+ja2zh	詳しい	=	詳細	熟悉
+ja2en	詳しい	=	detailed	familiar with
+ja2zh	あれ	=	那個	嗰個
+ja2en	あれ	=	that
+ja2zh	駅周辺	=	車站附近
+ja2en	駅周辺	=	around the station
+ja2zh	おこなう	=	進行	舉行
+ja2en	おこなう	=	do	carry out
+ja2zh	見える	+	看得見	看起來	好似
+ja2en	見える	+	be visible	seem	look
+ja2zh	なお	=	另外	仍然	更
+ja2en	なお	=	furthermore	still
+ja2zh	多く	=	很多	多數	大量
+ja2en	多く	=	many	much	a lot
+ja2zh	山形	=	山形
+ja2en	山形	=	Yamagata
+ja2zh	宮崎	=	宮崎
+ja2en	宮崎	=	Miyazaki
+ja2zh	使える	=	可以用	能用	好用
+ja2en	使える	=	usable	can use
+ja2zh	驚く	=	驚訝	吃驚	嚇
+ja2en	驚く	=	be surprised	be astonished
+ja2zh	カラダ	=	身體
+ja2en	カラダ	=	body
+ja2zh	御覧	=	看	請看
+ja2en	御覧	=	look	see
+ja2zh	それら	=	那些
+ja2en	それら	=	those	they
+ja2zh	ほとんど	=	幾乎	差唔多	大部分
+ja2en	ほとんど	=	almost	mostly
+ja2zh	全然	=	完全	全然	一點也
+ja2en	全然	=	not at all	completely
+ja2zh	青森	=	青森
+ja2en	青森	=	Aomori
+ja2zh	大分	=	相當	很	大分
+ja2en	大分	=	considerably	quite	Oita
+ja2zh	だから	=	所以
+ja2en	だから	=	so	therefore
+ja2en	台湾	=	Taiwan
+ja2zh	ごらん	=	看	請看
+ja2en	ごらん	=	look	see
+ja2zh	気になる	=	在意	掛心	好奇
+ja2en	気になる	=	be curious about	be bothered by
+ja2zh	なるほど	=	原來如此	明白
+ja2en	なるほど	=	I see	indeed
+ja2zh	次	=	下一個	下次	其次
+ja2en	次	=	next
+ja2zh	サンタ	=	聖誕老人
+ja2en	サンタ	=	Santa
+ja2zh	高知	=	高知
+ja2en	高知	=	Kochi
+ja2zh	他の人	=	別人	其他人
+ja2en	他の人	=	others	other people
+ja2zh	まず	=	首先	先
+ja2en	まず	=	first	first of all
+ja2zh	頭にくる	=	生氣	火滾
+ja2en	頭にくる	=	get angry
+ja2zh	明治	=	明治
+ja2en	明治	=	Meiji
+ja2zh	和歌山	=	和歌山
+ja2en	和歌山	=	Wakayama
+ja2en	毎日	=	every day	daily
+ja2zh	こういった	=	這樣的	這種
+ja2en	こういった	=	such	this kind of
+ja2zh	兵庫	=	兵庫
+ja2en	兵庫	=	Hyogo
+ja2zh	そこで	=	於是	因此
+ja2en	そこで	=	so	then	thereupon
+ja2zh	一方	=	另一方面	一方	一邊
+ja2en	一方	=	on the other hand	one side	while
+ja2zh	ちなみに	=	順帶一提	順便
+ja2en	ちなみに	=	by the way	incidentally
+ja2zh	いただける	=	可以得到	可以
+ja2en	いただける	=	can receive	could you
+ja2zh	古い	=	舊	古老	老
+ja2en	古い	=	old
+ja2zh	かかる	=	花費	需要	掛
+ja2en	かかる	=	take	cost	hang
+ja2zh	何らかの	=	某種	某些
+ja2en	何らかの	=	some	some kind of
+ja2zh	最も	+	最	最為
+ja2zh	かつ	=	而且	並且
+ja2en	かつ	=	and	moreover
+ja2zh	もし	=	如果	假如
+ja2en	もし	=	if
+ja2zh	福井	=	福井
+ja2en	福井	=	Fukui
+ja2zh	つまり	=	即是	也就是說	總之
+ja2en	つまり	=	in other words	that is	in short
+ja2zh	徳島	=	德島
+ja2en	徳島	=	Tokushima
+ja2zh	ほんの	=	僅僅	一點點
+ja2en	ほんの	=	just	mere	only a little
+ja2zh	危機的	=	危急	危機
+ja2en	危機的	=	critical
+ja2zh	楽しめる	=	可以享受	好玩
+ja2en	楽しめる	=	enjoyable	can enjoy
+ja2zh	家庭内	=	家庭內
+ja2en	家庭内	=	domestic	within the family
+ja2zh	わかる	+	明白	理解	了解
+ja2en	わかる	+	understand	know
+ja2en	基本	+	basics	foundation	basis
+ja2zh	自己肯定感	=	自我肯定感	自信
+ja2en	自己肯定感	=	self-esteem
+ja2zh	おお	=	哦	啊
+ja2en	おお	=	oh	wow
+ja2zh	食べる	+	吃	食
+ja2en	食べる	=	eat	have
+ja2zh	ともに	=	一起	共同	同時
+ja2en	ともに	=	together	both	with
+ja2zh	よろしく	=	請多指教	拜託
+ja2en	よろしく	=	nice to meet you	please	regards
+ja2zh	富山	=	富山
+ja2en	富山	=	Toyama
+ja2zh	しょうが	=	薑
+ja2en	しょうが	=	ginger
+ja2zh	とんでもない	=	不像話	哪裏哪裏	離譜
+ja2en	とんでもない	=	outrageous	not at all	absurd
+ja2zh	うれしい	=	開心	高興
+ja2en	うれしい	=	happy	glad
+ja2zh	家庭環境	=	家庭環境
+ja2en	家庭環境	=	family environment
+ja2zh	やる	=	做	給
+ja2en	やる	=	do	give
+ja2zh	聴く	=	聽	聆聽
+ja2en	聴く	=	listen
+ja2zh	愛知	=	愛知
+ja2en	愛知	=	Aichi
+ja2zh	お前	=	你
+ja2en	お前	=	you
+ja2zh	なに	=	什麼	乜嘢
+ja2en	なに	=	what
+ja2en	ずっと	+	all along	all the time	far
+ja2zh	北海道	=	北海道
+ja2en	北海道	=	Hokkaido
+ja2zh	家庭菜園	=	家庭菜園	菜圃
+ja2zh	さらなる	=	進一步的	更多的
+ja2en	さらなる	=	further	additional
+ja2zh	あんな	=	那樣的	咁嘅
+ja2en	あんな	=	such	like that
+ja2zh	そっち	=	那邊	嗰邊
+ja2en	そっち	=	there	that way
+ja2zh	それでも	+	即使如此	不過
+ja2en	それでも	+	even so	still	however
+ja2zh	色味	=	色調	色澤
+ja2en	色味	=	tint	colour tone
+ja2en	今後	+	from now on	in the future	future
+ja2zh	たくさん	=	很多	好多	大量
+ja2en	たくさん	=	a lot	many	plenty
+ja2zh	すみません	=	對不起	唔該	不好意思
+ja2en	すみません	=	excuse me	sorry
+ja2zh	一番	+	最	第一	最好
+ja2en	一番	+	most	first	best
+ja2zh	抵抗力	=	抵抗力
+ja2en	抵抗力	=	resistance	immunity
+ja2zh	そのまま	=	照原樣	就這樣	直接
+ja2en	そのまま	=	as it is	as is	directly
+ja2zh	茨城	=	茨城
+ja2en	茨城	=	Ibaraki
+ja2zh	間違いない	=	沒錯	一定
+ja2en	間違いない	=	no doubt	certainly
+ja2zh	ほぼ	=	幾乎	大致
+ja2en	ほぼ	=	almost	nearly
+ja2zh	ポケモン	=	寶可夢	寵物小精靈
+ja2en	ポケモン	=	Pokemon
+ja2zh	接する	=	接觸	接待	鄰接
+ja2en	接する	=	come into contact	touch	border
+ja2zh	家庭教師	=	補習老師	家教
+ja2en	家庭教師	=	tutor	private tutor
+ja2zh	それぞれ	=	各自	分別
+ja2en	それぞれ	=	each	respectively
+ja2zh	激しい	=	激烈	劇烈
+ja2en	激しい	=	intense	violent	fierce
+ja2zh	色鮮やか	=	色彩鮮艷
+ja2en	色鮮やか	=	colourful	vivid
+ja2zh	幅広い	=	廣泛	寬
+ja2zh	こんばんは	=	晚上好	晚安
+ja2en	こんばんは	=	good evening
+ja2zh	人気	+	人氣	受歡迎
+ja2en	人気	+	popularity	popular
+ja2zh	東京駅	=	東京站
+ja2en	東京駅	=	Tokyo Station
+ja2zh	おかしい	=	奇怪	可笑
+ja2en	おかしい	=	strange	funny
+ja2zh	ゆっくり	=	慢慢	從容
+ja2en	ゆっくり	=	slowly	leisurely
+ja2zh	同じもの	=	同一樣東西
+ja2en	同じもの	=	the same thing
+ja2zh	定める	=	制定	規定	決定
+ja2en	定める	+	establish	set	stipulate
+ja2zh	しかも	=	而且	況且
+ja2en	しかも	=	moreover	besides
+ja2zh	家庭裁判所	=	家事法庭
+ja2en	家庭裁判所	=	family court
+ja2zh	まさかの	=	萬萬想不到的	意想不到的
+ja2en	まさかの	=	unexpected
+ja2zh	さて	=	那麼	好了
+ja2en	さて	=	well	now
+ja2zh	自己成長	=	自我成長
+ja2en	自己成長	=	personal growth
+ja2zh	このまま	=	就這樣	照現在這樣
+ja2en	このまま	=	as it is	like this
+ja2zh	おはよう	=	早晨	早安
+ja2en	おはよう	=	good morning
+ja2zh	では	+	那麼	那
+ja2zh	いかなる	=	任何	怎樣的
+ja2en	いかなる	=	any	whatever
+ja2zh	何分	=	幾分鐘
+ja2en	何分	=	how many minutes
+ja2zh	東京都	=	東京都
+ja2en	東京都	=	Tokyo	Tokyo Metropolis
+ja2zh	プロ	=	專業	職業	專家
+ja2en	プロ	=	professional	pro
+ja2zh	タン	=	舌	牛脷
+ja2en	タン	=	tongue
+ja2zh	どこでも	=	到處	任何地方
+ja2en	どこでも	=	anywhere	everywhere
+ja2zh	佐賀	=	佐賀
+ja2en	佐賀	=	Saga
+ja2zh	東京都内	=	東京都內
+ja2en	東京都内	=	within Tokyo
+ja2en	時間帯	=	time slot	time of day
+ja2zh	我々	=	我們	我哋
+ja2en	我々	=	we	us
+ja2zh	今まで	=	至今	到現在為止
+ja2en	今まで	=	until now	so far
+ja2zh	非常	=	緊急	非常
+ja2en	非常	=	emergency
+ja2zh	群馬	=	群馬
+ja2en	群馬	=	Gunma
+ja2zh	シンデレラ	=	灰姑娘
+ja2zh	付く	=	附著	黏	跟隨
+ja2en	付く	=	stick	be attached	come with
+ja2zh	山梨	=	山梨
+ja2en	山梨	=	Yamanashi
+ja2zh	まあ	=	嗯	還好	算了
+ja2en	まあ	=	well	oh well
+ja2zh	抵抗値	=	電阻值
+ja2en	抵抗値	=	resistance value
+ja2zh	これだけ	=	這麼多	只有這些
+ja2en	これだけ	=	this much	only this
+ja2zh	出す	=	拿出	交出	發出
+ja2en	出す	=	take out	submit	send
+ja2zh	いい感じ	=	感覺不錯
+ja2en	いい感じ	=	nice	good feeling
+ja2zh	言える	=	可以說
+ja2en	言える	=	can say
+ja2zh	早い	=	早	快
+ja2en	早い	=	early	fast
+ja2zh	やはり	=	果然	還是
+ja2en	やはり	=	as expected	after all
+ja2zh	ごめん	=	對不起	唔好意思
+ja2en	ごめん	=	sorry
+ja2zh	三重	=	三重
+ja2en	三重	=	Mie
+ja2zh	自己負担	=	自付	自行負擔
+ja2en	自己負担	=	out-of-pocket	self-pay
+ja2zh	ほんと	=	真的
+ja2en	ほんと	=	really	true
+ja2zh	仕様変更	=	規格變更
+ja2en	仕様変更	=	specification change
+ja2en	議員	+	member of parliament	legislator	congressman
+ja2zh	ちゃんと	=	好好地	認真	妥當
+ja2en	ちゃんと	=	properly	neatly
+ja2zh	気づく	=	發覺	察覺	注意到
+ja2en	気づく	=	notice	realize
+ja2zh	口座番号	=	戶口號碼	賬號
+ja2en	口座番号	=	account number
+ja2zh	女子会	=	女生聚會
+ja2en	女子会	=	girls' get-together
+ja2zh	何杯	=	幾杯
+ja2en	何杯	=	how many cups
+ja2zh	焼く	+	燒	烤	焗
+ja2en	焼く	+	grill	bake	burn
+ja2zh	まだまだ	=	還	仍然	還差得遠
+ja2en	まだまだ	=	still	not yet
+ja2zh	悲しい	=	悲傷	傷心
+ja2en	悲しい	=	sad
+ja2zh	結構	=	相當	頗	可以
+ja2en	結構	=	quite	fairly	fine
+ja2zh	もしくは	=	或者
+ja2en	もしくは	=	or
+ja2zh	あるいは	=	或者	或許
+ja2en	あるいは	=	or	perhaps
+ja2zh	栃木	=	栃木
+ja2en	栃木	=	Tochigi
+ja2zh	頂く	+	收下	得到	吃
+ja2zh	もうひとつ	=	還有一個
+ja2en	もうひとつ	=	one more	another
+ja2zh	岐阜	=	岐阜
+ja2en	岐阜	=	Gifu
+ja2zh	おめでとうございます	=	恭喜
+ja2en	おめでとうございます	=	congratulations
+ja2zh	ノーベル	=	諾貝爾
+ja2en	ノーベル	=	Nobel
+ja2zh	やっぱり	=	果然	還是
+ja2en	やっぱり	=	as expected	after all
+ja2zh	目指す	=	目標	爭取
+ja2en	目指す	=	aim for	aim at
+ja2zh	山口	=	山口
+ja2en	山口	=	Yamaguchi
+ja2zh	どんどん	=	接連不斷	越來越
+ja2en	どんどん	=	rapidly	steadily	one after another
+ja2zh	トヨタ	=	豐田
+ja2en	トヨタ	=	Toyota
+ja2zh	宮城	=	宮城
+ja2en	宮城	=	Miyagi
+ja2zh	担う	=	承擔	擔負
+ja2en	担う	=	bear	shoulder
+ja2zh	会う	=	見面	遇見	見
+ja2zh	そもそも	=	本來	說到底
+ja2en	そもそも	=	in the first place	to begin with
+ja2zh	しばらく	=	一會兒	暫時	好耐
+ja2en	しばらく	=	for a while	a while
+ja2zh	とりあえず	=	暫且	總之	先
+ja2en	とりあえず	=	for now	first	anyway
+ja2zh	出会う	+	遇見	碰到	認識
+ja2zh	あそこ	=	那裏	嗰度
+ja2en	あそこ	=	over there	there
+ja2zh	さあ	=	來吧	好啦
+ja2en	さあ	=	come on	well
+ja2zh	駅構内	=	車站內
+ja2en	駅構内	=	inside the station
+ja2zh	いろいろ	=	各種	各式各樣
+ja2en	いろいろ	=	various
+ja2zh	自己表現	=	自我表現
+ja2zh	チャン	-
+ja2en	チャン	-
+ja2zh	自己判断	=	自行判斷
+ja2en	自己判断	=	own judgment
+ja2zh	お疲れ様	=	辛苦了
+ja2en	お疲れ様	=	good work	thanks for your work
+ja2zh	やさしい	=	溫柔	容易
+ja2en	やさしい	=	kind	gentle	easy
+ja2zh	咲く	=	開花	開
+ja2en	咲く	=	bloom	blossom
+ja2zh	大阪市	=	大阪市
+ja2en	大阪市	=	Osaka
+ja2zh	近づく	=	接近	靠近
+ja2en	近づく	=	approach	get closer
+ja2zh	探す	=	找	尋找	搵
+ja2en	探す	=	look for	search
+ja2zh	自己評価	=	自我評價
+ja2en	自己評価	=	self-evaluation
+ja2zh	鳥取	=	鳥取
+ja2en	鳥取	=	Tottori
+ja2zh	細かい	=	細	細緻	詳細
+ja2en	細かい	+	fine	detailed	small
+ja2zh	よいお年	=	新年快樂
+ja2en	よいお年	=	happy new year
+ja2zh	皆さん	=	大家	各位
+ja2en	皆さん	=	everyone	everybody
+ja2zh	ほか	=	其他	另外
+ja2en	ほか	=	other	else	except
+ja2zh	うーん	=	嗯
+ja2en	うーん	=	hmm
+ja2zh	愛媛	=	愛媛
+ja2en	愛媛	=	Ehime
+ja2zh	使用感	=	使用感
+ja2en	使用感	=	feel	usability
+ja2zh	大変	=	非常	很辛苦	不得了
+ja2en	大変	=	very	tough	terrible
+ja2zh	明るい	=	明亮	開朗	光明
+ja2en	明るい	=	bright	cheerful
+ja2zh	通う	=	往返	上學	定期去
+ja2en	通う	=	commute	attend	go to regularly
+ja2zh	総理	=	總理	首相
+ja2zh	何語	=	什麼語言
+ja2en	何語	=	what language
+ja2en	近く	+	nearby	near	soon
+ja2zh	期間内	=	期間內
+ja2en	期間内	=	within the period
+ja2zh	赤い	=	紅	紅色
+ja2en	赤い	=	red
+ja2zh	ある程度	=	某程度	一定程度
+ja2en	ある程度	=	to some extent
+ja2zh	複数	+	多個	複數
+ja2en	複数	+	multiple	plural
+ja2zh	何方	=	哪位	哪邊
+ja2en	何方	=	who	which way
+ja2zh	反する	=	違反	相反
+ja2en	反する	+	go against	violate	contrary to
+ja2zh	皆様	=	各位	大家
+ja2en	皆様	=	everyone	ladies and gentlemen
+ja2zh	懐かしい	=	懷念	令人懷念
+ja2en	懐かしい	=	nostalgic	dear old
+ja2zh	どうぞ	=	請
+ja2en	どうぞ	=	please	go ahead
+ja2zh	ちょうだい	=	給我	請給
+ja2en	ちょうだい	=	please give me
+ja2zh	コチラ	=	這邊	這裏
+ja2en	コチラ	=	here	this way
+ja2zh	いいところ	=	好地方	優點
+ja2en	いいところ	=	good place	good point
+ja2zh	え	=	欸	咦
+ja2en	え	=	eh	huh
+ja2zh	なので	=	所以	因此
+ja2en	なので	=	so	therefore
+ja2zh	よりよい	=	更好
+ja2en	よりよい	=	better
+ja2zh	うわ	=	哇
+ja2en	うわ	=	wow	whoa
+ja2zh	すでに	=	已經
+ja2en	すでに	=	already
+ja2zh	状況下	=	情況下
+ja2en	状況下	=	under the circumstances
+ja2zh	似合う	+	適合	相襯	襯
+ja2en	似合う	+	suit	look good on	match
+ja2zh	香川	=	香川
+ja2en	香川	=	Kagawa
+ja2zh	有難う	+	多謝	謝謝
+ja2zh	もう少し	=	再一點	多一點
+ja2en	もう少し	=	a little more	a bit more
+ja2zh	ごめんなさい	=	對不起
+ja2en	ごめんなさい	=	sorry	I'm sorry
+ja2zh	格好良い	=	帥	好看	型
+ja2en	格好良い	=	cool	good-looking
+ja2zh	こんなに	=	這麼	咁
+ja2en	こんなに	=	so	this much
+ja2zh	それだけ	=	只有那些	那麼多
+ja2en	それだけ	=	that much	only that
+ja2zh	江戸	=	江戶
+ja2en	江戸	=	Edo
+ja2en	理事	+	director	board member
+ja2zh	効く	=	有效	見效
+ja2en	効く	=	be effective	work
+ja2zh	知事	=	知事	縣長
+ja2zh	家庭的	=	家庭的	顧家
+ja2en	家庭的	=	domestic	homely
+ja2zh	ジャパン	=	日本
+ja2en	ジャパン	=	Japan
+ja2zh	自己主張	=	自我主張
+ja2zh	全部	=	全部	所有
+ja2en	全部	=	all	everything
+ja2zh	はじめまして	=	初次見面
+ja2en	はじめまして	=	nice to meet you	how do you do
+ja2zh	いや	=	不	不是
+ja2en	いや	=	no	well
+ja2zh	とにかく	=	總之	反正
+ja2en	とにかく	=	anyway	in any case
+ja2zh	ぼく	=	我
+ja2en	ぼく	=	I	me
+ja2zh	1つ	=	一個
+ja2en	1つ	=	one
+ja2zh	たとえば	=	例如	譬如
+ja2en	たとえば	=	for example
+ja2zh	家庭の事情	=	家庭原因	家事
+ja2en	家庭の事情	=	family reasons
+ja2zh	何秒	=	幾秒
+ja2en	何秒	=	how many seconds
+ja2zh	生きる	=	生存	活	生活
+ja2en	生きる	=	live	survive
+ja2zh	まさに	=	正是	的確	恰恰
+ja2en	まさに	=	exactly	precisely	just
+ja2zh	アジア	=	亞洲
+ja2en	アジア	=	Asia
+ja2zh	まったく	=	完全	簡直	真是
+ja2en	まったく	=	completely	at all	really
+ja2en	その後	+	after that	afterwards	later
+ja2zh	わずか	=	僅僅	少許	稍微
+ja2en	わずか	=	only	slight	a few
+ja2zh	石川	=	石川
+ja2en	石川	=	Ishikawa
+ja2zh	キリスト	=	基督
+ja2en	キリスト	=	Christ
+ja2zh	掲げる	=	舉起	揭示	掛出
+ja2en	掲げる	=	put up	hold up	raise
+ja2zh	凄い	+	厲害	驚人	犀利
+ja2zh	先輩	=	前輩	師兄	學長
+ja2en	先輩	=	senior	upperclassman
+ja2zh	たっぷり	=	充分	滿滿
+ja2en	たっぷり	=	plenty	fully
+ja2zh	ヨーロッパ	=	歐洲
+ja2en	ヨーロッパ	=	Europe
+ja2zh	気軽	=	輕鬆	隨意
+ja2en	気軽	=	casual	easy	feel free
+ja2zh	味わう	=	品嚐	體驗	體會
+ja2en	味わう	=	taste	savour	experience
+ja2zh	何時	=	幾點	什麼時候
+ja2en	何時	=	what time	when
+ja2zh	みなさま	=	各位	大家
+ja2en	みなさま	=	everyone	ladies and gentlemen
+ja2zh	先に	+	先	之前
+ja2zh	いいえ	=	不	不是
+ja2en	いいえ	=	no
+ja2zh	あー	=	啊
+ja2en	あー	=	ah
+ja2zh	なんと	=	竟然	多麼
+ja2en	なんと	=	what	surprisingly
+ja2zh	以降	=	以後	之後
+ja2en	以降	=	after	since	onward
+ja2zh	つながる	=	連接	相連	聯繫
+ja2en	つながる	=	connect	be linked	lead to
+ja2zh	それで	=	所以	於是
+ja2en	それで	=	so	and then
+ja2zh	バッハ	=	巴赫
+ja2en	バッハ	=	Bach
+ja2zh	かける	=	掛	打電話	花
+ja2en	かける	=	hang	call	spend
+ja2zh	日常	=	日常
+ja2en	日常	=	daily life	everyday
+ja2zh	いかが	=	如何	怎樣
+ja2en	いかが	=	how about	how
+ja2zh	めっちゃ	=	非常	超	好
+ja2en	めっちゃ	=	very	super
+ja2zh	準ずる	=	依照	按照
+ja2zh	発する	=	發出	發	散發
+ja2en	発する	=	emit	utter	issue
+ja2zh	公式	=	官方	正式	公式
+ja2en	公式	=	official	formula
+ja2zh	頼り	=	依靠	依賴	靠山
+ja2en	頼り	=	reliance	dependence
+ja2zh	便利	+	方便	便利
+ja2zh	女子生徒	=	女學生
+ja2zh	自己破産	=	個人破產
+ja2en	自己破産	=	personal bankruptcy
+ja2zh	きっと	=	一定	必定
+ja2en	きっと	=	surely	certainly
+ja2zh	4月	=	四月
+ja2en	4月	=	April
+ja2zh	厚生労働省	=	厚生勞動省
+ja2en	厚生労働省	=	Ministry of Health
+ja2zh	さいたま	=	埼玉
+ja2en	さいたま	=	Saitama
+ja2zh	2つ	=	兩個
+ja2en	2つ	=	two
+ja2zh	寒い	+	冷	凍
+ja2zh	家庭用	=	家用
+ja2en	家庭用	=	household	for home use
+ja2zh	はっきり	=	清楚	明確
+ja2en	はっきり	=	clearly
+ja2zh	一日	=	一天	一日
+ja2en	一日	=	a day	one day
+ja2zh	怪しい	=	可疑	奇怪
+ja2en	怪しい	=	suspicious	strange
+ja2zh	危機意識	=	危機意識
+ja2en	危機意識	=	sense of crisis
+ja2zh	見つける	=	找到	發現	搵到
+ja2en	見つける	=	find	discover
+ja2zh	一度	=	一次	一度
+ja2zh	関東	=	關東
+ja2en	関東	=	Kanto
+ja2zh	日々	=	每天	日子
+ja2en	日々	=	every day	days
+ja2zh	ありがたい	=	感激	難得	值得感謝
+ja2en	ありがたい	=	grateful	thankful
+ja2zh	再度	=	再次
+ja2en	再度	=	again
+ja2zh	自己管理	=	自我管理
+ja2en	自己管理	=	self-management
+ja2zh	さまざま	=	各式各樣	各種
+ja2en	さまざま	=	various
+ja2zh	自己実現	=	自我實現
+ja2zh	あっち	=	那邊	嗰邊
+ja2en	あっち	=	over there
+ja2zh	いい人	=	好人
+ja2en	いい人	=	good person
+ja2zh	京都市	=	京都市
+ja2en	京都市	=	Kyoto
+ja2zh	次に	=	其次	接著
+ja2en	次に	=	next	secondly
+ja2zh	もともと	=	本來	原本
+ja2en	もともと	=	originally
+ja2zh	あっ	=	啊
+ja2en	あっ	=	oh	ah
+ja2zh	地震保険	=	地震保險
+ja2en	地震保険	=	earthquake insurance
+ja2zh	ディズニー	=	迪士尼
+ja2en	ディズニー	=	Disney
+ja2zh	家庭料理	=	家常菜
+ja2en	家庭料理	=	home cooking
+ja2zh	昔	+	以前	從前	過去
+ja2zh	つける	=	裝上	打開	塗
+ja2en	つける	=	attach	turn on	apply
+ja2zh	はじめ	=	開始	最初
+ja2en	はじめ	=	beginning	start
+ja2zh	上げる	=	提高	舉起	給
+ja2en	上げる	=	raise	give	lift
+ja2zh	自己啓発	=	自我啟發	自我提升
+ja2en	自己啓発	=	self-improvement
+ja2zh	ようこそ	=	歡迎
+ja2en	ようこそ	=	welcome
+ja2zh	一人	=	一個人	獨自
+ja2en	一人	=	one person	alone
+ja2zh	声かけ	=	打招呼	搭話
+ja2en	声かけ	=	calling out	greeting
+ja2zh	もしか	=	也許	或者
+ja2en	もしか	=	perhaps	maybe
+ja2zh	払う	=	付	支付	拂
+ja2en	払う	=	pay	brush off
+ja2zh	コツ	=	竅門	訣竅
+ja2en	コツ	=	knack	trick
+ja2zh	岩手	=	岩手
+ja2en	岩手	=	Iwate
+ja2zh	それに	=	而且	再說
+ja2en	それに	=	besides	moreover
+ja2zh	島根	=	島根
+ja2en	島根	=	Shimane
+ja2zh	入れる	=	放入	放進	加入
+ja2en	入れる	=	put in	insert	include
+ja2zh	ナポレオン	=	拿破崙
+ja2zh	恥ずかしい	+	害羞	尷尬	丟臉
+ja2en	恥ずかしい	=	embarrassed	ashamed
+ja2zh	機械翻訳	=	機器翻譯
+ja2zh	なんで	=	為什麼	點解
+ja2en	なんで	=	why
+ja2zh	3月	=	三月
+ja2en	3月	=	March
+ja2zh	あくまで	=	到底	始終	畢竟
+ja2en	あくまで	=	to the end	strictly	only
+ja2zh	まるで	=	簡直	好像
+ja2en	まるで	=	just like	as if
+ja2zh	なれる	=	習慣	可以成為
+ja2en	なれる	=	get used to	can become
+ja2en	確認	+	confirm	check	confirmation
+ja2zh	一方で	=	另一方面
+ja2en	一方で	=	on the other hand
+ja2zh	痛い	+	痛	疼
+ja2zh	木の枝	=	樹枝
+ja2en	木の枝	=	branch	tree branch
+ja2zh	あまりに	=	太	過於
+ja2en	あまりに	=	too	excessively
+ja2zh	先	=	前面	先	未來
+ja2en	先	=	ahead	tip	future
+ja2zh	東大	=	東京大學
+ja2en	東大	=	University of Tokyo
+ja2zh	抵抗性	=	抵抗性	耐性
+ja2en	抵抗性	=	resistance	resistant
+ja2zh	家庭生活	=	家庭生活
+ja2en	家庭生活	=	family life
+ja2zh	そうですね	=	是啊	對呀
+ja2en	そうですね	=	that's right	well
+ja2zh	寂しい	=	寂寞	孤單
+ja2en	寂しい	=	lonely
+ja2zh	自衛隊	=	自衛隊
+ja2en	自衛隊	=	Self-Defense Forces
+ja2zh	3つ	=	三個
+ja2en	3つ	=	three
+ja2zh	ひとつ	=	一個
+ja2en	ひとつ	=	one
+ja2zh	やや	=	稍微	有點
+ja2en	やや	=	slightly	somewhat
+ja2zh	あんまり	=	不太	太
+ja2en	あんまり	=	not very	too much
+ja2zh	自己嫌悪	=	自我厭惡
+ja2zh	それとも	=	還是	或者
+ja2en	それとも	=	or
+ja2zh	丁寧	=	有禮貌	細心	客氣
+ja2en	丁寧	=	polite	careful
+ja2zh	普段	=	平時	平常
+ja2en	普段	=	usually	normally
+ja2zh	ふさわしい	=	適合	相稱
+ja2en	ふさわしい	=	suitable	appropriate
+ja2zh	パリ	=	巴黎
+ja2en	パリ	=	Paris
+ja2en	欲しい	=	want
+ja2zh	落ち着く	=	冷靜	平靜	安定
+ja2en	落ち着く	=	calm down	settle down
+ja2zh	ホンダ	=	本田
+ja2en	ホンダ	=	Honda
+ja2zh	見せる	=	展示	顯示
+ja2en	見せる	=	show
+ja2zh	大好き	=	很喜歡	最愛
+ja2en	大好き	=	love	really like
+ja2zh	そんなに	=	那麼	咁
+ja2en	そんなに	=	that much	so
+ja2zh	大丈夫	=	沒問題	沒事	不要緊
+ja2en	大丈夫	=	okay	fine	all right
+ja2zh	当日	=	當日	當天
+ja2en	当日	=	that day	on the day
+ja2zh	ほしい	=	想要
+ja2en	ほしい	=	want
+ja2zh	招く	+	招待	邀請	引起
+ja2en	招く	+	invite	cause
+ja2zh	もらう	=	得到	收到
+ja2en	もらう	=	receive	get
+ja2zh	恐ろしい	=	可怕
+ja2en	恐ろしい	=	terrible	frightening
+ja2zh	途中	=	途中	中途
+ja2en	途中	=	on the way	halfway
+ja2zh	あちら	=	那邊	那位
+ja2en	あちら	=	over there	that way
+ja2zh	柔らかい	=	柔軟	軟
+ja2en	柔らかい	=	soft
+ja2zh	温かい	=	溫暖	暖
+ja2en	温かい	=	warm
+ja2zh	あいつ	=	那傢伙	佢
+ja2en	あいつ	=	that guy
+ja2zh	迷う	+	迷路	猶豫
+ja2en	迷う	+	get lost	hesitate
+ja2zh	いきなり	=	突然
+ja2en	いきなり	=	suddenly
+ja2zh	ビデオ	+	影片	錄影	視頻
+ja2zh	パソコン	=	電腦	個人電腦	手提電腦
+ja2en	パソコン	=	PC	personal computer	computer
+ja2zh	スマホ	=	智能手機	手機
+ja2en	スマホ	=	smartphone
+ja2zh	ダウンロード	=	下載
+ja2en	ダウンロード	=	download
+ja2zh	アップロード	=	上載	上傳
+ja2en	アップロード	=	upload
+ja2zh	ジャガイモ	=	薯仔	馬鈴薯
+ja2en	ジャガイモ	=	potato
+ja2zh	ボールペン	=	原子筆
+ja2en	ボールペン	=	ballpoint pen
+ja2zh	消しゴム	+	擦膠	橡皮
+ja2en	消しゴム	+	eraser	rubber eraser
+zh2ja	質素	=	品質	質
+zh2en	教書	+	teach	teaching
+zh2ja	教書	+	教える	教職
+zh2en	嗰日	+	that day
+zh2ja	嗰日	+	その日
+zh2en	聽講	=	hear	I heard	reportedly
+zh2ja	聽講	=	聞くところによると	聞く
+zh2en	聖經	=	Bible	Scripture
+zh2ja	聖經	=	聖書	バイブル
+zh2en	黐線	=	crazy	nuts	insane
+zh2ja	黐線	=	頭がおかしい	馬鹿
+zh2en	男仔	=	boy
+zh2ja	男仔	=	男の子	少年
+zh2en	傾偈	=	chat	talk
+zh2ja	傾偈	=	話す	おしゃべり	雑談
+zh2en	正版	+	genuine	licensed
+zh2ja	正版	+	正規品	正規版
+zh2en	澳洲	=	Australia
+zh2ja	澳洲	=	オーストラリア
+zh2en	嗰樣	+	that one	that thing
+zh2ja	嗰樣	+	それ	あれ
+zh2en	阿哥	=	elder brother	brother
+zh2ja	阿哥	=	兄	お兄さん
+zh2en	寧願	=	would rather	prefer
+zh2ja	寧願	=	むしろ	寧ろ
+zh2en	三千	+	three thousand
+zh2ja	三千	+	三千
+zh2en	得罪	=	offend
+zh2ja	得罪	=	怒らせる	気を悪くさせる
+zh2en	冇錯	=	right	that's right	correct
+zh2ja	冇錯	=	その通り	正しい
+zh2en	鐘頭	=	hour
+zh2ja	鐘頭	=	時間
+zh2en	有陣時	=	sometimes
+zh2ja	有陣時	=	時々	時には
+zh2en	家姐	=	elder sister	sister
+zh2ja	家姐	=	姉	お姉さん
+zh2en	遲啲	=	later
+zh2ja	遲啲	=	後で
+zh2en	阿婆	+	grandma	old woman
+zh2ja	阿婆	+	おばあさん	お婆さん
+zh2en	上嚟	+	come up
+zh2ja	上嚟	+	上がって来る
+zh2en	話時話	=	by the way
+zh2ja	話時話	=	ところで
+zh2en	老豆	+	dad	father
+zh2ja	老豆	+	お父さん	父
+zh2en	十一	=	eleven
+zh2ja	十一	=	十一
+zh2en	搞錯	=	make a mistake	mistaken
+zh2ja	搞錯	=	間違える	勘違い
+zh2en	早餐	=	breakfast
+zh2ja	早餐	=	朝食	朝ご飯
+zh2en	屯門	+	Tuen Mun
+zh2ja	屯門	+	屯門
+zh2en	入嚟	=	come in
+zh2ja	入嚟	=	入って来る	入る
+zh2en	普通話	+	Mandarin	Putonghua
+zh2ja	普通話	+	中国語	標準中国語
+zh2en	聖誕	=	Christmas
+zh2ja	聖誕	=	クリスマス
+zh2en	突然間	=	suddenly
+zh2ja	突然間	=	突然	急に
+zh2en	出邊	+	outside
+zh2ja	出邊	+	外
+zh2en	上年	=	last year
+zh2ja	上年	=	去年	昨年
+zh2en	倫敦	=	London
+zh2ja	倫敦	=	ロンドン
+zh2en	邊啲	+	which	which ones
+zh2ja	邊啲	+	どれ	どの
+zh2en	鐘意	+	like
+zh2ja	鐘意	+	好き	好む
+zh2en	碼頭	=	pier	dock	wharf
+zh2ja	碼頭	=	埠頭	桟橋	波止場
+zh2en	十二	=	twelve
+zh2ja	十二	=	十二
+zh2en	落嚟	=	come down
+zh2ja	落嚟	=	降りて来る	下りる
+zh2en	冷氣	=	air conditioning
+zh2ja	冷氣	=	エアコン	冷房
+zh2en	一萬	=	ten thousand
+zh2ja	一萬	=	一万	万
+zh2en	粗口	=	swearing	foul language
+zh2ja	粗口	=	汚い言葉	悪態
+zh2en	小豬	=	piglet
+zh2ja	小豬	=	子豚
+zh2en	沙律	=	salad
+zh2ja	沙律	=	サラダ
+zh2en	費事	=	not bother	can't be bothered
+zh2ja	費事	=	面倒	面倒くさい
+zh2en	琴日	=	yesterday
+zh2ja	琴日	=	昨日
+zh2en	越嚟越	=	more and more	increasingly
+zh2ja	越嚟越	=	ますます	益々
+zh2en	失業	=	unemployment	unemployed
+zh2ja	失業	=	失業
+zh2en	試過	=	have tried	once
+zh2ja	試過	=	したことがある	一度
+zh2en	業主	=	landlord	owner
+zh2ja	業主	=	家主	大家	所有者
+zh2en	不嬲	=	always
+zh2ja	不嬲	=	ずっと	前から
+zh2en	唱歌	=	sing
+zh2ja	唱歌	=	歌う
+zh2en	冇用	=	useless
+zh2ja	冇用	=	役に立たない	無駄
+zh2en	慶祝	=	celebrate
+zh2ja	慶祝	=	祝う	祝賀
+zh2en	搵工	+	look for a job
+zh2ja	搵工	+	職探し	仕事を探す
+zh2en	令到	=	cause	make
+zh2ja	令到	=	させる
+zh2en	上水	=	Sheung Shui
+zh2ja	上水	=	上水
+zh2en	電視台	=	TV station
+zh2ja	電視台	=	テレビ局
+zh2en	男朋友	=	boyfriend
+zh2ja	男朋友	=	彼氏	ボーイフレンド
+zh2en	幾耐	+	how long
+zh2ja	幾耐	+	どのくらい
+zh2en	好多人	+	many people
+zh2ja	好多人	+	多くの人
+zh2en	舊年	+	last year
+zh2ja	舊年	+	去年	昨年
+zh2en	音響	=	sound system	audio	stereo
+zh2ja	音響	=	音響	オーディオ
+zh2en	透過	=	through	via
+zh2ja	透過	=	通して	通じて
+zh2en	毫子	=	ten cents	coin
+zh2ja	毫子	=	十セント	小銭
+zh2en	出街	=	go out
+zh2ja	出街	=	出かける	外出
+zh2en	樓下	=	downstairs
+zh2ja	樓下	=	階下	下の階
+zh2en	耶穌	=	Jesus
+zh2ja	耶穌	=	イエス	キリスト
+zh2en	核突	=	disgusting	ugly
+zh2ja	核突	=	気持ち悪い	醜い
+zh2en	好人	=	good person
+zh2ja	好人	=	善人	いい人
+zh2en	琴晚	+	last night
+zh2ja	琴晚	+	昨夜	昨晩
+zh2en	直頭	=	simply	downright
+zh2ja	直頭	=	まさに	本当に
+zh2en	拜拜	=	bye	goodbye
+zh2ja	拜拜	=	バイバイ	さようなら
+zh2en	純粹	=	purely	pure
+zh2ja	純粹	=	純粋	単に
+zh2en	澳門	=	Macau
+zh2ja	澳門	=	マカオ
+zh2en	阿爸	+	dad	father
+zh2ja	阿爸	+	お父さん	父
+zh2en	做咩	+	why	what for
+zh2ja	做咩	+	なぜ	何をする
+zh2en	諗住	=	plan to	intend to
+zh2ja	諗住	=	つもり	予定
+zh2en	返屋企	=	go home
+zh2ja	返屋企	=	帰宅	家に帰る
+zh2en	諗法	=	idea	thought
+zh2ja	諗法	=	考え	考え方
+zh2en	機票	=	air ticket	plane ticket
+zh2ja	機票	=	航空券
+zh2en	質素	=	quality
+zh2ja	質素	=	品質	質
+zh2en	搞掂	=	done	sorted
+zh2ja	搞掂	=	片付く	終わる
+zh2en	試下	=	try
+zh2ja	試下	=	試す	やってみる
+zh2en	好食	=	delicious	tasty
+zh2ja	好食	=	おいしい	美味しい
+zh2en	做人	+	behave	be a person
+zh2ja	做人	+	生き方	人として
+zh2en	好聽	+	nice to hear	pleasant
+zh2ja	好聽	+	聞きやすい	耳に心地よい
+zh2en	一個人	=	alone	by oneself
+zh2ja	一個人	=	一人	独りで
+zh2en	喺邊度	+	where
+zh2ja	喺邊度	+	どこ
+zh2en	上堂	+	go to class	attend class
+zh2ja	上堂	+	授業に出る
+zh2en	太過	=	too	excessively
+zh2ja	太過	=	過ぎる	あまりに
+zh2en	屋企人	=	family
+zh2ja	屋企人	=	家族
+zh2en	比起	+	compared with
+zh2ja	比起	+	に比べて	より
+zh2en	冇乜	+	not much	nothing much
+zh2ja	冇乜	+	あまり	特に
+zh2en	部份	=	part	portion
+zh2ja	部份	=	部分	一部
+zh2en	朝頭早	=	morning
+zh2ja	朝頭早	=	朝
+zh2en	電芯	=	battery
+zh2ja	電芯	=	電池	バッテリー
+zh2en	成個	+	whole	the whole
+zh2ja	成個	+	全部	全体
+zh2en	名牌	=	brand name	designer brand
+zh2ja	名牌	=	ブランド	ブランド品
+zh2en	排隊	=	queue	line up
+zh2ja	排隊	=	並ぶ	行列
+zh2en	無端端	+	for no reason
+zh2ja	無端端	+	訳もなく	理由もなく
+zh2en	冇事	=	it's okay	nothing wrong
+zh2ja	冇事	=	大丈夫	何でもない
+zh2en	旺角	+	Mong Kok
+zh2ja	旺角	+	旺角
+zh2en	都未	=	not yet
+zh2ja	都未	=	まだ
+zh2en	嚟到	=	arrive
+zh2ja	嚟到	=	着く	到着
+zh2en	幾百	+	several hundred
+zh2ja	幾百	+	数百
+zh2en	劇情	=	plot	storyline
+zh2ja	劇情	=	筋	ストーリー	あらすじ
+zh2en	將會	=	will
+zh2ja	將會	=	だろう	予定
+zh2en	日文	=	Japanese
+zh2ja	日文	=	日本語
+zh2en	登記	=	register	registration
+zh2ja	登記	=	登録	登記
+zh2en	題目	=	question	topic	title
+zh2ja	題目	=	問題	題目
+zh2en	小朋友	=	kid	child
+zh2ja	小朋友	=	子供	子ども
+zh2en	土瓜灣	+	To Kwa Wan
+zh2ja	土瓜灣	+	土瓜湾
+zh2en	特登	=	on purpose	deliberately
+zh2ja	特登	=	わざと	わざわざ
+zh2en	巴西	=	Brazil
+zh2ja	巴西	=	ブラジル
+zh2en	咁上下	=	about	roughly
+zh2ja	咁上下	=	くらい	大体
+zh2en	舖頭	=	shop	store
+zh2ja	舖頭	=	店
+zh2en	十幾	=	over ten	teens
+zh2ja	十幾	=	十数
+zh2en	禮拜六	=	Saturday
+zh2ja	禮拜六	=	土曜日
+zh2en	年份	=	year
+zh2ja	年份	=	年	年度
+zh2en	閣下	+	your excellency	you
+zh2ja	閣下	+	閣下	貴方
+zh2en	資訊	=	information
+zh2ja	資訊	=	情報
+zh2en	仆街	=	bastard	damn
+zh2ja	仆街	=	くそ	畜生
+zh2en	鏡頭	=	lens	shot	camera
+zh2ja	鏡頭	=	レンズ	カメラ	シーン
+zh2en	幾點	+	what time
+zh2ja	幾點	+	何時
+zh2en	沙田	=	Sha Tin
+zh2ja	沙田	=	沙田
+zh2en	上環	=	Sheung Wan
+zh2ja	上環	=	上環
+zh2en	硬係	=	always	just
+zh2ja	硬係	=	どうしても	いつも
+zh2en	補習	=	tutoring	tuition class
+zh2ja	補習	=	補習	塾
+zh2en	鄉下	=	countryside	hometown
+zh2ja	鄉下	=	田舎	故郷
+zh2en	幫襯	=	patronize	buy from
+zh2ja	幫襯	=	買う	利用する	贔屓
+zh2en	二千	+	two thousand
+zh2ja	二千	+	二千
+zh2en	二百	=	two hundred
+zh2ja	二百	=	二百
+zh2en	對唔住	=	sorry
+zh2ja	對唔住	=	ごめんなさい	すみません
+zh2en	九龍	=	Kowloon
+zh2ja	九龍	=	九龍
+zh2en	戲院	=	cinema	movie theater
+zh2ja	戲院	=	映画館
+zh2en	過嚟	=	come over
+zh2ja	過嚟	=	こっちに来る	来る
+zh2en	乜鬼	=	what the hell
+zh2ja	乜鬼	=	一体何
+zh2en	其他人	=	others	other people
+zh2ja	其他人	=	他の人
+zh2en	你知	=	you know
+zh2ja	你知	=	ほら
+zh2en	意粉	=	pasta	spaghetti
+zh2ja	意粉	=	パスタ	スパゲッティ
+zh2en	搵唔到	+	can't find
+zh2ja	搵唔到	+	見つからない
+zh2en	打字	=	type	typing
+zh2ja	打字	=	タイピング	入力
+zh2en	控股	=	holding	holdings
+zh2ja	控股	=	持株	ホールディングス
+zh2en	搵	=	find	look for
+zh2ja	搵	=	探す	見つける
+zh2en	隻	=	single	one
+zh2ja	隻	=	匹	羽	個
+zh2en	晒	=	all	completely
+zh2ja	晒	=	全部	すべて
+zh2en	嘩	=	wow
+zh2ja	嘩	=	わあ	うわ
+zh2en	啱	=	right	correct	just
+zh2ja	啱	=	正しい	ちょうど	合う
+zh2en	蚊	=	dollar	mosquito
+zh2ja	蚊	=	ドル	蚊
+zh2en	差	=	bad	poor	difference
+zh2ja	差	=	悪い	差
+zh2en	鍾	=	bell	clock
+zh2ja	鍾	=	鐘	時計
+zh2en	班	=	class	group
+zh2ja	班	=	クラス	班
+zh2en	星	=	star
+zh2ja	星	=	星
+zh2en	越	=	more	cross
+zh2ja	越	=	ますます	越える
+zh2en	排	=	row	line
+zh2ja	排	=	列	並ぶ
+zh2en	鬼	=	ghost
+zh2ja	鬼	=	幽霊	鬼
+zh2en	鐘	=	clock	bell	hour
+zh2ja	鐘	=	時計	鐘	時間
+zh2en	驚	=	afraid	scared
+zh2ja	驚	=	怖い	恐れる	驚く
+# 2026-12 補譯：常用而 WordNet 沒有的日文詞（口語、副詞、寒暄語、可能形；さすが 這類在 Japanese WordNet 只屬日文自家的 synset，連不到英文和中文）。
+ja2zh	さすが	+	果然	不愧是	厲害
+ja2en	さすが	+	as expected	indeed	impressive
+ja2zh	流石	+	果然	不愧是	厲害
+ja2en	流石	+	as expected	indeed	impressive
+ja2zh	やばい	+	糟了	厲害	犀利
+ja2en	やばい	+	awful	awesome	risky
+ja2zh	ヤバい	+	糟了	厲害	犀利
+ja2en	ヤバい	+	awful	awesome	risky
+ja2zh	たしかに	+	的確	確實
+ja2en	たしかに	+	indeed	certainly
+ja2zh	すごく	+	非常	很
+ja2en	すごく	+	very	extremely
+ja2zh	えっと	+	嗯	那個
+ja2en	えっと	+	um	well
+ja2zh	だめ	+	不行	不可以	沒用
+ja2en	だめ	+	no good	not allowed	useless
+ja2zh	ダメ	+	不行	不可以	沒用
+ja2en	ダメ	+	no good	not allowed	useless
+ja2zh	超	+	超	非常
+ja2en	超	+	super	very
+ja2zh	まじ	+	真的	認真
+ja2en	まじ	+	seriously	really
+ja2zh	マジ	+	真的	認真
+ja2en	マジ	+	seriously	really
+ja2zh	ほんとう	+	真的	真正
+ja2en	ほんとう	+	really	truly
+ja2zh	ぜんぜん	+	完全	全然
+ja2en	ぜんぜん	+	not at all	completely
+ja2zh	お疲れ	+	辛苦了
+ja2en	お疲れ	+	good work	thanks for today
+ja2zh	お願いします	+	拜託	請
+ja2en	お願いします	+	please
+ja2zh	いただきます	+	我開動了
+ja2en	いただきます	+	let's eat
+ja2zh	頑張って	+	加油
+ja2en	頑張って	+	good luck	hang in there
+ja2zh	がんばる	+	努力	加油
+ja2en	がんばる	+	do one's best	try hard
+ja2zh	かわいい	+	可愛
+ja2en	かわいい	+	cute	lovely
+ja2zh	お茶	+	茶
+ja2en	お茶	+	tea
+ja2zh	ご飯	+	飯	餸飯
+ja2en	ご飯	+	rice	meal
+ja2zh	お金	+	錢	金錢
+ja2en	お金	+	money
+ja2zh	晴れ	+	晴天	晴
+ja2en	晴れ	+	sunny	clear weather
+ja2zh	曇り	+	陰天	多雲
+ja2en	曇り	+	cloudy
+ja2zh	だって	+	因為	就算
+ja2en	だって	+	because	even
+ja2zh	もしも	+	如果	萬一
+ja2en	もしも	+	if	in case
+ja2zh	もしかして	+	難道	莫非
+ja2en	もしかして	+	perhaps	by any chance
+ja2zh	すこし	+	少許	一點
+ja2en	すこし	+	a little	a bit
+ja2zh	いっぱい	+	滿	很多
+ja2en	いっぱい	+	full	a lot
+ja2zh	むしろ	+	反而	寧願
+ja2en	むしろ	+	rather	instead
+ja2zh	ちょうど	+	剛好	正好
+ja2en	ちょうど	+	just	exactly
+ja2zh	どうしても	+	無論如何	怎樣都
+ja2en	どうしても	+	no matter what	by all means
+ja2zh	おそらく	+	大概	恐怕
+ja2en	おそらく	+	probably	perhaps
+ja2zh	決して	+	絕不	決不
+ja2en	決して	+	never	by no means
+ja2zh	きちんと	+	好好地	整齊
+ja2en	きちんと	+	properly	neatly
+ja2zh	ついに	+	終於
+ja2en	ついに	+	finally	at last
+ja2zh	かつて	+	曾經	從前
+ja2en	かつて	+	once	formerly
+ja2zh	あらかじめ	+	事先	預先
+ja2en	あらかじめ	+	in advance	beforehand
+ja2zh	誠に	+	實在	衷心
+ja2en	誠に	+	truly	sincerely
+ja2zh	うまい	+	好吃	高明
+ja2en	うまい	+	delicious	skilful
+ja2zh	すばらしい	+	精彩	美妙
+ja2en	すばらしい	+	wonderful	splendid
+ja2zh	悔しい	+	不甘心	可惜
+ja2en	悔しい	+	frustrating	regrettable
+ja2zh	生まれる	+	出生	誕生
+ja2en	生まれる	+	be born
+ja2zh	つくる	+	做	製作
+ja2en	つくる	+	make	create
+ja2zh	合わせる	+	配合	合併
+ja2en	合わせる	+	combine	match
+ja2zh	選べる	+	可以選擇
+ja2en	選べる	+	can choose
+ja2zh	図る	+	謀求	策劃
+ja2en	図る	+	plan	aim for
+ja2zh	前回	+	上次	上一次
+ja2en	前回	+	last time
+ja2zh	次回	+	下次	下一次
+ja2en	次回	+	next time
+ja2zh	下記	+	下列	下述
+ja2en	下記	+	below	the following
+ja2zh	全員	+	全體	所有人
+ja2en	全員	+	everyone	all members
+ja2zh	定期	+	定期	月票
+ja2en	定期	+	regular	periodic
+ja2zh	メイン	+	主要	主菜
+ja2en	メイン	+	main
+ja2zh	お願い	+	請	拜託
+ja2en	お願い	+	please	request
+ja2zh	それから	+	然後	之後
+ja2en	それから	+	and then	after that
+ja2zh	ところが	+	可是	然而
+ja2en	ところが	+	however	but
+ja2zh	ですが	+	不過	但是
+ja2en	ですが	+	but	however
+ja2zh	どなた	+	哪位	誰
+ja2en	どなた	+	who
+ja2zh	僕ら	+	我們
+ja2en	僕ら	+	we	us
+ja2zh	いえる	+	可以說
+ja2en	いえる	+	can say
+ja2zh	頂ける	+	可以得到
+ja2en	頂ける	+	can receive
+ja2zh	作れる	+	可以做	能做
+ja2en	作れる	+	can make
+ja2zh	色違い	+	不同顏色
+ja2en	色違い	+	different colour
+ja2zh	駅ビル	+	車站大樓
+ja2en	駅ビル	+	station building
+ja2zh	もう片方	+	另一邊
+ja2en	もう片方	+	the other one
+ja2zh	年単位	+	以年計
+ja2en	年単位	+	per year
+ja2zh	しかた	+	方法	辦法
+ja2en	しかた	+	way	method
+ja2zh	おかしな	+	奇怪	可笑
+ja2en	おかしな	+	strange	funny
+ja2zh	貴方	+	你	您
+ja2en	貴方	+	you
+ja2zh	前後	+	前後	左右
+ja2en	前後	+	before and after	around
+ja2zh	すいません	+	不好意思	對不起
+ja2en	すいません	+	excuse me	sorry
+ja2zh	若しくは	+	或者	或
+ja2en	若しくは	+	or
+ja2zh	あふれる	+	溢出	充滿
+ja2en	あふれる	+	overflow	be full of
+ja2zh	積極	+	積極
+ja2en	積極	+	positive	active
+ja2zh	両方	+	兩邊	雙方
+ja2en	両方	+	both
+ja2zh	暖かい	+	溫暖	暖
+ja2en	暖かい	+	warm
+ja2zh	たより	+	消息	依靠
+ja2en	たより	+	news	reliance
+ja2zh	使用方法	+	用法	使用方法
+ja2en	使用方法	+	how to use	usage
+ja2zh	ぴったり	+	剛好	貼合
+ja2en	ぴったり	+	exactly	perfectly
+ja2zh	あちこち	+	到處	各處
+ja2en	あちこち	+	here and there
+ja2zh	意外と	+	意外地	出乎意料
+ja2en	意外と	+	surprisingly
+ja2zh	たぶん	+	大概	可能
+ja2en	たぶん	+	probably	maybe
+ja2zh	おすすめ	+	推薦	推介
+ja2en	おすすめ	+	recommendation	recommended
+ja2zh	だからこそ	+	正因如此
+ja2en	だからこそ	+	that is exactly why
+ja2zh	つづく	+	繼續	持續
+ja2en	つづく	+	continue
+ja2zh	どうやって	+	怎樣	如何
+ja2en	どうやって	+	how
+ja2zh	叶う	+	實現	達成
+ja2en	叶う	+	come true
+ja2zh	よろしい	+	好	可以
+ja2en	よろしい	+	fine	all right
+ja2zh	先日	+	日前	前幾天
+ja2en	先日	+	the other day
+ja2zh	なんとか	+	總算	設法
+ja2en	なんとか	+	somehow	manage to
+ja2zh	せっかく	+	難得	特意
+ja2en	せっかく	+	with much effort	specially
+ja2zh	読み解く	+	解讀
+ja2en	読み解く	+	decipher	interpret
+ja2zh	もたらす	+	帶來	導致
+ja2en	もたらす	+	bring about	cause
+ja2zh	お気に入り	+	最愛	收藏
+ja2en	お気に入り	+	favourite
+ja2zh	買える	+	買得到	可以買
+ja2en	買える	+	can buy
+ja2zh	いよいよ	+	終於	愈來愈
+ja2en	いよいよ	+	at last	finally
+ja2zh	心地よい	+	舒適	舒服
+ja2en	心地よい	+	comfortable	pleasant
+ja2zh	幼い	+	年幼	幼稚
+ja2en	幼い	+	young	childish
+ja2zh	こうして	+	這樣	就這樣
+ja2en	こうして	+	in this way	thus
+ja2zh	ようやく	+	終於	總算
+ja2en	ようやく	+	finally	at last
+ja2zh	きれい	+	漂亮	乾淨
+ja2en	きれい	+	beautiful	clean
+ja2zh	揃う	+	齊備	一致
+ja2en	揃う	+	be complete	match
+ja2zh	したがって	+	因此	所以
+ja2en	したがって	+	therefore
+ja2zh	ありがと	+	謝謝	多謝
+ja2en	ありがと	+	thanks
+ja2zh	つらい	+	辛苦	難受
+ja2en	つらい	+	hard	painful
+ja2zh	僕たち	+	我們
+ja2en	僕たち	+	we
+ja2zh	たどり着く	+	到達	抵達
+ja2en	たどり着く	+	arrive at	reach
+ja2zh	並びに	+	以及	和
+ja2en	並びに	+	and	as well as
+ja2zh	硬い	+	硬	堅硬
+ja2en	硬い	+	hard	stiff
+ja2zh	できるだけ	+	盡量	盡可能
+ja2en	できるだけ	+	as much as possible
+ja2zh	お互い	+	互相	彼此
+ja2en	お互い	+	each other
+ja2zh	酷い	+	過分	嚴重
+ja2en	酷い	+	terrible	cruel
+ja2zh	よって	+	因此	由
+ja2en	よって	+	therefore	by
+ja2zh	まとめる	+	整理	總結
+ja2en	まとめる	+	summarise	put together
+ja2zh	思いつく	+	想到	想起
+ja2en	思いつく	+	think of	come up with
+ja2zh	ごちそうさま	+	多謝款待
+ja2en	ごちそうさま	+	thanks for the meal
+ja2zh	個別	+	個別	逐個
+ja2en	個別	+	individual	separate
+ja2zh	学べる	+	可以學	能學
+ja2en	学べる	+	can learn
+ja2zh	お疲れさま	+	辛苦了
+ja2en	お疲れさま	+	good work	thanks for today
+ja2zh	見知らぬ	+	不認識	陌生
+ja2en	見知らぬ	+	unfamiliar	strange
+ja2zh	行ける	+	可以去	能去
+ja2en	行ける	+	can go
+ja2zh	おもしろい	+	有趣	好玩
+ja2en	おもしろい	+	interesting	funny
+ja2zh	なんだか	+	總覺得	不知怎的
+ja2en	なんだか	+	somehow
+ja2zh	あんた	+	你
+ja2en	あんた	+	you
+ja2zh	おまえ	+	你
+ja2en	おまえ	+	you
+ja2zh	じっくり	+	慢慢	仔細
+ja2en	じっくり	+	carefully	thoroughly
+ja2zh	近年	+	近年
+ja2en	近年	+	recent	years
+ja2zh	亡き	+	已故
+ja2en	亡き	+	late	deceased
+ja2zh	あたし	+	我
+ja2en	あたし	+	I me
+ja2zh	ごめんね	+	對不起	不好意思
+ja2en	ごめんね	+	sorry
+ja2zh	出せる	+	可以拿出	能發出
+ja2en	出せる	+	can put out
+ja2zh	すなわち	+	即	也就是
+ja2en	すなわち	+	that is	namely
+ja2zh	困る	+	為難	困擾
+ja2en	困る	+	be troubled	be in trouble
+ja2zh	持ち歩く	+	隨身攜帶
+ja2en	持ち歩く	+	carry around
+ja2zh	たまに	+	偶然	有時
+ja2en	たまに	+	occasionally	sometimes
+ja2zh	行える	+	可以進行	能做
+ja2en	行える	+	can do
+ja2zh	いかに	+	如何	多麼
+ja2en	いかに	+	how
+ja2zh	今度	+	下次	這次
+ja2en	今度	+	next time	this time
+ja2zh	毎回	+	每次	每回
+ja2en	毎回	+	every time
+ja2zh	あたる	+	碰到	中
+ja2en	あたる	+	hit	be correct
+ja2zh	かわいらしい	+	可愛
+ja2en	かわいらしい	+	lovely	cute
+ja2zh	ふとした	+	偶然	不經意
+ja2en	ふとした	+	casual	unexpected
+ja2zh	おしゃれ	+	時髦	打扮
+ja2en	おしゃれ	+	stylish	fashionable
+ja2zh	だけど	+	但是	不過
+ja2en	だけど	+	but	however
+ja2zh	世界中	+	全世界	世界各地
+ja2en	世界中	+	all over the world
+ja2zh	あえて	+	特意	硬要
+ja2en	あえて	+	deliberately	daringly
+ja2zh	過ごせる	+	可以度過
+ja2en	過ごせる	+	can spend
+ja2zh	手掛ける	+	經手	從事
+ja2en	手掛ける	+	work on	handle
+ja2zh	ところで	+	話說	對了
+ja2en	ところで	+	by the way
+ja2zh	目を引く	+	引人注目
+ja2en	目を引く	+	eye-catching
+ja2zh	遊べる	+	可以玩
+ja2en	遊べる	+	can play
+ja2zh	ちがい	+	分別	差異
+ja2en	ちがい	+	difference
+ja2zh	工事	+	工程	施工
+ja2en	工事	+	construction work
+ja2zh	おやすみ	+	晚安
+ja2en	おやすみ	+	good night
+ja2zh	損する	+	蝕底	吃虧
+ja2en	損する	+	lose out
+ja2zh	伸びる	+	伸長	增長
+ja2en	伸びる	+	grow	extend
+ja2zh	見つかる	+	找到	被發現
+ja2en	見つかる	+	be found
+ja2zh	香ばしい	+	香	焦香
+ja2en	香ばしい	+	fragrant	aromatic
+ja2zh	見かける	+	看見	碰見
+ja2en	見かける	+	happen to see	come across
+ja2zh	はたらく	+	工作	做工
+ja2en	はたらく	+	work
+ja2zh	いいわけ	+	藉口	辯解
+ja2en	いいわけ	+	excuse
+ja2zh	つなぐ	+	連接	接上
+ja2en	つなぐ	+	connect	link
+ja2zh	それにしても	+	即使如此	話雖如此
+ja2en	それにしても	+	even so	nevertheless
+ja2zh	色落ち	+	甩色	褪色
+ja2en	色落ち	+	fading	colour loss
+ja2zh	云う	+	說	叫
+ja2en	云う	+	say
+ja2zh	等しい	+	相等	等於
+ja2en	等しい	+	equal
+ja2zh	だいぶ	+	相當	很
+ja2en	だいぶ	+	considerably	quite
+ja2zh	もう一方	+	另一方
+ja2en	もう一方	+	the other
+ja2zh	己	+	自己	自身
+ja2en	己	+	oneself	self
+ja2zh	いつか	+	總有一天	有一天
+ja2en	いつか	+	someday
+ja2zh	見れる	+	可以看	看得到
+ja2en	見れる	+	can see
+ja2zh	すまん	+	對不起	抱歉
+ja2en	すまん	+	sorry
+ja2zh	傷つく	+	受傷	受到傷害
+ja2en	傷つく	+	get hurt
+ja2zh	お客様	+	客人	顧客
+ja2en	お客様	+	customer	guest
+ja2zh	ムカつく	+	火滾	惱火
+ja2en	ムカつく	+	be annoyed	be irritated
+ja2zh	鳴く	+	叫	鳴
+ja2en	鳴く	+	cry	chirp
+ja2zh	読める	+	看得懂	可以讀
+ja2en	読める	+	can read
+ja2zh	尚	+	另外	還
+ja2en	尚	+	furthermore	still
+ja2zh	まさか	+	不會吧	難道
+ja2en	まさか	+	no way	surely not
+ja2zh	丸い	+	圓	圓形
+ja2en	丸い	+	round
+ja2zh	決まる	+	決定	定下
+ja2en	決まる	+	be decided	be settled
+ja2zh	ありとあらゆる	+	所有	一切
+ja2en	ありとあらゆる	+	every kind of	all sorts of
+ja2zh	但し	+	但是	不過
+ja2en	但し	+	however	provided that
+ja2zh	とくに	+	特別	尤其
+ja2en	とくに	+	especially	particularly
+ja2zh	カワイイ	+	可愛
+ja2en	カワイイ	+	cute
+ja2zh	しんどい	+	辛苦	攰
+ja2en	しんどい	+	tough	exhausting
+ja2zh	ただいま	+	我回來了	剛才
+ja2en	ただいま	+	I'm home	just now
+ja2zh	毎月	+	每月
+ja2en	毎月	+	every month
+ja2zh	味わえる	+	可以品嚐
+ja2en	味わえる	+	can taste
+ja2zh	長年	+	多年	長年
+ja2en	長年	+	many years
+ja2zh	いくら	+	多少錢	多少
+ja2en	いくら	+	how much
+ja2zh	わたる	+	渡過	橫跨
+ja2en	わたる	+	cross	span
+ja2zh	長時間	+	長時間
+ja2en	長時間	+	long time
+ja2zh	ちいさな	+	小	細小
+ja2en	ちいさな	+	small	little
+ja2zh	たとえ	+	即使	哪怕
+ja2en	たとえ	+	even if
+ja2zh	うるさい	+	嘈	吵
+ja2en	うるさい	+	noisy	annoying
+ja2zh	あくまでも	+	始終	到底
+ja2en	あくまでも	+	to the end	strictly
+ja2zh	こんにちわ	+	你好	午安
+ja2en	こんにちわ	+	hello
+ja2zh	必ずしも	+	未必	不一定
+ja2en	必ずしも	+	not necessarily
+ja2zh	すっかり	+	完全	徹底
+ja2en	すっかり	+	completely	entirely
+ja2zh	だいたい	+	大概	大致
+ja2en	だいたい	+	roughly	mostly
+ja2zh	たまたま	+	碰巧	偶然
+ja2en	たまたま	+	by chance	happen to
+ja2zh	ひたすら	+	一心	一味
+ja2en	ひたすら	+	earnestly	single-mindedly
+ja2zh	働ける	+	可以工作
+ja2en	働ける	+	can work
+ja2zh	ちがう	+	不同	不對
+ja2en	ちがう	+	differ	be wrong
+ja2zh	ならびに	+	以及	和
+ja2en	ならびに	+	and	as well as
+ja2zh	やがて	+	不久	終於
+ja2en	やがて	+	before long	eventually
+ja2zh	本物	+	真貨	真品
+ja2en	本物	+	real thing	genuine
+ja2zh	やっぱ	+	果然	還是
+ja2en	やっぱ	+	as expected	after all
+ja2zh	整う	+	齊備	整齊
+ja2en	整う	+	be arranged	be ready
+ja2zh	長引く	+	拖長	延長
+ja2en	長引く	+	drag on	be prolonged
+ja2zh	まつわる	+	相關	有關
+ja2en	まつわる	+	be related to
+ja2zh	凄まじい	+	驚人	厲害
+ja2en	凄まじい	+	terrific	tremendous
+ja2zh	巡る	+	環繞	巡遊
+ja2en	巡る	+	go around	tour
+ja2zh	われわれ	+	我們
+ja2en	われわれ	+	we
+ja2zh	デカい	+	巨大	大
+ja2en	デカい	+	huge	big
+ja2zh	惜しい	+	可惜	差一點
+ja2en	惜しい	+	regrettable	close
+ja2zh	勝てる	+	可以贏	能贏
+ja2en	勝てる	+	can win
+ja2zh	結びつく	+	連結	結合
+ja2en	結びつく	+	be linked	be tied
+ja2zh	活かす	+	活用	發揮
+ja2en	活かす	+	make use of	utilise
+ja2zh	戸惑う	+	困惑	不知所措
+ja2en	戸惑う	+	be puzzled	be at a loss
+ja2zh	いい加減	+	馬虎	隨便
+ja2en	いい加減	+	sloppy	half-hearted
+ja2zh	初回	+	首次	第一次
+ja2en	初回	+	first time
+ja2zh	個人情報	+	個人資料
+ja2en	個人情報	+	personal information
+ja2zh	どんなに	+	多麼	無論多
+ja2en	どんなに	+	how	no matter how
+ja2zh	去年	+	去年	舊年
+ja2en	去年	+	last year
+ja2zh	話せる	+	可以說	會說
+ja2en	話せる	+	can speak
+ja2zh	叶える	+	實現	達成
+ja2en	叶える	+	make come true	fulfil
+# 2026-12 en2ja：常用英文字的日文由自己定（WordNet 給最常用的字的多是冷僻意思：He 是氦、can 是罐）。
+en2ja	hello	=	こんにちは	ハロー
+en2ja	hi	=	こんにちは	やあ
+en2ja	hey	=	ねえ	おい
+en2ja	yes	=	はい	ええ	うん
+en2ja	no	=	いいえ	ノー	駄目
+en2ja	ok	=	オーケー	大丈夫	いいよ
+en2ja	okay	=	オーケー	大丈夫	いいよ
+en2ja	please	=	どうぞ	ください	お願いします
+en2ja	sorry	=	ごめん	すみません	申し訳ない
+en2ja	thanks	=	ありがとう	感謝
+en2ja	thank	=	感謝する	ありがとう
+en2ja	bye	=	バイバイ	じゃあね	さようなら
+en2ja	goodbye	=	さようなら
+en2ja	welcome	=	ようこそ	歓迎	どうぞ
+en2ja	cheers	=	乾杯	ありがとう
+en2ja	excuse	=	すみません	言い訳	許す
+en2ja	oh	=	ああ	おお
+en2ja	wow	=	わあ	すごい
+en2ja	cool	=	かっこいい	涼しい	クール
+en2ja	great	=	素晴らしい	偉大	大きい
+en2ja	nice	=	いい	素敵	親切
+en2ja	good	=	いい	良い	善い
+en2ja	bad	=	悪い	駄目	まずい
+en2ja	delicious	=	美味しい	うまい
+en2ja	tired	=	疲れた	疲れる
+en2ja	sure	=	もちろん	確か	確実
+en2ja	maybe	=	たぶん	もしかしたら
+en2ja	who	=	誰	どなた
+en2ja	how	=	どう	どうやって	いかに
+en2ja	when	=	いつ	時
+en2ja	why	=	なぜ	どうして	理由
+en2ja	what	=	何	なに
+en2ja	where	=	どこ	どちら
+en2ja	this	=	これ	この
+en2ja	that	=	それ	あれ	その
+en2ja	here	=	ここ	こちら
+en2ja	there	=	そこ	あそこ
+en2ja	now	=	今	現在
+en2ja	today	=	今日	本日
+en2ja	free	=	無料	自由	フリー
+en2ja	close	=	閉める	近い	閉じる
+en2ja	open	=	開く	開ける	オープン
+en2ja	like	=	好き	好む	ような
+en2ja	app	=	アプリ
+en2ja	folder	=	フォルダ	フォルダー
+en2ja	upload	=	アップロード
+en2ja	login	=	ログイン
+en2ja	share	=	共有	シェア	分ける
+en2ja	post	=	投稿	郵便	ポスト
+en2ja	check	=	確認	チェック	調べる
+en2ja	help	=	助ける	助け	ヘルプ
+en2ja	call	=	電話する	呼ぶ	コール
+en2ja	send	=	送る	送信
+en2ja	company	=	会社	企業
+en2ja	game	=	ゲーム	試合
+en2ja	movie	=	映画
+en2ja	food	=	食べ物	料理	食品
+en2ja	fish	=	魚
+en2ja	message	=	メッセージ	伝言
+en2ja	account	=	アカウント	口座
+en2ja	user	=	ユーザー	利用者
+en2ja	search	=	検索	探す
+en2ja	code	=	コード	符号
+en2ja	test	=	テスト	試験
+en2ja	boss	=	上司	ボス
+en2ja	email	=	メール	電子メール
+en2ja	website	=	ウェブサイト	サイト
+en2ja	busy	=	忙しい
+en2ja	hungry	=	お腹が空いた	空腹
+en2ja	happy	=	嬉しい	幸せ	楽しい
+en2ja	sad	=	悲しい
+en2ja	cute	=	かわいい	可愛い
+en2ja	expensive	=	高い	高価
+en2ja	cheap	=	安い
+en2ja	hot	=	暑い	熱い	辛い
+en2ja	cold	=	寒い	冷たい
+en2ja	new	=	新しい	新
+en2ja	old	=	古い	旧い
+en2ja	small	=	小さい	小さな
+en2ja	big	=	大きい	大
+en2ja	meeting	=	会議	ミーティング	打ち合わせ
+en2ja	ticket	=	チケット	切符	券
+en2ja	work	=	仕事	働く	作品
+en2ja	time	=	時間	時	回
+en2ja	day	=	日	一日
+en2ja	money	=	お金	金銭	マネー
+en2ja	phone	=	電話	スマホ
+en2ja	train	=	電車	列車	訓練
+en2ja	station	=	駅	ステーション
+en2ja	very	=	とても	非常に
+en2ja	really	=	本当に	実際
+en2ja	mobile	=	携帯	スマホ	モバイル
+en2ja	mtr	=	香港MTR	香港地下鉄
+en2ja	can	=	できる	缶
+en2ja	will	=	つもり	意志	遺言
+en2ja	may	=	かもしれない	五月
+en2ja	must	=	しなければならない	必ず
+en2ja	he	=	彼
+en2ja	she	=	彼女
+en2ja	me	=	私	僕
+en2ja	we	=	私たち
+en2ja	us	=	私たち	アメリカ
+en2ja	they	=	彼ら
+en2ja	them	=	彼ら
+en2ja	you	=	あなた	君
+en2ja	it	=	それ
+en2ja	in	=	中	で	に
+en2ja	on	=	上	で	に
+en2ja	at	=	で	に
+en2ja	for	=	ため	のために
+en2ja	and	=	と	そして
+en2ja	or	=	または	あるいは
+en2ja	but	=	しかし	でも
+en2ja	if	=	もし	なら
+en2ja	so	=	そう	だから
+en2ja	not	=	ない
+en2ja	with	=	と	一緒に
+en2ja	from	=	から
+en2ja	to	=	へ	に	まで
+en2ja	of	=	の
+en2ja	by	=	によって	で	そば
+en2ja	as	=	として	同じく
+en2ja	about	=	約	について
+en2ja	after	=	後	後で
+en2ja	before	=	前	前に
+en2ja	up	=	上	上へ
+en2ja	down	=	下	下へ
+en2ja	out	=	外	外へ
+en2ja	over	=	上	越えて	終わり
+en2ja	off	=	オフ	離れて
+en2ja	go	=	行く
+en2ja	come	=	来る
+en2ja	get	=	得る	もらう
+en2ja	make	=	作る
+en2ja	take	=	取る
+en2ja	see	=	見る	会う
+en2ja	know	=	知る	分かる
+en2ja	think	=	思う	考える
+en2ja	want	=	欲しい	したい
+en2ja	need	=	必要	要る
+en2ja	have	=	持つ	ある
+en2ja	do	=	する	やる
+en2ja	say	=	言う
+en2ja	eat	=	食べる
+en2ja	drink	=	飲む
+en2ja	buy	=	買う
+en2ja	pay	=	払う	支払う
+en2ja	wait	=	待つ
+en2ja	stop	=	止める	停止
+en2ja	start	=	始める	開始
+en2ja	finish	=	終わる	終える
+en2ja	use	=	使う	使用
+en2ja	love	=	愛	愛する	大好き
+en2ja	are	=	です	である
+en2ja	be	=	である	いる	ある
+en2ja	fine	=	元気	いい	細かい	罰金
+en2ja	would	=	だろう	でしょう
+en2ja	going	=	行く	つもり
+en2ja	used	=	使った	中古	慣れた
+en2ja	using	=	使って	使用
+en2ja	screen	=	画面	スクリーン
+en2ja	output	=	出力	アウトプット
+en2ja	coffee	=	コーヒー	珈琲
+en2ja	won	-
+en2ja	thou	-
+en2ja	km	=	キロ	キロメートル
+en2ja	works	=	作品	働く
+en2ja	even	=	さえ	平ら	偶数
+en2ja	just	=	ちょうど	だけ	さっき
+en2ja	lost	=	失った	迷子	負けた
+en2ja	being	=	存在	であること
+en2ja	following	=	次の	以下	フォロー中
+en2ja	due	=	期限	ため
+en2ja	since	=	から	以来
+en2ja	than	=	より
+en2ja	well	=	よく	元気	さて
+en2ja	cant	-
+en2ja	wont	-
+en2ja	non	-

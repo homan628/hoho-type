@@ -1,0 +1,90 @@
+規則：英文：句首：英文句子的第一個字自動大楷：前面是句號、問號或感嘆號加空格，或者在一行的開頭
+規則：英文：句首：e.g.、etc. 這類縮寫之後不算
+規則：英文：句首：小寫的寫法排在它下一位；設定可以關掉
+規則：試用後再定 5：英文句首自動大楷包括一行的開頭
+
+【句號加空格之後】
+上文 Done.␣
+打 hello
+見到 Hello hello
+按 空格
+上屏 Hello␣
+文字 Done.␣Hello␣
+
+【問號加空格之後】
+上文 Really?␣
+打 hello
+見到 Hello hello
+
+【感嘆號加空格之後】
+上文 Wow!␣
+打 hello
+見到 Hello hello
+
+【句號之後沒有空格，不算】
+上文 Done.
+打 hello
+見到 hello
+
+【一行的開頭】
+打 hello
+見到 Hello hello
+按 空格
+文字 Hello␣
+
+【換行之後也是一行的開頭】
+上文 我⏎
+打 hello
+見到 Hello hello
+
+【小寫的寫法排在下一位】
+打 hello
+揀 2
+上屏 hello␣
+
+【句子中間不會大楷】
+上文 I␣said␣
+打 hello
+見到 hello
+
+【e.g. 之後不算】
+上文 fruit,␣e.g.␣
+打 apple
+見到 apple Apple
+
+【etc. 之後不算】
+上文 apples␣etc.␣
+打 hello
+見到 hello
+
+【字典本身有大楷的字照字典】
+打 iphone
+見到 iPhone
+
+【中文的候選不受影響】
+設定 primary=quick
+打 hi
+見到 的 我 得 Hi hi
+
+【ok 在行首會變成 Ok，小寫在下一位】
+打 ok
+見到 Ok ok
+
+【句首大楷可以在設定關掉】
+設定 english_auto_capital=false
+上文 Done.␣
+打 hello
+見到 hello
+按 Esc
+上文
+打 hello
+見到 hello
+
+【一行的開頭可以另外關掉】
+設定 capital_at_line_start=false
+打 hello
+見到 hello
+按 Esc
+上文 Done.␣
+打 hello
+見到 Hello hello

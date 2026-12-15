@@ -1,0 +1,97 @@
+規則：選單的次序：主要輸入法不用你揀，引擎看最近 200 次上屏的中文來自哪一種讀法，一種佔六成以上就是它
+規則：選單的次序：未判斷到之前，第 2 步改為每種讀法各出最好的一個
+規則：選單的次序：設定裏看得到現在判斷成哪一種，也可以自己指定
+
+【未判斷到之前，每種讀法各出最好的一個】
+設定值 primary_detected=unknown
+上文 我
+打 hi
+# 速成、英文、日文、emoji 各一個，之後才是速成其他的字
+見到 的 hi 日 👋 我 得 等
+
+【打速成的人：速成成為主要輸入法】
+重複 20 次
+  打 of
+  按 空格
+設定值 primary_detected=quick
+上文 我
+打 hi
+見到 的 我 得 hi
+
+【未夠二十次不判斷】
+重複 19 次
+  打 of
+  按 空格
+設定值 primary_detected=unknown
+
+【打倉頡的人有自己的主要輸入法】
+重複 20 次
+  打 hqi
+  按 空格
+設定值 primary_detected=cangjie
+
+【打粵拼的人】
+重複 20 次
+  打 ngo
+  按 空格
+設定值 primary_detected=jyutping
+
+【打拼音的人】
+重複 20 次
+  打 wo
+  按 空格
+設定值 primary_detected=pinyin
+
+【習慣變了，它會跟着變】
+重複 20 次
+  打 of
+  按 空格
+設定值 primary_detected=quick
+# 再打 40 次粵拼：60 次裏面 40 次是粵拼，過了六成
+重複 40 次
+  打 ngo
+  按 空格
+設定值 primary_detected=jyutping
+
+【沒有一種佔六成就不判斷】
+重複 20 次
+  打 of
+  按 空格
+重複 20 次
+  打 ngo
+  按 空格
+設定值 primary_detected=unknown
+
+【英文和日文不計】
+重複 20 次
+  打 of
+  按 空格
+重複 60 次
+  打 hello
+  按 空格
+重複 30 次
+  打 nihongo
+  按 空格
+設定值 primary_detected=quick
+
+【只看最近 200 次】
+重複 200 次
+  打 of
+  按 空格
+重複 200 次
+  打 ngo
+  按 空格
+設定值 primary_detected=jyutping
+
+【自己指定】
+打 ha
+# 未指定：速成的「白」比拼音的「哈」常用
+見到 白
+按 Esc
+設定 primary=pinyin
+設定值 primary_detected=pinyin
+打 ha
+見到 哈 白
+按 Esc
+設定 primary=auto
+設定值 primary_detected=unknown

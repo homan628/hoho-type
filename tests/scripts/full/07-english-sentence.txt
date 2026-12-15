@@ -1,0 +1,41 @@
+規則：英文：空格：一句英文在混打照打，每個字之後按一下空格；句尾的標點前面沒有空格
+規則：按鍵：Shift 加字母、Shift 加標點不會轉模式
+字典：完整
+
+【一句英文，每個字之後按一下空格】
+打 I
+按 空格
+打 think
+按 空格
+打 this
+按 空格
+打 is
+按 空格
+打 a
+按 空格
+打 good
+按 空格
+打 idea
+按 空格
+文字 I␣think␣this␣is␣a␣good␣idea␣
+按 Shift+?
+文字 I␣think␣this␣is␣a␣good␣idea?
+模式 中文
+
+【句尾的問號直接跟在輸入碼後面】
+打 Is
+按 空格
+打 it
+按 空格
+打 true
+按 Shift+?
+文字 Is␣it␣true?
+
+【中文句子裏的英文字】
+上文 我
+打 send
+按 空格
+文字 我send␣
+打 go
+按 空格
+文字 我send個

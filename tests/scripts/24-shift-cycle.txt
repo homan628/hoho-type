@@ -1,0 +1,82 @@
+規則：轉輸入法：設定 left_shift 或 right_shift 設成 next 時，單按那個 Shift 轉去 shift_cycle 的下一個；最後一個之後回到第一個；現在的不在清單裏就轉去第一個
+規則：轉輸入法：清單可以放 mixed 中文、quick 速成、cangjie 倉頡、jyutping 粵拼、pinyin 拼音、direct 英文；最少兩個，不可以重複
+規則：轉輸入法：只用一種讀法（速成、倉頡、粵拼、拼音）時，選單只有那種讀法的字詞，不出其他讀法、翻譯、emoji 和日期；學習照舊
+規則：轉輸入法：輸入法選單揀了中文或英文，就不再只用一種讀法
+規則：轉輸入法：單按的判斷和 left_shift=english 一樣，見 21-shift-alone.txt
+設定：primary=quick
+
+【預設的清單】
+設定值 left_shift=none
+設定值 right_shift=none
+設定值 shift_cycle=["mixed","direct"]
+
+【單按左 Shift 依次轉，最後回到第一個】
+設定 left_shift=next shift_cycle=["mixed","quick","cangjie","direct"]
+按 左Shift
+模式 速成
+按 左Shift
+模式 倉頡
+按 左Shift
+模式 英文
+按 左Shift
+模式 中文
+
+【右 Shift 也可以用同一個清單】
+設定 right_shift=next shift_cycle=["mixed","cangjie"]
+按 右Shift
+模式 倉頡
+按 右Shift
+模式 中文
+按 左Shift
+模式 中文
+
+【只用速成：選單只有速成的字】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+上文 我
+打 hi
+見到 的 我 得
+按 Esc
+按 左Shift
+模式 速成
+打 hi
+見到 的 我 得
+選單沒有 Hi
+打 vd
+見到 的好
+按 空格
+文字 我的好
+
+【只用粵拼：速成的碼不出】
+設定 left_shift=next shift_cycle=["mixed","jyutping"]
+上文 我
+按 左Shift
+模式 粵拼
+打 hi
+選單沒有 的
+按 Esc
+打 hoeng
+見到 香
+
+【現在的不在清單裏：轉去第一個】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+按 左Shift
+轉到 英文
+按 左Shift
+模式 中文
+
+【輸入法選單揀了中文，就不再只用一種讀法】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+按 左Shift
+模式 速成
+轉到 中文
+模式 中文
+
+【學習照舊】
+設定 left_shift=next shift_cycle=["mixed","quick"]
+按 左Shift
+打 hi
+揀 2
+按 左Shift
+模式 中文
+打 hi
+見到 我 的 得

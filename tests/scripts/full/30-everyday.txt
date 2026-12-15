@@ -1,0 +1,160 @@
+規則：日常混合輸入的首選、翻譯、重選及快捷短語
+字典：完整
+設定：primary=quick english_space=off
+
+【中文整詞優先於低可信日文變體】
+打 neihou
+見到 你好 您好
+見不到 ね違法 ね違法です ね違法な
+按 Esc
+打 womendou
+見到 我們都
+按 Esc
+打 wakaranai
+選單有 わからない わかりません わからぬ
+
+【按需翻譯並返回原選單】
+設定 translation=manual
+上文 我
+打 input
+選單沒有 輸入 入力
+按 Control+t
+選單有 輸入
+按 Esc
+字母 input
+選單沒有 輸入
+
+【關閉日文輸入時翻譯也跟隨】
+設定 translation=follow readings.japanese=false
+打 neihou
+選單沒有 こんにちは
+見到 你好
+
+【不改一般刪除鍵，按 Control 加退格收回選字】
+打 hi
+按 空格
+文字 我
+按 Control+⌫
+字母 hi
+選單有 我 的
+按 Esc
+文字
+
+【動態快捷短語】
+按 ;
+打 date
+按 空格
+上屏 2026-11-13
+按 ;
+打 time
+按 Return
+上屏 21:38
+
+【標點可直接回到自動】
+設定 auto_punctuation=true
+按 Control+.
+設定值 auto_punctuation=false
+設定值 punctuation=half
+按 Control+.
+設定值 punctuation=full
+按 Control+.
+設定值 auto_punctuation=true
+
+【自動補上的括號可以配合選字、刪除和 Tab】
+設定 punctuation=full paired_punctuation=true
+按 (
+輸入碼 ）
+打 hi
+按 )
+文字 （我）
+沒有輸入碼
+按 [
+打 hi
+按 ]
+文字 （我）「我」
+沒有輸入碼
+按 <
+打 hi
+按 空格
+輸入碼 》
+按 ⌫
+文字 （我）「我」《
+輸入碼 》
+按 Tab
+文字 （我）「我」《》
+沒有輸入碼
+
+【以前選過的翻譯也跟隨語言開關】
+設定 translation=auto
+打 neihou
+第6位 こんにちは
+揀 6
+上屏 こんにちは
+重開
+設定 translation=manual
+打 neihou
+選單沒有 こんにちは
+按 Esc
+設定 translation=follow readings.japanese=false
+打 neihou
+選單沒有 こんにちは
+按 Esc
+設定 readings.japanese=true
+打 neihou
+選單有 こんにちは
+
+【英文自動空格後仍可展開短語，普通分號不變】
+設定 english_space=auto
+打 hello
+按 空格 ;
+打 date
+按 空格
+文字 Hello␣2026-11-13
+上文 我
+打 thanks
+按 空格 ;
+文字 我thanks;
+
+【左右單按都可查同音，按住不會改變模式】
+設定 left_shift=english right_shift=english homophones=jyutping
+打 nw
+按 右Shift+空格
+見到 塵
+按 Esc Esc
+按 右Shift
+模式 英文
+打 test
+文字 test
+按 左Shift
+模式 中文
+
+【配對中途使用應用程式快捷鍵會結束配對】
+設定 punctuation=full paired_punctuation=true
+按 (
+打 hi
+按 空格 Command+v
+文字 （我）
+沒有輸入碼
+
+【快捷碼只吻合開首時，分號後整個單字照常輸入】
+設定 auto_punctuation=true english_space=auto paired_punctuation=true
+按 ;
+打 test
+按 空格
+文字 ;test␣
+上文 我
+按 ;
+打 test
+按 空格
+文字 我；test␣
+上文
+打 hello
+按 空格 ;
+打 thanks
+按 空格
+文字 Hello;thanks␣
+上文
+按 [ ;
+打 test
+按 空格 Tab
+文字 「;test」

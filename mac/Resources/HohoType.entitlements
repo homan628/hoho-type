@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Sandbox with no network entitlement: the system lets hoho type make no connections. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- InputMethodKit's connection, named in Info.plist (InputMethodConnectionName). -->
+	<key>com.apple.security.temporary-exception.mach-register.global-name</key>
+	<string>org.hohotype.inputmethod.HohoType_Connection</string>
+	<!-- Export and merge of the learning file, through the save and open panels. -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<!-- The input menu's "redeploy" line asks Terminal to run mac/scripts/redeploy.sh. -->
+	<key>com.apple.security.automation.apple-events</key>
+	<true/>
+	<key>com.apple.security.temporary-exception.apple-events</key>
+	<array>
+		<string>com.apple.terminal</string>
+	</array>
+</dict>
+</plist>

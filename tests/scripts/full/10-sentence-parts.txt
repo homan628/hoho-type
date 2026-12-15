@@ -1,0 +1,18 @@
+規則：拼句：一串字母打出中英日夾雜的一句，逐段揀改正分錯了的段（真字典）
+字典：完整
+設定：primary=quick
+
+【修正「係」後，後面的英文和日文重新分段】
+打 hiofhonshukonnnichiwa
+見到 我無從防範こんにちわ
+按 Tab
+焦點 我
+按 Tab
+焦點 無從
+選單有 無從 係
+按 PageDown
+揀 2
+輸入碼 我係Honshuこんにちわ
+焦點 Honshu
+按 Return
+上屏 我係Honshuこんにちわ

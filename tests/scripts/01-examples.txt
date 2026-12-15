@@ -1,0 +1,31 @@
+規則：一句話：同一串字母同時當成速成、倉頡、粵拼、拼音、英文和日文去讀
+規則：一句話：「我」可以打 hi、hqi、ngo、wo；ext 出英文字；nihongo 出日本語
+
+【我：速成 hi】
+打 hi
+選單有 我
+
+【我：倉頡 hqi】
+打 hqi
+見到 我
+按 空格
+上屏 我
+
+【我：粵拼 ngo】
+打 ngo
+見到 我
+
+【我：拼音 wo】
+打 wo
+見到 我
+
+【ext 出 extra、extend、extraordinary】
+上文 我想打
+打 ext
+見到 extra extend extraordinary
+
+【nihongo 出日本語】
+打 nihongo
+見到 日本語
+按 空格
+上屏 日本語

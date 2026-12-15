@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>HoHo Type</title>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64"/>
+    <!-- For all users (/Library/Input Methods, asks for an administrator) or
+         for this user only (~/Library/Input Methods). macOS 26 may grey out an
+         input method in the user's own folder while another app holds secure
+         input, so all users is the first choice. -->
+    <domains enable_anywhere="false" enable_currentUserHome="true" enable_localSystem="true"/>
+    <volume-check><allowed-os-versions><os-version min="13.0"/></allowed-os-versions></volume-check>
+    <choices-outline><line choice="app"/></choices-outline>
+    <choice id="app" title="HoHo Type"><pkg-ref id="org.hohotype.inputmethod.HohoType.pkg"/></choice>
+    <pkg-ref id="org.hohotype.inputmethod.HohoType.pkg">app.pkg</pkg-ref>
+</installer-gui-script>

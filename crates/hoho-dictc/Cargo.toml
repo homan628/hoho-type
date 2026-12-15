@@ -1,0 +1,11 @@
+[package]
+name = "hoho-dictc"
+description = "Compiles the data/tsv tables into hoho type dictionary files"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+hoho-core.workspace = true

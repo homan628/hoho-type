@@ -1,0 +1,228 @@
+規則：香港全名、簡碼、語境、可選的模糊音及台灣慣用詞。照常保留中文短碼和用戶選擇。
+字典：完整
+設定：primary=quick
+
+【地名和車站先列常用中英文】
+打 kwuntong
+選單有 觀塘 Kwun␣Tong 觀塘站
+按 Esc
+打 tsimshatsui
+選單有 尖沙咀 Tsim␣Sha␣Tsui
+按 Esc
+打 tst
+選單有 尖沙咀 Tsim␣Sha␣Tsui
+按 Esc
+打 cwb
+選單有 銅鑼灣 Causeway␣Bay
+按 Esc
+打 hku
+選單有 香港大學
+按 Esc
+打 kornhill
+選單有 康怡花園
+按 Esc
+打 kornhillgardens
+選單有 康山花園
+
+【日常服務、支付及工作用語】
+打 fps
+選單有 轉數快
+按 Esc
+打 mpf
+選單有 強積金
+按 Esc
+打 payme
+見到 PayMe
+按 Esc
+打 hkd
+選單有 HKD 港幣
+按 Esc
+打 kmb
+選單有 九巴
+按 Esc
+打 invoice
+選單有 發票
+按 Esc
+打 quotation
+選單有 報價單
+
+【地名和品牌開關，短碼不搶速成】
+打 mk
+按 Esc
+打 hi
+見到 我 的
+按 Esc
+設定 extra_languages=["brands"]
+打 tst
+選單沒有 Tsim␣Sha␣Tsui
+按 Esc
+設定 extra_languages=["places"]
+打 payme
+選單沒有 PayMe
+
+【廣東話：地點和身份採用不同的同音字】
+打 ngohaiukkei
+見到 我喺屋企
+按 Esc
+打 ngohaihoenggong
+見到 我喺香港
+按 Esc
+打 ngohaihoenggongjan
+見到 我係香港人
+按 Esc
+打 ngohaihoksaang
+見到 我係學生
+按 Esc
+打 gamjatsikme
+見到 今日食咩
+
+【寬鬆粵拼不取代原有的寫法】
+設定 fuzzy_jyutping=true
+打 leihou
+選單有 你好
+按 Esc
+打 nggoi
+選單有 唔該
+按 Esc
+打 heunggong
+選單有 香港
+按 Esc
+打 dohje
+選單有 多謝
+按 Esc
+打 heui
+選單有 去
+
+【拼音模糊音與字體】
+設定 primary=pinyin fuzzy_pinyin=true
+打 zongguo
+選單有 中國
+按 Esc
+打 surufa
+選單有 輸入法
+按 Esc
+打 congqing
+選單有 重慶
+按 Esc
+打 xiansheng
+選單有 先生
+按 Esc
+設定 script=simplified
+打 zongguo
+選單有 中国
+
+【少打一碼、交換、相鄰鍵】
+設定 typo_correction=true
+打 zhongwn
+選單有 中文
+按 Esc
+打 zhognwen
+選單有 中文
+按 Esc
+打 zhongwem
+選單有 中文
+按 Esc
+打 wakaranai
+見到 わからない 分からない わかりません わからぬ
+
+【台灣繁體保留字典的輸入碼】
+設定 script=taiwan primary=pinyin
+打 ruanjian
+見到 軟體
+按 Esc
+打 wangluo
+見到 網路
+按 Esc
+設定 script=traditional
+打 ruanjian
+見到 軟件
+
+【拼音依前後詞選用的地得、在再】
+設定 primary=pinyin
+打 renzhendegongzuo
+見到 認真地工作
+按 Esc
+打 manmandezou
+見到 慢慢地走
+按 Esc
+打 xiedehenhao
+見到 寫得很好
+按 Esc
+打 wodediannao
+見到 我的電腦
+按 Esc
+打 zaixuexiao
+見到 在學校
+按 Esc
+打 zaishiyici
+見到 再試一次
+
+【英譯中、地名與品牌各自獨立】
+設定 translation=manual
+打 fps
+選單沒有 轉數快
+按 Control+t
+選單有 轉數快
+按 Esc
+按 Esc
+打 payme
+選單有 PayMe
+按 Esc
+打 tst
+選單有 尖沙咀
+按 Esc
+設定 translation=off
+打 mpf
+選單沒有 強積金
+按 Esc
+設定 translation=follow readings.en2zh=false
+打 fps
+選單沒有 轉數快
+按 Esc
+打 kwuntong
+選單有 觀塘 Kwun␣Tong
+
+【手動首選保留，現有英文詞不被地名替代】
+上文 我
+打 central
+見到 central
+選單有 中環
+按 Esc
+打 kwuntong
+見到 觀塘 Kwun␣Tong
+自訂 2 always
+見到 Kwun␣Tong
+按 Esc
+重開
+打 kwuntong
+見到 Kwun␣Tong
+按 Esc
+打 hi
+見到 的 我
+
+【關閉近音與校正後不主動補碼】
+設定 fuzzy_jyutping=false fuzzy_pinyin=false typo_correction=false
+打 leihou
+選單沒有 你好
+按 Esc
+打 zhognwen
+選單沒有 中文
+按 Esc
+設定 fuzzy_jyutping=true fuzzy_pinyin=true typo_correction=true readings.pinyin=false readings.jyutping=false
+打 leihou
+選單沒有 你好
+按 Esc
+打 zhognwen
+選單沒有 中文
+
+【機械轉寫的韓文不會擋住中文錯碼建議】
+設定 extra_languages=["ko","de","fr","es","it"] typo_correction=true
+打 zhognwen
+選單有 中文
+按 Esc
+打 gksrmf
+見到 한글
+按 Esc
+設定 typo_correction=false
+打 zhognwen
+選單沒有 中文

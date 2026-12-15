@@ -1,0 +1,126 @@
+規則：標點和字形：標點預設半形；Control 加 . 轉全形，轉了就一直有效（所有輸入框、重開之後），即是改了設定；設定可以改成預設全形
+規則：標點和字形：每個回答都說現在的標點是半形還是全形
+規則：標點和字形：輸出預設繁體香港用字，設定可以改成简体
+規則：試用後再定 1：標點預設用半形，設定可改
+設定：primary=quick
+
+【標點預設半形】
+打 hi
+按 ,
+上屏 的,
+打 hi
+按 .
+文字 的,的.
+
+【沒有輸入碼時，標點照打】
+按 .
+文字 .
+按 ?
+文字 .?
+
+【Control 加 . 轉全形】
+按 Control+.
+沒有上屏
+打 hi
+按 ,
+上屏 的，
+按 .
+文字 的，。
+
+【再按一次 Control 加 . 轉回自動】
+按 Control+.
+按 Control+.
+設定值 auto_punctuation=true
+打 hi
+按 ,
+上屏 的，
+
+【Control 加 . 轉了就一直有效：另一個輸入框也是全形】
+按 Control+.
+打 hi
+按 ,
+上屏 的，
+新輸入框
+打 hi
+按 ,
+上屏 的，
+設定值 punctuation=full
+
+【Control 加 . 轉了，重開之後也是全形】
+按 Control+.
+重開
+標點 全形
+打 hi
+按 ,
+上屏 的，
+
+【回答說現在的標點】
+標點 半形
+按 Control+.
+標點 全形
+按 Control+.
+標點 半形
+
+【按過 Control 加 . 之後，設定照樣改得到】
+按 Control+.
+標點 全形
+設定 punctuation=half
+標點 半形
+打 hi
+按 ,
+上屏 的,
+
+【改了設定，下一個回答就說新的】
+標點 半形
+設定 punctuation=full
+標點 全形
+
+【英文直打時是半形】
+設定 punctuation=full left_shift=english
+按 左Shift
+標點 半形
+按 左Shift
+標點 全形
+
+【設定改成預設全形】
+設定 punctuation=full
+打 hi
+按 ,
+上屏 的，
+按 ?
+按 !
+文字 的，？！
+
+【全形時，Control 加 . 轉自動，再按回半形】
+設定 punctuation=full
+按 Control+.
+設定值 auto_punctuation=true
+按 Control+.
+打 hi
+按 ,
+上屏 的,
+設定值 punctuation=half
+
+【輸出預設繁體】
+打 jnoh
+見到 輸入
+按 空格
+上屏 輸入
+
+【設定改成简体】
+設定 script=simplified
+打 jnoh
+見到 输入
+按 空格
+上屏 输入
+打 hion
+見到 我们
+
+【改成简体之後，之前揀過的字仍然記得】
+打 jn
+見到 輸 乾
+揀 2
+上屏 乾
+設定 script=simplified
+打 jn
+見到 乾 输

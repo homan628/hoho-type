@@ -1,0 +1,212 @@
+規則：中文內的英文句尾與多字母網域共用句點，只有完整後綴才確認為網址。
+字典：完整
+設定：primary=quick auto_punctuation=true smart_alphanumeric=true
+
+【中文後直接輸入完整網址】
+上文 加入到
+打 google.com
+按 Return
+文字 加入到google.com
+沒有輸入碼
+上文 我
+打 example.net
+按 空格
+文字 我example.net
+上文 我abc
+打 .net
+按 Return
+文字 我abc.net
+
+【先選英文或已有英文上文】
+上文 加入到
+打 google
+按 空格
+打 .com
+按 Return
+文字 加入到google.com
+上文 加入到google
+打 .com
+按 空格
+文字 加入到google.com
+上文 加入到Google
+打 .COM
+按 Return
+文字 加入到Google.COM
+
+【網址後面有路徑、參數、錨點或第二個後綴】
+上文 網址
+打 google.com/Help?id=42
+文字 網址google.com/Help?id=42
+沒有輸入碼
+上文 搜尋
+打 google.co.jp?q=hk
+文字 搜尋google.co.jp?q=hk
+沒有選單
+上文 前往
+打 google.com.hk#home
+文字 前往google.com.hk#home
+上文 參考
+打 google.dev
+按 Return
+文字 參考google.dev
+
+【真正的句尾和下一個英文單字保留中文標點】
+上文 我
+打 meeting.
+輸入碼 。
+離開輸入框
+文字 我meeting。
+新輸入框
+上文 我
+打 meeting.company
+按 Return
+文字 我meeting。company
+上文 我
+打 meeting.hi
+按 空格
+文字 我meeting。我
+上文 我meeting。
+打 com
+按 Return
+文字 我meeting。com
+上文 我
+打 meeting,
+文字 我meeting，
+上文
+打 hi.
+文字 我。
+上文
+打 toukyou.
+文字 東京。
+
+【後綴可以刪改及取消】
+上文 加入到
+打 google.co
+輸入碼 .co
+按 ⌫
+打 om
+按 Return
+文字 加入到google.com
+上文 加入到
+打 google.c
+輸入碼 .c
+按 Esc
+文字 加入到google。
+上文 加入到
+打 google.
+按 ⌫
+文字 加入到google
+沒有輸入碼
+
+【關閉網址辨識時保留原本中文句號】
+設定 smart_alphanumeric=false
+上文 加入到
+打 google.com
+按 Return
+文字 加入到google。com
+
+【無游標前文時亦不刪除既有文字】
+上文 不提供
+打 hi
+按 空格
+打 google.com
+按 Return
+文字 我google.com
+
+【網址後用逗號結束、滑鼠選擇及失焦】
+上文 加入到
+打 google.com,
+文字 加入到google.com，
+上文 加入到
+打 google.com
+輸入碼 .com
+離開輸入框
+文字 加入到google.com
+上文 加入到
+打 google.com
+點 1
+文字 加入到google.com
+上文 加入到
+打 google.com
+揀 1
+文字 加入到google.com
+
+【先用 Return 輸入原文和自動空格的英文都保留網址】
+上文 加入到
+打 google
+按 Return
+打 .com
+按 Return
+文字 加入到google.com
+上文 加入到
+設定 english_space=auto
+打 google
+按 空格
+打 .com
+按 Return
+文字 加入到google.com
+上文 加入到
+設定 english_space=shown
+打 google
+按 空格
+打 .com
+按 Return
+文字 加入到google.com
+
+【以中文句號結尾後接另一個短中文碼】
+上文 我
+打 meeting.o
+按 空格
+文字 我meeting。人
+上文 我
+打 meeting.ona
+按 空格
+文字 我meeting。今日
+
+【中文後輸入新後綴，空格或 Return 均只確認網域】
+上文 我
+打 google.xyz
+輸入碼 .xyz
+按 空格
+文字 我google.xyz
+沒有輸入碼
+上文 參考
+打 google.BIZ
+按 Return
+文字 參考google.BIZ
+上文 參考
+打 google.tech/Help?id=42
+文字 參考google.tech/Help?id=42
+沒有選單
+
+【完整連結、短網域和香港多段後綴保留原文】
+上文 參考
+打 https://example.xyz/Help?id=42
+文字 參考https://example.xyz/Help?id=42
+上文 參考
+打 x.xyz/abc
+文字 參考x.xyz/abc
+上文 參考
+打 x.com/abc
+文字 參考x.com/abc
+上文 參考
+打 google.org.hk?q=3
+文字 參考google.org.hk?q=3
+
+【新後綴未打完或接上其他字母，仍可接中文或下一個英文單字】
+上文 我
+打 meeting.x
+按 空格
+文字 我meeting。係
+上文 我
+打 meeting.b
+按 空格
+文字 我meeting。月
+上文 我
+打 meeting.technique
+按 Return
+文字 我meeting。technique
+上文 我
+打 meeting.bizdev
+按 Return
+文字 我meeting。bizdev

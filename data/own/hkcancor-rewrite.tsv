@@ -1,0 +1,13 @@
+# 參照 K. K. Luke 的 HKCanCor（https://github.com/fcbond/hkcancor）及 CanCLID 的 rime-cantonese 字表。
+# CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 。hoho type 調整口語轉寫及排除非詞語標記。
+# 字<Tab>粵拼<Tab>改成。HKCanCor（1997–98 年的轉寫）有幾個字的寫法和現在打字的習慣不同。
+# 統計詞頻前，把讀音相同的改成 rime-cantonese 用的寫法，否則「𡃉」會排在「㗎」前面。
+# 「改成」寫 - 的不計：這兩個是轉寫用來記停頓聲的字，沒有人會打。
+𡃉	gaa3	㗎
+囖	lo1	囉
+嚹	laa3	喇
+喇	laa1	啦
+哩	ni1	呢
+來	lai4	嚟
+喀	haak6	-
+𠻺	aa6	-

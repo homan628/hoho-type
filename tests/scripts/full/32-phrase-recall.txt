@@ -1,0 +1,188 @@
+規則：速成拼句辨識粵語完成式。已選長句提供後半句建議，不寫入單字或較短碼的次數。
+字典：完整
+設定：primary=quick
+
+【按原碼區分左和咗，不補上沒有輸入的未】
+打 hionaovkmoe
+見到 我今日食左飯
+按 空格
+上屏 我今日食左飯
+新輸入框
+打 onaovkmoe
+見到 今日食左飯
+第1位來源 學習
+按 空格
+上屏 今日食左飯
+上文
+打 onaovrmoe
+見到 今日食咗飯
+按 Esc
+打 hionaovrmoe
+見到 我今日食咗飯
+
+【未學習過也能辨認時間和完成式】
+打 onaovkmoe
+見到 今日食左飯
+按 Esc
+打 osonaovkmoe
+見到 佢今日食左飯
+
+【一個完整長句也可帶出以前未選過的後半句】
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格
+上屏 我今日飲水
+重開
+打 onaooe
+見到 今日飲水
+第1位來源 學習
+按 Esc
+打 ooe
+見到 飲水
+按 Esc
+打 on
+見到 們 今
+按 Esc
+打 hi
+見到 我 的
+
+【刪除或清除長句學習後不再推優】
+設定 backspace_takes_back=true
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格 ⌫ Esc
+打 onaooe
+見不到 今日飲水
+按 Esc
+打 hionaooe
+按 空格
+上文
+打 onaooe
+見到 今日飲水
+按 Esc
+清除學習
+打 onaooe
+見不到 今日飲水
+
+【直接選字和手動偏好優先】
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格
+上文
+打 onaooe
+見到 今日飲水 倒是隻
+揀 2
+上文
+打 onaooe
+見到 倒是隻
+自訂 2 always
+重開
+打 onaooe
+見到 今日飲水
+
+【私人輸入與錯誤碼不會生成較短建議】
+設定 learning=false
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格
+設定 learning=true
+上文
+打 onaooe
+見不到 今日飲水
+按 Esc
+新增詞 xxonaooe 我今日飲水
+打 xxonaooe
+按 空格
+上文
+打 onaooe
+見不到 今日飲水
+
+【學習可合併並跟隨字形】
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格
+匯出學習 a
+清除學習
+合併學習 a
+設定 script=simplified
+上文
+打 onaooe
+見到 今日饮水
+按 Esc
+設定 readings.quick=false
+打 onaooe
+見不到 今日饮水
+
+【停用學習時的文字不會在重新啟用後併入新詞】
+設定 learning=false
+新增詞 hionaooe 我今日飲水
+打 hionaooe
+按 空格
+設定 learning=true
+打 hi
+按 空格
+新輸入框
+打 hionaooehi
+選單沒有 我今日飲水我
+
+【不在我們中間切斷，當日同分重開後仍沿用最近一次選字】
+新增詞 hionaovkmoe 我們是幾一隻
+打 hionaovkmoe
+按 空格
+新輸入框
+打 onaovkmoe
+見到 今日食左飯
+選單沒有 們是幾一隻
+按 Esc
+打 hionaovkmoe
+自訂 1 reset
+見到 我們是幾一隻 我今日食左飯
+揀 2
+重開
+打 onaovkmoe
+見到 今日食左飯
+選單沒有 們是幾一隻
+
+【完成式也可用於另一組動詞和賓語】
+打 onaookme
+見到 今日飲左水
+按 Esc
+打 onaovkmoe
+見不到 倒是幾一隻
+按 Tab
+焦點 今日
+按 Tab
+焦點 食
+按 Tab
+焦點 左
+按 Tab
+焦點 飯
+按 Return
+上屏 今日食左飯
+
+【已選的速成拼句和後半句不會繞過來源設定】
+打 onaovkmoe
+按 空格
+新增詞 hionaooe 我今日飲水
+新輸入框
+打 hionaooe
+按 空格
+新輸入框
+打 onaooe
+見到 今日飲水
+按 空格
+設定 readings.quick=false
+新輸入框
+打 onaovkmoe
+選單沒有 今日食左飯
+按 Esc
+打 onaooe
+選單沒有 今日飲水
+按 Esc
+新增詞 onaooe 今日飲水
+打 onaooe
+見到 今日飲水
+按 Esc
+設定 readings.quick=true
+打 onaovkmoe
+見到 今日食左飯

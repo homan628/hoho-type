@@ -1,0 +1,115 @@
+規則：完整拼法、重音、符號、代號及常用別名均能找到專名，保留原來的大小寫。
+字典：完整
+設定：primary=quick english_space=off
+
+【獨立製錶及大小寫】
+打 naoyahida
+見到 NAOYA␣HIDA␣&␣Co.
+按 Esc
+打 hmoser
+選單有 H.␣Moser␣&␣Cie.
+按 Esc
+打 fpjourne
+見到 F.P.Journe
+按 Esc
+打 rolexgmt
+選單有 Rolex␣GMT-Master␣II
+
+【男裝及日本店舖】
+打 thearmoury
+見到 The␣Armoury
+按 Esc
+打 ringjacket
+見到 RING␣JACKET
+按 Esc
+打 andersonandsheppard
+選單有 Anderson␣&␣Sheppard
+按 Esc
+打 aimeleondore
+選單有 Aimé␣Leon␣Dore
+按 Esc
+打 beamsplus
+見到 BEAMS␣PLUS
+按 Esc
+打 tsutayabooks
+選單有 TSUTAYA␣BOOKS
+
+【型號含數字時，使用字母別碼】
+打 leicaqthree
+見到 Leica␣Q3
+按 Esc
+打 sonyaiv
+見到 Sony␣α7␣IV
+按 Esc
+打 fujixvi
+見到 FUJIFILM␣X100VI
+按 Esc
+打 porschenineeleven
+見到 Porsche␣911
+按 Esc
+打 nissangtr
+見到 Nissan␣GT-R
+
+【設計師、創作人及日文姓名次序】
+打 yamamotoyohji
+選單有 Yohji␣Yamamoto
+按 Esc
+打 kawakuborei
+選單有 Rei␣Kawakubo
+按 Esc
+打 kurosawaakira
+選單有 Akira␣Kurosawa
+按 Esc
+打 itoutoyoo
+選單有 Toyo␣Ito
+按 Esc
+打 dieterrams
+選單有 Dieter␣Rams
+按 Esc
+打 anglee
+選單有 Ang␣Lee
+
+【地名和日語長音】
+打 kyoutostation
+選單有 Kyōto␣Station
+按 Esc
+打 daikanyama
+選單有 Daikanyama
+按 Esc
+打 westkowloon
+選單有 West␣Kowloon
+按 Esc
+打 daanforestpark
+選單有 Daan␣Forest␣Park
+
+【各類專名開關互相獨立】
+設定 extra_languages=["people"]
+打 naoyahida
+選單沒有 NAOYA␣HIDA␣&␣Co.
+按 Esc
+打 yamamotoyohji
+選單有 Yohji␣Yamamoto
+按 Esc
+打 kyoutostation
+選單沒有 Kyōto␣Station
+按 Esc
+設定 extra_languages=["places","brands"]
+打 yamamotoyohji
+選單沒有 Yohji␣Yamamoto
+按 Esc
+打 kyoutostation
+選單有 Kyōto␣Station
+按 Esc
+打 naoyahida
+選單有 NAOYA␣HIDA␣&␣Co.
+
+【原有首選和短碼繼續有效】
+上文 你
+打 hi
+見到 的 我
+按 Esc
+打 hello
+見到 hello
+按 Esc
+打 alange
+見到 A.␣Lange␣&␣Söhne

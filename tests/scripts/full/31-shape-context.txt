@@ -1,0 +1,165 @@
+規則：速成同碼的修飾語和量詞按後面的名詞區分，保留完整碼的學習和原有的分段。
+字典：完整
+設定：primary=quick
+
+【兩種資字碼都能直接輸入新資料】
+打 ylicfj
+見到 新資料 部資料
+按 空格
+文字 新資料
+上文
+打 ylmcfj
+見到 新資料 部資料
+按 空格
+文字 新資料
+
+【較長的句子也保留完整詞語】
+打 qoocylicfj
+見到 提供新資料
+按 Esc
+打 vkmnylicfj
+見到 收到新資料
+按 Esc
+打 ylicfjij
+見到 新資料庫
+按 Esc
+打 aeylicfj
+見到 最新資料 最近資料
+
+【修飾語適用於不同名詞】
+打 ylykoq
+見到 新文件 部文件
+按 Esc
+打 ylledm
+見到 新版本 部版本
+按 Esc
+打 ylhfvu
+見到 新系統
+按 Esc
+打 ylmsip
+見到 新功能
+按 Esc
+打 ylvvgm
+見到 新網址
+按 Esc
+打 ylbbke
+見到 新朋友
+按 Esc
+打 ylbqhs
+見到 新用戶
+按 Esc
+打 ylqdi
+見到 新手機 部手機
+
+【已有完整詞語、量詞和單字不受影響】
+打 yl
+見到 部 新
+按 Esc
+打 ylan
+見到 部門
+按 Esc
+打 ylch
+見到 部分
+按 Esc
+打 ogylicfj
+見到 全部資料
+按 Esc
+打 obylicfj
+見到 內部資料
+按 Esc
+打 mylmubw
+見到 一部電腦
+按 Esc
+打 yrylmuah
+見到 這部電影
+按 Esc
+打 yloq
+見到 新年
+
+【上文需要量詞時保留部】
+上文 呢
+打 ylmubw
+見到 部電腦
+按 Esc
+上文 買咗一
+打 ylqdi
+見到 部手機
+按 Esc
+上文 內
+打 ylicfj
+見到 部資料
+按 Esc
+上文 更新
+打 ylykoq
+見到 新文件
+
+【可以逐段修改，單字偏好不會改寫整個詞語】
+打 yl
+自訂 1 always
+按 Esc
+打 ylicfj
+見到 新資料
+按 Tab
+焦點 新
+按 Tab
+焦點 資料
+按 Return
+文字 新資料
+上文
+打 yl
+見到 部 新
+
+【完整碼的手動偏好和改選仍有效】
+打 ylicfj
+見到 新資料 部資料
+自訂 2 always
+按 Esc
+重開
+打 ylicfj
+見到 部資料 新資料
+自訂 1 reset
+見到 新資料 部資料
+揀 2
+重開
+打 ylicfj
+見到 部資料
+
+【簡體和自動讀法沿用同一修飾語】
+設定 primary=auto script=simplified
+打 ylicfj
+見到 新资料
+按 Esc
+設定 script=traditional
+打 ylmcfj
+見到 新資料
+
+【常見量詞同碼要能選擇，不強行改寫正常詞語】
+打 yrylmubw
+見到 高速電腦 這部電腦
+按 Esc
+打 ogylqdi
+見到 全部手機 全新手機
+
+【指示詞跟手機同時輸入，避免把這變為過】
+打 yrylqdi
+見到 這部手機 過部手機
+按 Esc
+上文 有
+打 ylicfj
+見到 新資料
+按 Esc
+上文 需要買
+打 ylqdi
+見到 部手機
+
+【同碼整詞次數和改選加分都相同時，按語境決定先後】
+打 ylicfj
+自訂 2 always
+揀 2
+上文
+打 ylicfj
+自訂 1 reset
+揀 2
+上文
+打 ylicfj
+見到 新資料

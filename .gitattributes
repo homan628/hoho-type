@@ -1,0 +1,9 @@
+# Keep checksummed dictionary inputs identical across platforms.
+data/own/*.tsv text eol=lf
+data/own/*-LICENSE.txt text eol=lf
+*.sh text eol=lf
+mac/installer/scripts/* text eol=lf
+*.gz binary
+*.zip binary
+*.ttf binary
+*.png binary

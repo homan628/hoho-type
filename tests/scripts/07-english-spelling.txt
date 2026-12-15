@@ -1,0 +1,56 @@
+規則：英文：字的寫法：字典記着每個字本身的大小寫
+規則：英文：字的寫法：你按 Shift 打的大楷照你打的；整個字大楷時補完也是大楷；大楷只管這一個字
+規則：英文：字的寫法：有撇號的字不用打撇號
+規則：英文：字的寫法：同一個字有大小兩個寫法時小寫在前
+
+【字典記着每個字本身的大小寫】
+上文 我
+打 monday
+見到 Monday
+按 Esc
+打 iphone
+見到 iPhone
+按 Esc
+打 i
+見到 I
+按 Esc
+打 mtr
+見到 MTR
+
+【按 Shift 打的大楷照你打的】
+打 The
+見到 The
+按 空格
+上屏 The␣
+
+【整個字大楷時，補完也是大楷】
+打 EXT
+見到 EXT EXTRA EXTEND EXTRAORDINARY
+揀 2
+上屏 EXTRA␣
+
+【開頭大楷時，補完也是開頭大楷】
+打 Ext
+見到 Ext Extra Extend Extraordinary
+
+【大楷只管這一個字，下一個字回復小寫】
+打 The
+按 空格
+打 the
+見到 the
+按 空格
+文字 The␣the␣
+
+【有撇號的字不用打撇號】
+上文 我
+打 dont
+見到 don't
+按 空格
+上屏 don't␣
+打 im
+見到 I'm
+
+【同一個字有大小兩個寫法時小寫在前】
+上文 我
+打 apple
+見到 apple Apple

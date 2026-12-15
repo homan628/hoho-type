@@ -1,0 +1,32 @@
+#!/bin/sh
+# Runs after the installer put HohoType.app in place: for all users in
+# /Library/Input Methods (as root), or for this user in ~/Library/Input
+# Methods (as the user). Stops the old copy so the system starts the new one,
+# moves a copy for this user only to the Trash when the new one is for all
+# users (two copies would show twice in the input menu), and registers it.
+# Touches no other input method.
+set -eu
+if [ "$(/usr/bin/id -u)" -eq 0 ]; then
+  app="/Library/Input Methods/HohoType.app"
+  user="$(/usr/bin/stat -f%Su /dev/console)"
+  case "$user" in ""|root|loginwindow|_*) exit 0 ;; esac
+  uid="$(/usr/bin/id -u "$user")"
+  [ "$uid" -ne 0 ] || exit 0
+  home="$(/usr/bin/dscl . -read "/Users/$user" NFSHomeDirectory | /usr/bin/sed -n 's/^NFSHomeDirectory: //p')"
+  as_user() { /bin/launchctl asuser "$uid" /usr/bin/sudo -u "$user" "$@"; }
+  own="$home/Library/Input Methods/HohoType.app"
+  if [ -n "$home" ] && [ -d "$own" ] && [ ! -L "$own" ] &&
+     [ "$(/usr/bin/plutil -extract CFBundleIdentifier raw -o - "$own/Contents/Info.plist" 2>/dev/null)" = "org.hohotype.inputmethod.HohoType" ]; then
+    as_user /bin/mv "$own" "$home/.Trash/HohoType $(/bin/date +%Y%m%d-%H%M%S).app" || true
+  fi
+else
+  app="$HOME/Library/Input Methods/HohoType.app"
+  uid="$(/usr/bin/id -u)"
+  as_user() { "$@"; }
+fi
+
+/usr/bin/pkill -u "$uid" -x HohoType 2>/dev/null || true
+/usr/bin/pkill -u "$uid" -x TextInputMenuAgent 2>/dev/null || true
+/bin/sleep 1
+as_user "$app/Contents/MacOS/HohoType" --install || true
+exit 0

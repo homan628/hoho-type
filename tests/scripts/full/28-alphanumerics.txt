@@ -1,0 +1,417 @@
+規則：連續輸入型號、格式、交通、時間及貨幣時，數字屬於原文。其他數字仍可選字。
+字典：完整
+設定：primary=quick auto_punctuation=true english_space=off
+
+【常用產品和格式】
+打 iphone16
+文字 iPhone␣16
+沒有選單
+上文 測試
+打 mp4
+文字 測試MP4
+上文 版本
+打 v2
+文字 版本v2
+
+【交通、樓層與混合代號】
+打 A21
+文字 A21
+上文 巴士
+打 E11A
+文字 巴士E11A
+上文 地鐵
+打 A1
+文字 地鐵A1
+上文 巴士
+打 2A
+文字 巴士2A
+上文 航班
+打 CX888
+文字 航班CX888
+上文 模式
+打 B2B
+文字 模式B2B
+
+【時間和金額】
+打 3pm
+按 空格
+文字 3pm
+上文 今晚
+打 7:30pm
+按 空格
+文字 今晚7:30pm
+上文 價錢
+打 hkd1280
+文字 價錢HKD␣1280
+上文 金額
+打 HK$1,280.50
+文字 金額HK$1,280.50
+
+【數字仍能選擇中文與英文】
+打 hi
+按 2
+文字 的
+上文 我
+打 hello
+按 1
+文字 我hello
+
+【關閉辨識後保留原有數字行為】
+設定 smart_alphanumeric=false
+打 iphone
+按 1
+文字 iPhone
+
+【電話和網址】
+打 852-1234-5678
+文字 852-1234-5678
+上文 網址
+打 https://supabase.com/docs?v=2
+文字 網址https://supabase.com/docs?v=2
+上文 電郵
+打 user@example.com
+文字 電郵user@example.com
+
+【拼音分音符】
+設定 primary=pinyin
+打 xi'an
+見到 西安
+按 空格
+文字 西安
+
+【中文句中夾用英文時沿用中文標點】
+上文 我
+打 meeting
+按 ,
+文字 我meeting，
+上文 你好
+打 PDF
+按 Shift+?
+文字 你好PDF？
+
+【純英文及明確的選字操作不變】
+打 PDF
+按 2
+文字 PDFS
+上文 等
+打 v
+按 ↓
+按 2
+文字 等好
+
+【網址安全保留大小寫、手動 Return 和中文後文字】
+打 github.com
+按 Return
+文字 github.com
+上文 見
+打 www.example.com?q=iphone16
+文字 見www.example.com?q=iphone16
+上文 聯絡
+打 user+team@sample.com
+文字 聯絡user+team@sample.com
+
+【拼音分音符可刪除及取消】
+設定 primary=pinyin
+打 chang'an
+選單有 長安
+按 Esc
+沒有選單
+打 xi'a
+按 ⌫ ⌫
+字母 xi
+按 Esc
+打 xi'an
+按 Return
+文字 xi'an
+
+【句子界線及英文原文】
+上文 我
+打 meeting
+按 空格
+按 ,
+文字 我meeting，
+上文 Done.
+打 hello
+見到 hello
+按 Esc
+設定 english_space=auto
+上文 請
+打 check
+按 空格
+打 email
+按 ,
+文字 請check␣email,
+
+【中文選字後再輸入數字】
+打 hi
+按 2
+按 1
+文字 的1
+上文 3
+打 ngo
+按 空格
+文字 3我
+
+【拼音分隔符後仍可繼續打多個音節】
+設定 primary=pinyin
+打 tian'anmen
+見到 天安門
+按 空格
+文字 天安門
+設定 script=simplified
+打 chang'an
+見到 长安
+按 空格
+文字 天安門长安
+設定 script=traditional
+打 ping'an
+見到 平安
+
+【中文混合時刻與出口編號，時間符號仍用半形】
+上文 今晚
+打 7:30pm
+按 Shift+?
+文字 今晚7:30pm？
+上文 改到
+打 3pm
+按 空格
+按 ,
+文字 改到3pm，
+上文 出口
+打 A1
+按 !
+文字 出口A1！
+上文 售價
+打 3.14
+文字 售價3.14
+
+【時間及型號保留普通英文空格】
+設定 english_space=auto
+打 7:30pm
+按 空格
+文字 7:30pm␣
+打 iphone16
+文字 7:30pm␣iPhone␣16
+上文 測試
+打 hkd1280.50
+文字 測試HKD␣1280.50
+
+【英數辨識關閉時，保留原來的數字選字】
+設定 smart_alphanumeric=false
+打 v
+按 2
+文字 好
+
+【大寫和網址輸入不會觸發單按 Shift 切換】
+設定 left_shift=english right_shift=english
+打 A21
+文字 A21
+模式 中文
+上文 網址
+打 https://Example.com/Docs?version=2
+文字 網址https://Example.com/Docs?version=2
+模式 中文
+
+【停下來選字和手動置頂優先】
+打 v
+過 1 秒
+按 2
+文字 好
+上文 我
+打 iphone
+過 1 秒
+按 1
+文字 我iPhone
+上文
+新增詞 v 版本
+打 v
+按 1
+文字 版本
+
+【短代碼的連續大寫字母】
+打 2FA
+文字 2FA
+上文 地點
+打 123ABC
+文字 地點123ABC
+
+【網址中的快捷短語、括號和表單符號保持原樣】
+設定 paired_punctuation=true quick_phrases=true
+打 https://example.org/;date
+按 空格
+文字 https://example.org/;date␣
+上文 網址
+打 https://example.com/my(thing)
+文字 網址https://example.com/my(thing)
+沒有輸入碼
+上文 網址
+打 https://api.example.org/submit?ids[]=1&v=2
+文字 網址https://api.example.org/submit?ids[]=1&v=2
+沒有輸入碼
+
+【數字後的規格單位，仍可用 Return 原樣輸入】
+打 1080p
+見到 p
+按 空格
+文字 1080p
+上文 重量
+打 3kg
+見到 kg
+按 空格
+文字 重量3kg
+上文 容量
+打 256gb
+見到 GB
+按 空格
+文字 容量256GB
+上文 容量
+打 32gb
+按 Return
+文字 容量32gb
+上文 規格
+打 4k
+見到 K
+按 空格
+文字 規格4K
+
+【地址與通訊協定】
+打 foo_bar@example.hk
+文字 foo_bar@example.hk
+上文 用戶
+打 test_user@example.com
+文字 用戶test_user@example.com
+上文 支援
+打 IPv6
+文字 支援IPv6
+
+【普通中文短碼後的標點和單字優先仍有效】
+打 hi
+按 _
+文字 我——
+上文 第
+打 3ngo
+按 空格
+文字 第3我
+上文
+新增詞 kg 測試
+打 5kg
+見到 測試
+選單有 kg
+
+【單字母網址保留首字母、半形句點和大小寫】
+打 x.
+文字 x.
+打 com
+文字 x.com
+沒有輸入碼
+上文
+打 X.com
+文字 X.com
+沒有選單
+上文
+打 x.COM
+文字 x.COM
+上文
+打 X.ai
+文字 X.ai
+
+【中文句中的網址、查詢、錨點與數字不變成選字】
+上文 網址
+打 x.com/abc
+文字 網址x.com/abc
+沒有輸入碼
+上文 請看
+打 x.com?arg=1
+文字 請看x.com?arg=1
+上文 前往
+打 X.com#home
+文字 前往X.com#home
+上文
+打 hi
+按 空格
+打 x.com/Help?id=42
+文字 我x.com/Help?id=42
+
+【全形標點下的單字母網址與已確認中文句尾】
+設定 auto_punctuation=false punctuation=full
+打 x.com?arg
+文字 x.com?arg
+上文
+打 X.com/abc
+文字 X.com/abc
+上文
+打 a.
+文字 日。
+上文
+打 x
+按 空格 .
+文字 係。
+
+【其他小寫單字碼仍可直接用句號選字，關閉辨識時照舊】
+打 a.
+文字 日。
+上文
+打 x
+按 ,
+文字 係，
+上文
+設定 smart_alphanumeric=false
+打 x.
+文字 係。
+
+【單字母網址可用明確的大寫或已輸入的半形句點】
+打 T.co/abc
+文字 T.co/abc
+上文 t.
+打 me/abc
+文字 t.me/abc
+上文 a.
+打 com?arg
+文字 a.com?arg
+上文
+打 3.14
+文字 3.14
+
+【單字母網址不影響連接其他單字的標點】
+打 x.com
+按 空格
+打 hi
+按 空格 .
+文字 x.com␣我。
+上文
+設定 paired_punctuation=true
+按 (
+打 x.com
+文字 (x.com
+輸入碼 )
+打 /abc
+按 Tab
+文字 (x.com/abc)
+上文
+上文 不提供
+打 x.com?arg
+文字 x.com?arg
+
+【不完整的域名後綴仍可用 Return 一次確認原文】
+上文 x.
+打 ok
+按 Return
+上屏 ok
+文字 x.ok
+上文 x.
+打 c
+按 Esc
+文字 x.
+上文
+打 x.org
+文字 x.org
+沒有輸入碼
+
+【網址未打完時顯示原文，仍可刪除】
+打 x.c
+輸入碼 c
+按 ⌫
+文字 x.
+打 com
+文字 x.com
+沒有輸入碼

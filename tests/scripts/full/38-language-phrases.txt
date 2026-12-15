@@ -1,0 +1,74 @@
+規則：常用整句保留每種語言本身的空格、標點和重音。
+字典：完整
+設定：primary=quick english_space=off extra_languages=["de","fr","es","it","ko"]
+
+【韓文兩套式和羅馬字還原分詞】
+打 annyeonghigaseyo
+選單有 안녕히␣가세요 안녕히가세요
+按 Esc
+打 dkssudglrktpdy
+選單有 안녕히␣가세요 안녕히가세요
+
+【韓文聊天常用單字母】
+打 zzz
+選單有 ㅋㅋㅋ
+按 Esc
+打 gg
+選單有 ㅎㅎ
+按 Esc
+打 bb
+選單有 ㅠㅠ
+按 Esc
+打 nn
+選單有 ㅜㅜ
+
+【德文保留變音和大小寫】
+打 schoenentag
+選單有 Schönen␣Tag!
+按 Esc
+打 schonentag
+選單有 Schönen␣Tag!
+按 Esc
+打 vielendank
+選單有 Vielen␣Dank!
+
+【法文保留撇號和重音】
+打 silvousplait
+選單有 s’il␣vous␣plaît
+按 Esc
+打 abientot
+選單有 À␣bientôt␣!
+按 Esc
+打 mercibeaucoup
+選單有 Merci␣beaucoup␣!
+
+【西班牙文保留前後問號及感嘆號】
+打 comoestas
+選單有 ¿Cómo␣estás?
+按 Esc
+打 muchasgracias
+選單有 ¡Muchas␣gracias!
+
+【意大利文保留撇號】
+打 cheorae
+選單有 Che␣ora␣è?
+按 Esc
+打 dovelastazione
+選單有 Dov’è␣la␣stazione?
+按 Esc
+打 graziemille
+選單有 Grazie␣mille!
+
+【停用語言不補全對應句子】
+設定 extra_languages=[]
+打 schoenentag
+選單沒有 Schönen␣Tag!
+按 Esc
+打 comoestas
+選單沒有 ¿Cómo␣estás?
+按 Esc
+打 gg
+選單沒有 ㅎㅎ
+按 Esc
+打 annyeonghigaseyo
+選單沒有 안녕히␣가세요

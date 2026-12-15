@@ -1,0 +1,141 @@
+# 地區	字詞	讀音（香港用粵拼，台灣用拼音）	常用級別（同 hk-words.tsv）
+# 漢字詞只補詞頻下限。以 0 開頭的寫法只收指定讀音，不參與詞頻和字形。
+hk	0傾	ling4 king1	2
+hk	0尊	ling4 zyun1	2
+hk	咁又點	gam2 jau6 dim2	3
+hk	好癲	hou2 din1	3
+hk	癲到	din1 dou3	2
+hk	真係癲	zan1 hai6 din1	2
+hk	好癲喎	hou2 din1 wo3	2
+hk	你玩晒	nei5 waan2 saai3	2
+hk	你玩埋我嗰份	nei5 waan2 maai4 ngo5 go2 fan6	2
+hk	你個嘢壞咗呀	nei5 go3 je5 waai6 zo2 aa3	1
+hk	講呢啲傷感情	gong2 ni1 di1 soeng1 gam2 cing4	1
+hk	真心咩	zan1 sam1 me1	2
+hk	認真咩	jing6 zan1 me1	2
+hk	又係你	jau6 hai6 nei5	2
+hk	咩事先	me1 si6 sin1	2
+hk	做咩啫	zou6 me1 zek1	2
+hk	做乜鳩	zou6 mat1 gau1	1
+hk	做乜鬼	zou6 mat1 gwai2	2
+hk	你冇嘢呀嘛	nei5 mou5 je5 aa3 maa3	1
+hk	我真係恭喜你	ngo5 zan1 hai6 gung1 hei2 nei5	1
+hk	我接受唔到	ngo5 zip3 sau6 m4 dou2	2
+hk	我頂唔順	ngo5 ding2 m4 seon6	2
+hk	笑到仆街	siu3 dou3 puk1 gaai1	2
+hk	笑到收唔到聲	siu3 dou3 sau1 m4 dou2 seng1	1
+hk	笑撚死	siu3 lan2 sei2	1
+hk	笑到喊	siu3 dou3 haam3	2
+hk	笑到肚痛	siu3 dou3 tou5 tung3	2
+hk	笑死我	siu3 sei2 ngo5	2
+hk	笑死咗	siu3 sei2 zo2	2
+hk	笑咗	siu3 zo2	2
+hk	好有畫面	hou2 jau5 waa2 min6	2
+hk	睇到眼都突	tai2 dou3 ngaan5 dou1 dat6	1
+hk	世一呀	sai3 jat1 aa3	1
+hk	屈到爆	wat1 dou3 baau3	1
+hk	玩爛咗	waan2 laan6 zo2	1
+hk	堅離地	gin1 lei4 dei6	2
+hk	好離地	hou2 lei4 dei6	2
+hk	咩玩法	me1 waan2 faat3	2
+hk	水魚價	seoi2 jyu2 gaa3	2
+hk	打工仔日常	daa2 gung1 zai2 jat6 soeng4	1
+hk	打工魂	daa2 gung1 wan4	1
+hk	返工等放工	faan1 gung1 dang2 fong3 gung1	1
+hk	不想上班	bat1 soeng2 soeng5 baan1	2
+hk	脆上面	ceoi3 soeng6 min6	2
+hk	脆民	ceoi3 man4	2
+hk	出個脆	ceot1 go3 ceoi3	1
+hk	圍爐取暖	wai4 lou4 ceoi2 nyun5	2
+hk	痴線佬	ci1 sin3 lou2	1
+hk	咁都得	gam2 dou1 dak1	2
+hk	咁都得嘅	gam2 dou1 dak1 ge3	2
+hk	有冇搞錯呀	jau5 mou5 gaau2 co3 aa3	2
+hk	那咋了	naa5 zaa2 liu5	1
+hk	繃不住	baang1 bat1 zyu6	2
+
+tw	尬電	ga dian	3
+tw	脆友會懂	cui you hui dong	2
+tw	高麗菜煮蛋	gao li cai zhu dan	2
+tw	超派	chao pai	3
+tw	超派鐵拳	chao pai tie quan	2
+tw	情勒	qing le	3
+tw	情勒仔	qing le zi	2
+tw	暈船仔	yun chuan zi	2
+tw	暈爛	yun lan	2
+tw	暈爆	yun bao	2
+tw	工具人模式	gong ju ren mo shi	1
+tw	沒料	mei liao	2
+tw	有料喔	you liao o	2
+tw	笑爛	xiao lan	3
+tw	笑爛了	xiao lan le	2
+tw	笑到併軌	xiao dao bing gui	1
+tw	笑到岔氣	xiao dao cha qi	2
+tw	笑死我了	xiao si wo le	2
+tw	超好笑	chao hao xiao	3
+tw	有夠好笑	you gou hao xiao	2
+tw	有夠派	you gou pai	2
+tw	到底在幹嘛	dao di zai gan ma	2
+tw	在哈囉	zai ha luo	2
+tw	到底在哈囉	dao di zai ha luo	2
+tw	是在哈囉	shi zai ha luo	2
+tw	是在哈囉嗎	shi zai ha luo ma	2
+tw	是在哭喔	shi zai ku o	2
+tw	是在急什麼	shi zai ji shen me	2
+tw	你各位	ni ge wei	2
+tw	沒在跟你開玩笑	mei zai gen ni kai wan xiao	1
+tw	好了啦	hao le la	3
+tw	先不要欸	xian bu yao ei	1
+tw	確定欸	que ding ei	2
+tw	真的假的啦	zhen de jia de la	2
+tw	我就問	wo jiu wen	2
+tw	很會欸	hen hui ei	1
+tw	懂的就懂	dong de jiu dong	2
+tw	我真的會謝	wo zhen de hui xie	2
+tw	我真的會笑死	wo zhen de hui xiao si	2
+tw	我就爛	wo jiu lan	2
+tw	我沒了	wo mei le	2
+tw	我不行了	wo bu xing le	2
+tw	眼神死	yan shen si	2
+tw	超有感	chao you gan	2
+tw	尷尬到爆	gan ga dao bao	2
+tw	尬爆	ga bao	2
+tw	尬聊	ga liao	2
+tw	尬到不行	ga dao bu xing	1
+tw	靠北	kao bei	2
+tw	靠北喔	kao bei o	2
+tw	是在靠北	shi zai kao bei	1
+tw	傻眼貓咪	sha yan mao mi	2
+tw	母湯	mu tang	2
+tw	安捏	an nie	2
+tw	水喔	shui o	2
+tw	歸剛欸	gui gang ei	2
+tw	盤子價	pan zi jia	2
+tw	盤到爆	pan dao bao	1
+tw	出征仔	chu zheng zi	1
+tw	正義魔人	zheng yi mo ren	2
+tw	留言區更精彩	liu yan qu geng jing cai	1
+tw	留言笑死	liu yan xiao si	1
+tw	已讀亂回	yi du luan hui	2
+tw	句點王	ju dian wang	2
+tw	秒讀秒回	miao du miao hui	2
+tw	地獄梗	di yu geng	2
+tw	地獄哏	di yu gen	2
+tw	迷因圖	mi yin tu	2
+tw	吃瓜群眾	chi gua qun zhong	2
+tw	流量密碼	liu liang mi ma	2
+tw	抖內	dou nei	2
+tw	抖內仔	dou nei zi	1
+tw	斜槓青年	xie gang qing nian	2
+tw	社交恐懼症	she jiao kong ju zheng	2
+tw	社交能量	she jiao neng liang	2
+tw	顏值天花板	yan zhi tian hua ban	2
+tw	超頂	chao ding	2
+tw	頂到不行	ding dao bu xing	1
+tw	有夠頂	you gou ding	2
+tw	香爆	xiang bao	2
+tw	整個大翻車	zheng ge da fan che	1
+tw	超扯	chao che	2
+tw	超扯的	chao che de	2
+tw	扯爆	che bao	2
+tw	太扯了	tai che le	2

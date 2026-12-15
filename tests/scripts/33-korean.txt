@@ -1,0 +1,87 @@
+規則：未啟用韓文時不顯示韓文。啟用後，同一選單可用兩套式鍵盤或羅馬字選擇完整韓文音節。
+
+【韓文需要啟用，關閉後隨即停用】
+打 dkssudgktpdy
+選單沒有 안녕하세요
+按 Esc
+設定 extra_languages=["ko"]
+打 dkssudgktpdy
+選單有 안녕하세요
+按 Esc
+重開
+打 gksrmf
+選單有 한글
+按 Esc
+設定 extra_languages=[]
+打 gksrmf
+選單沒有 한글
+
+【兩套式複合韻母及複合收尾隨輸入重組】
+設定 extra_languages=["ko"]
+打 rhk
+選單有 과
+按 Esc
+打 ekfr
+選單有 닭
+打 l
+選單有 달기
+按 ⌫
+選單有 닭
+
+【雙擊可以輸入緊音，原有相鄰音節仍保留】
+設定 extra_languages=["ko"]
+打 rnrrk
+選單有 국가
+按 Esc
+打 dlttdjdy
+選單有 있어요
+
+【羅馬字及常見音變】
+設定 extra_languages=["ko"]
+打 annyeonghaseyo
+選單有 안녕하세요
+按 Esc
+打 gamsahamnida
+選單有 감사합니다
+按 Esc
+打 seoul
+選單有 서울
+
+【Shift 仍可暫時輸入英文】
+設定 extra_languages=["ko"]
+打 Seoul
+選單沒有 서울
+按 Return
+上屏 Seoul
+
+【實際選字後關閉韓文，已學的候選仍然隱藏】
+設定 extra_languages=["ko"] english_space=off
+打 gksrmf
+見到 한글
+按 空格
+上屏 한글
+設定 extra_languages=[]
+重開
+打 gksrmf
+選單沒有 한글
+按 Esc
+設定 extra_languages=["ko"]
+打 gksrmf
+見到 한글
+
+【韓文後自動使用半形標點並移除多餘空格】
+設定 extra_languages=["ko"] auto_punctuation=true english_space=auto
+打 dkssudgktpdy
+見到 안녕하세요
+按 空格
+文字 안녕하세요␣
+按 !
+文字 안녕하세요!
+
+【短碼保留中文先選及英文候選】
+設定 extra_languages=["ko"] primary=quick
+上文 你
+打 hi
+見到 的 我 得
+選單有 히
+選單有 hi
