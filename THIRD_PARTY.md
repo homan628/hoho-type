@@ -1,8 +1,10 @@
-# Windows Beta 1 的詞庫及第三方程式庫
+# HoHo Type Beta 1 的資料來源及授權
 
-各項目的完整署名、改動及條款見安裝包內的 `notices.json`。
+Mac 版可在「設定 → 關於」查看各項資料的用途、署名及條款。Windows 版的完整清單位於安裝包內的 `notices.json`。
 
 ## 詞庫及語言資料
+
+macOS 和 Windows 使用同一套詞庫。
 
 | 來源 | 授權 |
 | --- | --- |
@@ -31,22 +33,29 @@
 
 ## 程式庫
 
-| 來源 | 授權 |
-| --- | --- |
-| [fst 0.4.7](<https://github.com/BurntSushi/fst>) | Unlicense/MIT |
-| [itoa 1.0.19](<https://github.com/dtolnay/itoa>) | MIT OR Apache-2.0 |
-| [memchr 2.8.3](<https://github.com/BurntSushi/memchr>) | Unlicense OR MIT |
-| [memmap2 0.9.12](<https://github.com/RazrFalcon/memmap2-rs>) | MIT OR Apache-2.0 |
-| [serde_core 1.0.229](<https://github.com/serde-rs/serde>) | MIT OR Apache-2.0 |
-| [serde_json 1.0.157](<https://github.com/serde-rs/json>) | MIT OR Apache-2.0 |
-| [windows 0.62.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-collections 0.3.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-core 0.62.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-future 0.3.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-link 0.2.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-numerics 0.3.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-result 0.4.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-strings 0.5.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [windows-threading 0.2.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 |
-| [zmij 1.0.23](<https://github.com/dtolnay/zmij>) | MIT |
-| [LLVM runtime](<https://llvm.org/>) | Apache-2.0 WITH LLVM-exception |
+| 來源 | 授權 | 平台 |
+| --- | --- | --- |
+| [fst 0.4.7](<https://github.com/BurntSushi/fst>) | Unlicense/MIT | macOS、Windows |
+| [itoa 1.0.19](<https://github.com/dtolnay/itoa>) | MIT OR Apache-2.0 | macOS、Windows |
+| [libc 0.2.191](<https://github.com/rust-lang/libc>) | MIT OR Apache-2.0 | macOS |
+| [memchr 2.8.3](<https://github.com/BurntSushi/memchr>) | Unlicense OR MIT | macOS、Windows |
+| [memmap2 0.9.12](<https://github.com/RazrFalcon/memmap2-rs>) | MIT OR Apache-2.0 | macOS、Windows |
+| [serde_core 1.0.229](<https://github.com/serde-rs/serde>) | MIT OR Apache-2.0 | macOS、Windows |
+| [serde_json 1.0.157](<https://github.com/serde-rs/json>) | MIT OR Apache-2.0 | macOS、Windows |
+| [zmij 1.0.23](<https://github.com/dtolnay/zmij>) | MIT | macOS、Windows |
+| [windows 0.62.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-collections 0.3.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-core 0.62.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-future 0.3.2](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-link 0.2.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-numerics 0.3.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-result 0.4.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-strings 0.5.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [windows-threading 0.2.1](<https://github.com/microsoft/windows-rs>) | MIT OR Apache-2.0 | Windows |
+| [LLVM runtime](<https://llvm.org/>) | Apache-2.0 WITH LLVM-exception | Windows |
+
+## 字型
+
+| 來源 | 授權 | 平台 |
+| --- | --- | --- |
+| [Barlow](<https://github.com/jpt/barlow>) | OFL-1.1 | macOS |
