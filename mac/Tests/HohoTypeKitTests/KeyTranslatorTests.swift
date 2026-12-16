@@ -73,6 +73,17 @@ final class KeyTranslatorTests: XCTestCase {
         }
     }
 
+    func testReturnWithMissingKeyCode() throws {
+        for character in ["\r", "\n", "\u{3}"] {
+            let event = try keyDown(character, keyCode: 0)
+            XCTAssertEqual(translate(event), KeyInput(key: UInt32(HOHO_KEY_RETURN)))
+            for modifier: NSEvent.ModifierFlags in [.shift, .control, .option, .command, .function] {
+                let shortcut = try keyDown(character, keyCode: 0, flags: modifier)
+                XCTAssertEqual(translate(shortcut)?.key, UInt32(HOHO_KEY_OTHER))
+            }
+        }
+    }
+
     func testSpecialKeysGoByKeyCode() throws {
         let cases: [(UInt16, Int)] = [
             (49, HOHO_KEY_SPACE), (36, HOHO_KEY_RETURN), (76, HOHO_KEY_RETURN),

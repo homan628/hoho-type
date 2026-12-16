@@ -162,8 +162,10 @@ impl Session {
                 effect.commit.push_str(&self.typed[start..]);
                 self.pending_space = false;
                 self.clear_input();
-                effect.handled = false;
-                return false;
+                // A marked prefix (e.g. ;da) owns the confirming Return
+                // even before the shortcut has a matching candidate.
+                effect.handled = event.key == Key::Return;
+                return effect.handled;
             }
         }
         self.menu.clear();
@@ -266,6 +268,14 @@ impl Session {
             }
             if self.composing() {
                 return false;
+            }
+            if event.key == Key::Return {
+                self.end_pairs(effect);
+                self.end_run();
+                self.pending_space = false;
+                self.auto_space = None;
+                effect.handled = true;
+                return true;
             }
             if matching || matches!(event.key, Key::Tab | Key::Right) {
                 if self.auto_space.is_some() && context.is_some_and(|c| c.ends_with(' ')) {

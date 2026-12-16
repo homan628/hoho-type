@@ -2,12 +2,12 @@
 
 HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
 
-| 系統 | Beta 2 下載 | 校驗檔 |
+| 系統 | Beta 2.1 下載 | 校驗檔 |
 | --- | --- | --- |
-| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-macos-arm64.pkg.sha256) |
-| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2/hoho-type-0.1.0-beta.2-windows-x64.zip.sha256) |
+| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-macos-arm64.pkg.sha256) |
+| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-windows-x64.zip.sha256) |
 
-- **Mac**　Build 4 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
+- **Mac**　Build 5 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
 - **Windows**　安裝包未簽署，尚未在 Windows 實機驗證安裝、輸入及移除。請保留原有鍵盤，在可還原的環境試用。
 
 [原始碼與建置](#原始碼與建置) · [授權](#授權) · [安裝與首次設定](#安裝與首次設定) · [快捷鍵總表](#快捷鍵總表) · [中文日期](#中文日期) · [常用縮寫](#常用縮寫) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
@@ -67,7 +67,7 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 
 ### 兩個版本的差異
 
-| 功能 | macOS | Windows Beta 2 |
+| 功能 | macOS | Windows Beta 2.1 |
 | --- | --- | --- |
 | 選字 | 鍵盤或滑鼠 | 鍵盤 |
 | 設定 | 選單列的 HoHo Type → 設定 | 用 `settings.ps1` 開啟設定視窗 |
@@ -88,7 +88,7 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 | `1` 至 `9` | 按本頁編號選字。若數字會接在英文字母後組成型號，可停頓約一秒再按 |
 | ↑ ↓、← → | 直排時用 ↑ ↓ 選字、← → 翻頁。Mac 橫排時用 ← → 選字、↑ ↓ 翻頁 |
 | Page Up、Page Down 或 `[`、`]` | 上一頁、下一頁。Mac 可把方括號改為 `-`、`=` |
-| Enter | 直接輸入原來的字母 |
+| Enter | 有底線時確認輸入，保留原來的字母。句點已輸入、沒有底線時，由應用程式處理 Enter |
 | Backspace | 刪去最後一個字母。剛選了部分字詞時，退回該段重選 |
 | Esc | 取消輸入。在子選單內先退回上一層 |
 | Ctrl + Backspace | 剛確認字詞後收回重選。輸入框須能核對游標位置及原文 |
@@ -210,7 +210,7 @@ Mac 也可從輸入法選單選擇「繁簡轉換」。輸入框須允許讀取�
 
 <img src="docs/images/homophones.png" width="334" alt="按 Shift + Space 查找「陳」的同音字">
 
-Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Windows Beta 2 使用粵語。
+Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Windows Beta 2.1 使用粵語。
 
 ### 碼提示與候選來源
 
@@ -259,7 +259,9 @@ Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉
 
 連續輸入 `iphone16`、`mp4`、`A21`、`3pm`、`hkd1280`，可選 iPhone 16、MP4、A21、3pm、HKD 1280。要用數字選字，可停頓約一秒再按編號。
 
-輸入 `x.com`，或在中文後接着輸入 `google.com`，句點會保留半形，例如「加入到google.com」。Mac 可在打字設定中切換「保留英數組合」。
+自動標點會根據句點前的文字選擇符號。在「今天」後按 `.` 會輸入「今天。」。中文後接英文，例如 `我開完meeting.`，句點會保留半形。兩種句點都會直接輸入，沒有底線，按 **Enter** 可照常送出訊息。
+
+開啟「保留英數組合」可直接打 `x.com` 或 `加入到google.com`。如果 `com` 仍有底線，按一次 **Enter** 確認，再按一次才會送出。
 
 ### 日期與時間
 

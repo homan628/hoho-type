@@ -1,4 +1,4 @@
-規則：中文內的英文句尾與多字母網域共用句點，只有完整後綴才確認為網址。
+規則：自動標點下，英文句點直接輸入半形，只有待確認的文字留在組字區。
 字典：完整
 設定：primary=quick auto_punctuation=true smart_alphanumeric=true
 
@@ -50,21 +50,23 @@
 按 Return
 文字 參考google.dev
 
-【真正的句尾和下一個英文單字保留中文標點】
+【英文結尾用半形句點，保留中文逗號及已輸入的中文句號】
 上文 我
 打 meeting.
-輸入碼 。
+沒有輸入碼
+沒有選單
+文字 我meeting.
 離開輸入框
-文字 我meeting。
+文字 我meeting.
 新輸入框
 上文 我
 打 meeting.company
 按 Return
-文字 我meeting。company
+文字 我meeting.company
 上文 我
 打 meeting.hi
 按 空格
-文字 我meeting。我
+文字 我meeting.我
 上文 我meeting。
 打 com
 按 Return
@@ -82,28 +84,28 @@
 【後綴可以刪改及取消】
 上文 加入到
 打 google.co
-輸入碼 .co
+輸入碼 co
 按 ⌫
 打 om
 按 Return
 文字 加入到google.com
 上文 加入到
 打 google.c
-輸入碼 .c
+輸入碼 c
 按 Esc
-文字 加入到google。
+文字 加入到google.
 上文 加入到
 打 google.
 按 ⌫
 文字 加入到google
 沒有輸入碼
 
-【關閉網址辨識時保留原本中文句號】
+【自動標點不依賴網址辨識】
 設定 smart_alphanumeric=false
 上文 加入到
 打 google.com
 按 Return
-文字 加入到google。com
+文字 加入到google.com
 
 【無游標前文時亦不刪除既有文字】
 上文 不提供
@@ -119,7 +121,7 @@
 文字 加入到google.com，
 上文 加入到
 打 google.com
-輸入碼 .com
+輸入碼 com
 離開輸入框
 文字 加入到google.com
 上文 加入到
@@ -153,20 +155,20 @@
 按 Return
 文字 加入到google.com
 
-【以中文句號結尾後接另一個短中文碼】
+【英文句點後仍可用短中文碼】
 上文 我
 打 meeting.o
 按 空格
-文字 我meeting。人
+文字 我meeting.人
 上文 我
 打 meeting.ona
 按 空格
-文字 我meeting。今日
+文字 我meeting.今日
 
 【中文後輸入新後綴，空格或 Return 均只確認網域】
 上文 我
 打 google.xyz
-輸入碼 .xyz
+輸入碼 xyz
 按 空格
 文字 我google.xyz
 沒有輸入碼
@@ -197,16 +199,105 @@
 上文 我
 打 meeting.x
 按 空格
-文字 我meeting。係
+文字 我meeting.係
 上文 我
 打 meeting.b
 按 空格
-文字 我meeting。月
+文字 我meeting.月
 上文 我
 打 meeting.technique
 按 Return
-文字 我meeting。technique
+文字 我meeting.technique
 上文 我
 打 meeting.bizdev
 按 Return
-文字 我meeting。bizdev
+文字 我meeting.bizdev
+
+【句點已確認，Enter 正常交給應用程式】
+上文 我
+打 meeting.
+文字 我meeting.
+沒有輸入碼
+沒有選單
+按 Return
+文字 我meeting.⏎
+上文 我meeting
+打 .
+文字 我meeting.
+沒有輸入碼
+按 Return
+文字 我meeting.⏎
+
+【英文自動空格與原文確認後直接輸入半形句點】
+上文 加入到
+設定 english_space=auto
+打 google
+按 空格 .
+文字 加入到google.
+沒有輸入碼
+上文 加入到
+設定 english_space=shown
+打 google
+按 空格 .
+文字 加入到google.
+沒有輸入碼
+上文 加入到
+打 google
+按 Return .
+文字 加入到google.
+沒有輸入碼
+
+【後綴還在組字時 Enter 只確認一次】
+上文 我
+打 meeting.c
+文字 我meeting.
+輸入碼 c
+按 Return
+文字 我meeting.c
+沒有輸入碼
+按 Return
+文字 我meeting.c⏎
+上文 加入到
+打 google.com
+文字 加入到google.
+輸入碼 com
+按 Return
+文字 加入到google.com
+沒有輸入碼
+按 Return
+文字 加入到google.com⏎
+
+【中文和日文句號直接確認，手動全形設定優先】
+上文 中文
+打 .
+文字 中文。
+沒有輸入碼
+按 Return
+文字 中文。⏎
+上文 こんにちは
+打 .
+文字 こんにちは。
+沒有輸入碼
+上文 我
+設定 auto_punctuation=false punctuation=full
+打 meeting.
+文字 我meeting。
+沒有輸入碼
+
+【分號前綴或未閉合的括號有底線時 Enter 只確認】
+上文 我
+打 ;da
+按 Return
+文字 我；da
+沒有輸入碼
+按 Return
+文字 我；da⏎
+設定 paired_punctuation=true
+上文 我
+打 (
+輸入碼 ）
+按 Return
+文字 我（）
+沒有輸入碼
+按 Return
+文字 我（）⏎

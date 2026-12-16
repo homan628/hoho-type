@@ -493,8 +493,6 @@ struct BeforeHomophones {
 #[derive(Debug)]
 pub struct Session {
     postal: Option<postal::Postal>,
-    /// A full-width stop after a possible English hostname, still marked.
-    domain_stop: bool,
     pairs: Vec<(char, char)>,
     word_semicolon: bool,
     caps: bool,
@@ -866,7 +864,6 @@ impl Session {
         engine.shift_mut().first = None;
         Session {
             postal: None,
-            domain_stop: false,
             pairs: Vec::new(),
             word_semicolon: false,
             caps: false,
@@ -2532,7 +2529,7 @@ impl Session {
         if let Some(postal) = &self.postal {
             postal.show(&mut answer, size);
         }
-        self.show_domain_stop(&mut answer);
+        self.preview_suffix(engine, &mut answer);
         self.show_pairs(&mut answer);
         answer
     }
@@ -2954,7 +2951,7 @@ impl Session {
                 self.mixed_key(engine, event, context.as_deref(), last, &mut effect);
             }
         } else {
-            if !self.domain_stop_key(event, &mut effect)
+            if !self.domain_key(engine, event, &mut effect)
                 && !self.postal_key(engine, event, &mut effect)
                 && !self.snippet_key(engine, event, context.as_deref(), &mut effect)
                 && !self.pair_key(engine, event, context.as_deref(), &mut effect)
@@ -3009,12 +3006,6 @@ impl Session {
         }
         if !effect.handled {
             self.end_run();
-        } else if event.key == Key::Character('.')
-            && !event.control
-            && !event.command
-            && !event.option
-        {
-            self.defer_domain_stop(engine, context.as_deref(), &mut effect);
         }
         self.remember(Some(event), context, &effect);
         self.answer(engine, effect)

@@ -326,6 +326,43 @@ mod tests {
     }
 
     #[test]
+    fn return_after_an_english_period_only_confirms_pending_text() {
+        use hoho_core::{Dict, DictBuilder, DictKind, Learning, Lexicon, Mode};
+        let mut quick = DictBuilder::new(DictKind::Quick);
+        quick.add(b"c", "金", 1.0).unwrap();
+        let mut lexicon = Lexicon::new();
+        lexicon
+            .insert(
+                DictKind::Quick,
+                Dict::from_bytes(quick.build().unwrap()).unwrap(),
+            )
+            .unwrap();
+        let mut engine = Engine::new(lexicon, Learning::in_memory(), crate::profile(None));
+        let mut session = Session::new(&mut engine, Mode::Mixed);
+        let mut press = |vk, ch, before: &str, composing, time| {
+            let event = KeyEvent::new(decode(vk, 0, Some(ch)), time, Some(before));
+            assert!(consider(vk, false, false) && should_dispatch(&event, composing, &engine));
+            dispatch(&mut session, &mut engine, &event)
+        };
+
+        let dot = press(0xbe, '.', "我meeting", false, 100);
+        assert!(dot.preedit.is_none() && dot.candidates.is_empty());
+        // The host inserts the period itself if TSF passes the key through.
+        assert_eq!(dot.commit, if dot.handled { "." } else { "" });
+        assert_eq!(dot.delete_before, 0);
+        let send = press(0x0d, '\r', "我meeting.", false, 130);
+        assert!(!send.handled && send.commit.is_empty() && send.delete_before == 0);
+
+        let letter = press(0x43, 'c', "我meeting.", false, 200);
+        assert!(letter.handled && letter.commit.is_empty() && letter.preedit.is_some());
+        let confirm = press(0x0d, '\r', "我meeting.", true, 230);
+        assert!(confirm.handled);
+        assert_eq!(confirm.commit, "c");
+        assert_eq!(confirm.delete_before, 0);
+        assert!(confirm.preedit.is_none() && confirm.candidates.is_empty());
+    }
+
+    #[test]
     fn windows_key_sequence_keeps_a_single_letter_domain_literal() {
         use hoho_core::{Dict, DictBuilder, DictKind, Learning, Lexicon, Mode};
         let mut quick = DictBuilder::new(DictKind::Quick);

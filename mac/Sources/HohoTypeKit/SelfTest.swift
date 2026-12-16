@@ -961,9 +961,38 @@ public enum SelfTest {
             let sentenceEnd = Typist(engine: engine, mode: InputModes.mixed)
             sentenceEnd.field.insertText("我開完", replacementRange: notFoundRange)
             sentenceEnd.type("meeting.")
-            sentenceEnd.session.finish(client: sentenceEnd.field)
-            check(sentenceEnd.field.string == "我開完meeting。" && sentenceEnd.field.marked == nil,
-                  "a final English word keeps the Chinese sentence stop")
+            check(sentenceEnd.field.string == "我開完meeting." && sentenceEnd.field.marked == nil
+                  && sentenceEnd.display.list == nil, "the English period is committed with no underline or menu")
+            // The test field has no send action. Check the return value as well as the text.
+            let hadMark = sentenceEnd.field.marked != nil
+            check(sentenceEnd.press(Key.return) == hadMark, "Return is consumed only if a mark is still visible")
+            let chineseEnd = Typist(engine: engine, mode: InputModes.mixed)
+            chineseEnd.field.insertText("今天", replacementRange: notFoundRange)
+            chineseEnd.type(".")
+            check(chineseEnd.field.string == "今天。" && chineseEnd.field.marked == nil
+                  && chineseEnd.display.list == nil, "the Chinese stop is committed without an underline")
+            check(!chineseEnd.press(Key.return), "Return after a Chinese stop goes to the app")
+            let returns = [
+                RawKeyEvent(kind: .keyDown, keyCode: Key.return),
+                RawKeyEvent(kind: .keyDown, keyCode: 76),
+                RawKeyEvent(kind: .keyDown, keyCode: 0, characters: "\r"),
+                RawKeyEvent(kind: .keyDown, keyCode: 0, characters: "\n"),
+                RawKeyEvent(kind: .keyDown, keyCode: 0, characters: "\u{3}"),
+            ]
+            for (index, key) in returns.enumerated() {
+                for suffix in ["c", "com"] {
+                    let domain = Typist(engine: engine, mode: InputModes.mixed)
+                    domain.field.insertText("加入到", replacementRange: notFoundRange)
+                    domain.type("google." + suffix)
+                    let expected = "加入到google." + suffix
+                    check(domain.field.string == expected && domain.field.markedString == suffix,
+                          "only the .\(suffix) suffix is marked (Return case \(index))")
+                    check(domain.send(key), "Return confirms .\(suffix) without sending (case \(index))")
+                    check(domain.field.string == expected && domain.field.marked == nil && domain.display.list == nil,
+                          "confirmed .\(suffix) has no extra stop, space or mark (case \(index))")
+                    check(!domain.send(key), "next Return goes to the app (case \(index))")
+                }
+            }
             let contextual = Typist(engine: engine, mode: InputModes.mixed)
             contextual.type("ylicfj")
             check(contextual.field.markedString == "新資料" && contextual.display.offers("部資料"),

@@ -169,6 +169,12 @@ public struct KeyTranslator {
         if event.keyCode == 0, !chorded, event.characters == " " {
             return KeyInput(key: UInt32(HOHO_KEY_SPACE), flags: flags)
         }
+        // A client can omit the hardware code for Return or keypad Enter.
+        // Preserve shortcuts, and let the engine decide whether to consume it.
+        if event.keyCode == 0, flags == 0, event.modifierFlags & NSEvent.ModifierFlags.function.rawValue == 0,
+           let text = event.characters, text == "\r" || text == "\n" || text == "\u{3}" {
+            return KeyInput(key: UInt32(HOHO_KEY_RETURN))
+        }
         var typed = chorded ? event.charactersIgnoringModifiers : event.characters
         // Some clients only report the Control-F scalar for the chord.
         if typed == nil, flags & UInt32(HOHO_FLAG_CONTROL | HOHO_FLAG_SHIFT) == UInt32(HOHO_FLAG_CONTROL | HOHO_FLAG_SHIFT),

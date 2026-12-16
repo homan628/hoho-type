@@ -146,7 +146,9 @@ fn literal_suffix<'a>(before: &str, raw: &'a str) -> Option<&'a str> {
         .trim_start_matches(['(', '[', '{'])
         .strip_suffix('.')
     {
-        let prefix = (head.len() == 1 || host_label(head)) && domain_prefix(raw);
+        // After a multi-letter name, keep short codes (e.g. o → 人)
+        // selectable with Space until the suffix is complete.
+        let prefix = head.len() == 1 && domain_prefix(raw);
         if (prefix || domain_suffix(raw)) && head.bytes().any(|b| b.is_ascii_alphabetic()) {
             return Some(raw);
         }
@@ -184,167 +186,99 @@ fn literal_suffix<'a>(before: &str, raw: &'a str) -> Option<&'a str> {
 }
 
 impl Session {
-    // Only the period produced by this keystroke can be ambiguous. Leave it
-    // marked until the next word disambiguates it. Never edit a sentence stop
-    // already in the document, even if the app cannot report the caret.
-    pub(super) fn defer_domain_stop(
-        &mut self,
-        engine: &Engine,
-        before: Option<&str>,
-        effect: &mut Effect,
-    ) {
-        if !engine.settings().smart_alphanumeric
-            || !engine.settings().reading_enabled(Reading::English)
-            || engine.typing().only.is_some()
-            || self.composing()
-            || !self.pairs.is_empty()
-        {
-            return;
-        }
-        let Some(word) = effect.commit.strip_suffix('。') else {
-            return;
-        };
-        let host = if word.is_empty() {
-            let text = before.unwrap_or_default();
-            if effect.delete_before == 1 {
-                text.strip_suffix(' ').unwrap_or(text)
-            } else {
-                text
-            }
-        } else {
-            word.trim_start()
-        };
-        if host_label(host) {
-            effect.commit.pop();
-            self.domain_stop = true;
-            self.last = None;
-        }
-    }
-
-    fn domain_choice(&self, index: usize) -> bool {
-        domain_suffix(&self.typed)
-            && self
+    /// Only suffix letters are composed. The dot is already in the client.
+    /// A complete literal suffix does not count as a learned word or add a space.
+    pub(super) fn take_domain(&mut self, index: usize, effect: &mut Effect) -> bool {
+        if self.typed.is_empty()
+            || !self
                 .menu
                 .get(index)
-                .is_some_and(|item| item.text == self.typed)
-    }
-
-    /// A click, number, Return or Space confirms the exact same spelling.
-    /// Do not learn the suffix, append an English space or capitalise it.
-    pub(super) fn take_domain(&mut self, index: usize, effect: &mut Effect) -> bool {
-        if !std::mem::take(&mut self.domain_stop) {
+                .is_some_and(|item| item.key.starts_with("literal:") && item.text == self.typed)
+            || !domain_suffix(&self.typed)
+        {
             return false;
         }
-        if !self.domain_choice(index) {
-            effect.commit.push('。');
-            return false;
-        }
-        self.confirm_domain(effect);
-        true
-    }
-
-    fn confirm_domain(&mut self, effect: &mut Effect) {
-        effect.commit.push('.');
         effect.commit.push_str(&self.typed);
         self.clear_input();
         self.end_run();
         effect.handled = true;
+        true
     }
 
-    pub(super) fn domain_stop_key(&mut self, event: &KeyEvent, effect: &mut Effect) -> bool {
-        if !self.domain_stop {
+    pub(super) fn domain_key(
+        &mut self,
+        engine: &Engine,
+        event: &KeyEvent,
+        effect: &mut Effect,
+    ) -> bool {
+        if self.typed.is_empty() || self.parts.is_some() || self.homophones.is_some() {
             return false;
         }
         let index = self.page * self.page_len + self.highlight;
         match event.key {
-            Key::Backspace if self.typed.is_empty() => {
-                self.domain_stop = false;
-                effect.handled = true;
-                return true;
+            Key::Space | Key::Return => self.take_domain(index, effect),
+            Key::Character(c @ '1'..='9') => {
+                let offset = c as usize - '1' as usize;
+                offset < self.page_len
+                    && self.take_domain(self.page * self.page_len + offset, effect)
             }
-            Key::Backspace
-            | Key::Up
-            | Key::Down
-            | Key::Left
-            | Key::Right
-            | Key::PageDown
-            | Key::PageUp
-                if self.composing() =>
-            {
-                return false
-            }
-            Key::Character(c) if c.is_ascii_alphabetic() => {
-                if domain_prefix(&format!("{}{c}", self.typed)) {
-                    return false;
-                }
-                // "company" after "meeting." is a new word even though
-                // both "co" and "com" are complete suffixes.
-            }
-            Key::Return if !self.typed.is_empty() => {
-                self.domain_stop = false;
-                self.confirm_domain(effect);
-                return true;
-            }
-            Key::Space | Key::Return => return self.take_domain(index, effect),
             Key::Character(c @ ('/' | '?' | ':' | '#' | '.' | ',' | '!' | ';')) => {
                 if !self.take_domain(index, effect) {
                     return false;
                 }
-                // Paths and queries stay literal. Sentence punctuation
-                // follows the clause that supplied the original stop.
-                if matches!(c, ',' | '!' | ';') {
+                // A path or query stays literal. For a sentence delimiter
+                // look at the clause before the entire hostname.
+                let before = event
+                    .before_caret
+                    .or(self.shadow.as_deref())
+                    .unwrap_or_default();
+                let clause = before[..before.len() - token(before).len()].trim_end();
+                if matches!(c, ',' | '!' | ';')
+                    && engine.settings().auto_punctuation
+                    && Marks::preceding(clause) == Some(Marks::Chinese)
+                {
                     effect.commit.push_str(full_width(c).unwrap());
                 } else {
                     effect.commit.push(c);
                 }
-                return true;
+                true
             }
-            Key::Character(c @ '1'..='9') => {
-                let offset = c as usize - '1' as usize;
-                if offset < self.page_len {
-                    return self.take_domain(self.page * self.page_len + offset, effect);
-                }
-            }
-            _ => {}
+            _ => false,
         }
-        self.domain_stop = false;
-        effect.commit.push('。');
-        false
     }
 
-    pub(super) fn show_domain_stop(&self, answer: &mut Answer) {
-        if !self.domain_stop {
+    /// Preview a partial suffix as typed while the normal candidate menu
+    /// stays available. Never create marked text for punctuation alone.
+    pub(super) fn preview_suffix(&self, engine: &Engine, answer: &mut Answer) {
+        let Some(edit) = answer.preedit.as_mut() else {
+            return;
+        };
+        if self.typed.is_empty()
+            || self.page != 0
+            || self.highlight != 0
+            || self.parts.is_some()
+            || !self.picked.is_empty()
+            || self.homophones.is_some()
+            || !engine.settings().smart_alphanumeric
+            || !engine.settings().reading_enabled(Reading::English)
+            || engine.typing().only.is_some()
+            || !self
+                .shadow
+                .as_deref()
+                .and_then(|t| t.strip_suffix('.'))
+                .is_some_and(host_label)
+            || !domain_prefix(&self.typed)
+            || domain_suffix(&self.typed)
+        {
             return;
         }
-        let edit = answer.preedit.get_or_insert_with(|| Preedit {
-            text: String::new(),
-            caret: 0,
-            segments: vec![],
-        });
-        // Preview the incomplete spelling (google.c, not google。金).
-        // The regular one-letter Chinese menu remains available for Space.
-        let index = self.page * self.page_len + self.highlight;
-        if index == 0 && !self.typed.is_empty() && !domain_suffix(&self.typed) {
-            edit.text.clone_from(&self.typed);
-            edit.caret = self.typed.len();
-            if let Some(segment) = edit.segments.first_mut() {
-                segment.length = edit.caret;
-            }
-        }
-        let latin = !self.typed.is_empty() && edit.text == self.typed;
-        edit.text.insert(0, if latin { '.' } else { '。' });
-        edit.caret += 1;
-        for segment in &mut edit.segments {
-            segment.start += 1;
-        }
-        edit.segments.insert(
-            0,
-            PreeditSegment {
-                start: 0,
-                length: 1,
-                focused: false,
-            },
-        );
+        edit.text.clone_from(&self.typed);
+        edit.caret = self.typed.len();
+        edit.segments = vec![PreeditSegment {
+            start: 0,
+            length: edit.caret,
+            focused: true,
+        }];
     }
 
     pub(super) fn alphanumeric_key(
@@ -553,13 +487,10 @@ impl Session {
         }
         // Keep short shape codes such as o → 人 selectable until an
         // actual suffix is known. A mere initial is inconclusive.
-        let Some(suffix) = (self.domain_stop && domain_suffix(raw))
-            .then_some(raw)
-            .or_else(|| {
-                self.shadow
-                    .as_deref()
-                    .and_then(|before| literal_suffix(before, raw))
-            })
+        let Some(suffix) = self
+            .shadow
+            .as_deref()
+            .and_then(|before| literal_suffix(before, raw))
         else {
             return false;
         };
@@ -593,10 +524,10 @@ impl Session {
     }
 
     /// An embedded English word in a Chinese clause does not change the
-    /// sentence's comma or question mark. Keep English runs and abbreviations
-    /// half-width, and respect a manually selected non-first candidate.
+    /// sentence's comma or question mark. A period always follows the
+    /// immediate word so that English and addresses both commit a literal dot.
     pub(super) fn chinese_sentence_mark(&self, engine: &Engine, c: char, before: &str) -> bool {
-        if !matches!(c, ',' | '.' | '?' | '!' | ';' | ':')
+        if !matches!(c, ',' | '?' | '!' | ';' | ':')
             || self.parts.is_some()
             || self.highlight != 0
             || self.page != 0
@@ -628,7 +559,7 @@ impl Session {
         } else {
             // Do not widen a decimal point, thousands separator or colon
             // between digits. A final ? or ! can still follow an exit code.
-            if clause.ends_with(|ch: char| ch.is_ascii_digit()) && matches!(c, '.' | ',' | ':') {
+            if clause.ends_with(|ch: char| ch.is_ascii_digit()) && matches!(c, ',' | ':') {
                 return false;
             }
             let base = clause.trim_end_matches(|ch: char| ch.is_ascii_alphanumeric());
