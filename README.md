@@ -6,9 +6,12 @@ HoHo Type 是 macOS、Windows 和 [Linux（Fcitx 5）](linux/README.md) 的輸�
 | --- | --- | --- |
 | macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-macos-arm64.pkg.sha256) |
 | Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1/hoho-type-0.1.0-beta.2.1-windows-x64.zip.sha256) |
+| Debian 12 · Intel / AMD 64 位元 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1-linux.1/fcitx5-hoho-type_0.1.0.beta.2.1%2Blinux1_amd64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1-linux.1/fcitx5-hoho-type_0.1.0.beta.2.1%2Blinux1_amd64.deb.sha256) |
+| Debian 12 · ARM64 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1-linux.1/fcitx5-hoho-type_0.1.0.beta.2.1%2Blinux1_arm64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.1-linux.1/fcitx5-hoho-type_0.1.0.beta.2.1%2Blinux1_arm64.deb.sha256) |
 
 - **Mac**　Build 5 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
 - **Windows**　安裝包未簽署，尚未在 Windows 實機驗證安裝、輸入及移除。請保留原有鍵盤，在可還原的環境試用。
+- **Linux**　[安裝及設定 Fcitx 5](linux/README.md)。已在 Debian 12 的 X11 環境測試 GTK 3 和 Qt 5，Wayland 尚未實測。
 
 [原始碼與建置](#原始碼與建置) · [授權](#授權) · [安裝與首次設定](#安裝與首次設定) · [快捷鍵總表](#快捷鍵總表) · [中文日期](#中文日期) · [常用縮寫](#常用縮寫) · [繁簡轉換](#繁簡轉換) · [查同音字](#查同音字) · [查翻譯](#查翻譯) · [Emoji](#emoji) · [個人字典](#個人字典) · [快捷短語](#快捷短語) · [設定](#設定)
 

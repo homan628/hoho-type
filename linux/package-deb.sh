@@ -96,7 +96,9 @@ Description: HoHo Type multilingual input method for Fcitx 5
  HoHo Type engine and bundled dictionaries.
 EOF
 
-file="${package}_${version}_${arch}.deb"
+# GitHub Releases replaces ~ with . in asset names. Hash the public filename
+# but retain Debian's prerelease ordering in the package control file.
+file="${package}_${version//[~]/.}_${arch}.deb"
 dpkg-deb --root-owner-group --threads-max=2 -Zzstd --build "$stage" "$file"
 sha256sum "$file" >"$file.sha256"
 mv -- "$file" "$file.sha256" "$out/"
