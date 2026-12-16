@@ -1103,6 +1103,45 @@ fn switching_commits_what_is_typed_and_keeps_one_mode() {
 }
 
 #[test]
+fn a_second_shift_tap_while_typing_switches_back() {
+    check(
+        "a_second_shift_tap_while_typing_switches_back",
+        &[
+            Case {
+                name: "打到一半連按兩下 Shift：字母上屏，回到中文",
+                settings: LEFT_SHIFT,
+                before: "我",
+                tells_context: true,
+                steps: "
+                    h | Y | 我 | Y | 中
+                    i | Y | 我 | Y | 中
+                    LShift! | - | 我 | Y | 中
+                    LShift | - | 我hi | N | 中
+                    h | Y | 我hi | Y | 中
+                    i | Y | 我hi | Y | 中
+                    Space | Y | 我hi的 | N | 中
+                ",
+            },
+            Case {
+                name: "打到一半連按三下 Shift：留在英文",
+                settings: LEFT_SHIFT,
+                before: "我",
+                tells_context: true,
+                steps: "
+                    h | Y | 我 | Y | 中
+                    i | Y | 我 | Y | 中
+                    LShift! | - | 我 | Y | 中
+                    LShift! | - | 我hi | N | 英
+                    LShift | - | 我hi | N | 英
+                    o | N | 我hio | N | 英
+                    k | N | 我hiok | N | 英
+                ",
+            },
+        ],
+    );
+}
+
+#[test]
 fn the_menu_is_chosen_from_by_place() {
     check(
         "the_menu_is_chosen_from_by_place",

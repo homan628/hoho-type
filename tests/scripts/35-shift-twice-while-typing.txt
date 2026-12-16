@@ -1,0 +1,35 @@
+規則：轉輸入法：單按 Shift 轉去英文直打，再按一下回來。打到一半連按也一樣，每一下都算。
+設定：primary=quick left_shift=english
+
+【打到一半連按兩下左 Shift：字母上屏，回到中文】
+上文 我
+打 hi
+按 左Shift 左Shift
+上屏 hi
+文字 我hi
+模式 中文
+打 hi
+按 空格
+文字 我hi的
+
+【打到一半連按三下左 Shift：留在英文】
+上文 我
+打 hi
+按 左Shift 左Shift 左Shift
+文字 我hi
+模式 英文
+打 ok
+文字 我hiok
+
+【app 不告訴前面的文字：打到一半連按兩下左 Shift 也回到中文】
+上文 不提供
+打 hi
+按 左Shift 左Shift
+上屏 hi
+模式 中文
+
+【沒有輸入碼時連按兩下左 Shift：回到中文】
+上文 我
+按 左Shift 左Shift
+沒有上屏
+模式 中文
