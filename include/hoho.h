@@ -1,7 +1,7 @@
 /*
  * hoho type engine, C interface.
  *
- * The shell (the Mac input method, later iPhone, Windows and Android) owns
+ * The shell (e.g. macOS InputMethodKit or Linux Fcitx 5) owns
  * the windows and the connection to the app. Every typing rule lives in the
  * engine: the shell passes each key in and does what the answer says.
  *

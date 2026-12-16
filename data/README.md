@@ -2,13 +2,13 @@
 
 `data/tsv` 的表全部由腳本產生，`hoho-dictc` 只讀這些表。表的格式見 [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md)。每份外來資料的網址、版本、授權、sha256 和署名文字在 [sources.toml](sources.toml)。
 
-Mac 及 Windows 安裝包只會收錄[詞庫檔案清單](dictionary-files.txt)列出的檔案。移除詞表後若輸出目錄仍有舊字典，請先以 `hoho-dictc --out` 指定新的空目錄重建，核對後再替換。
+Mac、Windows 及 Linux 安裝包只會收錄[詞庫檔案清單](dictionary-files.txt)列出的檔案。移除詞表後若輸出目錄仍有舊字典，請先以 `hoho-dictc --out` 指定新的空目錄重建，核對後再替換。
 
 ## 詞庫署名
 
 [第三方專案清單](../THIRD_PARTY.md)列出用途及授權。[詞庫來源核對](PROVENANCE.md)說明原始資料和專案增補的分界。更新資料時，一併核對 `sources.toml`、產生的表頭及各平台的署名。
 
-- [資料清單](sources.toml) 記錄來源、版本、雜湊、用途和授權。`used_for` 為空的資料只用於評測。Mac「設定 → 關於」及 Windows 的 `notices.json` 會列出隨產品使用的外來資料。
+- [資料清單](sources.toml) 記錄來源、版本、雜湊、用途和授權。`used_for` 為空的資料只用於評測。Mac「設定 → 關於」及 Windows、Linux 的 `notices.json` 會列出隨產品使用的外來資料。
 - `own/variants.tsv` 部分字對取自 OpenCC，已調整用字方向並補充對照。[Apache 2.0 授權](own/OPENCC-LICENSE.txt)隨表附上。`own/hkcancor-rewrite.tsv` 註明 HKCanCor 及粵拼表的改寫。
 - `own/translations.tsv` 部分英文詞頭參照 ECDICT，保留 [MIT 授權](own/ECDICT-LICENSE.txt)。原匯入版本未記錄，清單列出核對版本。詞形檔 `inflections.tsv` 為存檔，現行建置不讀取。
 - 新增的翻譯以 [常用詞對照](own/multilingual.tsv) 和 Unicode CLDR 的相同識別碼配對。CLDR 項目包含地名、語言、貨幣、日期、單位和 Emoji 的文字名稱。查詞不會傳送使用者的輸入。

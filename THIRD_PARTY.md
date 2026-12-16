@@ -42,10 +42,12 @@
 
 ## 程式庫
 
-版本見 [Cargo.lock](Cargo.lock)。[Mac](mac/scripts/notices.py) 和 [Windows](windows/scripts/package.py) 的建置腳本按目標平台收集執行期依賴。雙授權的執行期 Rust 程式庫隨附 MIT 條款。
+版本見 [Cargo.lock](Cargo.lock)。[Mac](mac/scripts/notices.py)、[Windows](windows/scripts/package.py) 和 [Linux](linux/notices.py) 的建置腳本按目標平台收集執行期依賴。雙授權的執行期 Rust 程式庫隨附 MIT 條款。
 
 | 專案及版本 | 平台與用途 | 上游授權 |
 | --- | --- | --- |
+| [Fcitx 5](https://github.com/fcitx/fcitx5) | Linux 輸入法框架，使用系統提供的動態程式庫 | LGPL-2.1-or-later |
+| [JSON for Modern C++](https://github.com/nlohmann/json) | Linux 模組解析引擎回覆和設定 | MIT |
 | [fst](https://github.com/BurntSushi/fst) 0.4.7 | 共用，詞典索引及前綴搜尋 | Unlicense 或 MIT |
 | [memmap2](https://github.com/RazrFalcon/memmap2-rs) 0.9.12 | 共用，以記憶體映射讀取字典 | MIT 或 Apache-2.0 |
 | [serde_json](https://github.com/serde-rs/json) 1.0.157 | 共用，讀寫設定及 JSON 資料 | MIT 或 Apache-2.0 |

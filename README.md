@@ -1,6 +1,6 @@
 # HoHo Type
 
-HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
+HoHo Type 是 macOS、Windows 和 [Linux（Fcitx 5）](linux/README.md) 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
 
 | 系統 | Beta 2.1 下載 | 校驗檔 |
 | --- | --- | --- |
@@ -65,16 +65,20 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 
 </details>
 
-### 兩個版本的差異
+### Linux（Fcitx 5）
 
-| 功能 | macOS | Windows Beta 2.1 |
-| --- | --- | --- |
-| 選字 | 鍵盤或滑鼠 | 鍵盤 |
-| 設定 | 選單列的 HoHo Type → 設定 | 用 `settings.ps1` 開啟設定視窗 |
-| 個人字典與自訂短語 | 可新增及管理 | 只提供內置短語 |
-| 選字記錄 | 可保留在本機 | 各程式獨立使用，關閉程式後清除 |
+安裝 [Fcitx 5 模組](linux/README.md) 並重新啟動 Fcitx 5。在設定中取消勾選「只顯示目前語言」，搜尋 **HoHo Type**，把它加入目前的輸入法群組。選取 HoHo Type 旁的齒輪，可設定輸入語言、標點、同音搜尋和左右 Shift。
 
-下方截圖均來自 macOS。輸入方式、語言及候選來源可在兩個版本各自選擇。
+### 桌面版本的差異
+
+| 功能 | macOS | Windows Beta 2.1 | Linux（Fcitx 5） |
+| --- | --- | --- | --- |
+| 選字 | 鍵盤或滑鼠 | 鍵盤 | 鍵盤或滑鼠 |
+| 設定 | 選單列的 HoHo Type → 設定 | 執行 `settings.ps1` | Fcitx 5 設定 → HoHo Type |
+| 個人字典與自訂短語 | 可新增及管理 | 只提供內置短語 | 只提供內置短語 |
+| 選字記錄 | 可保留在本機 | 各程式獨立使用，關閉程式後清除 | 可保留在本機 |
+
+下方截圖均來自 macOS。輸入方式、語言及候選來源可在各版本獨立選擇。
 
 ## 快捷鍵總表
 
@@ -99,7 +103,7 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 | --- | --- |
 | Shift + Space | 確認前，選中單個漢字[查同音字](#查同音字)。再按一次、Esc 或 Backspace 返回 |
 | Ctrl + T | 確認前，選中完整字詞[查翻譯](#查翻譯)。再按一次、Esc 或 Backspace 返回 |
-| Ctrl + Shift + F | 確認輸入後，將選取的文字[繁簡互轉](#繁簡轉換)。未選取時轉換本行開頭至游標前的文字。Mac 保持游標及原文不變，30 秒內再按一次可還原 |
+| Ctrl + Shift + F（Mac、Windows） | 確認輸入後，將選取的文字[繁簡互轉](#繁簡轉換)。未選取時轉換本行開頭至游標前的文字。Mac 保持游標及原文不變，30 秒內再按一次可還原 |
 | Ctrl + 點按（Mac） | 在完整候選上開啟右鍵選單，調整排名或查看輸入碼 |
 
 ### 逐段選字
@@ -116,6 +120,7 @@ HoHo Type 是 macOS 和 Windows 的輸入法。選好輸入方式和語言後，
 
 | 按鍵 | 操作 |
 | --- | --- |
+| Ctrl + Space（Linux） | 使用 Fcitx 5 的切換鍵。若 Shift 已指派給全域快捷鍵，請參閱 [Linux 設定](linux/README.md#設定) |
 | Win + Space（Windows） | 在已安裝的輸入法之間切換，選用 HoHo Type |
 | 左 Shift、右 Shift | 可分別設定單按切換中英文、連按同一側兩下切換、單按輪換模式或不切換 |
 | Shift + 字母 | 按住 Shift 打首個字母，優先輸入英文。按住 Shift 配合其他鍵不會切換模式 |
@@ -210,7 +215,7 @@ Mac 也可從輸入法選單選擇「繁簡轉換」。輸入框須允許讀取�
 
 <img src="docs/images/homophones.png" width="334" alt="按 Shift + Space 查找「陳」的同音字">
 
-Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Windows Beta 2.1 使用粵語。
+Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Linux 可在 Fcitx 5 的 HoHo Type 設定選擇。Windows Beta 2.1 使用粵語。
 
 ### 碼提示與候選來源
 
@@ -407,7 +412,7 @@ Mac 在「設定 → 語言 → 翻譯候選」可選「跟隨輸入語言」或
 
 ## 快捷短語
 
-在混合輸入模式打 `;date` 或 `;time`，看到候選後按 **Space**，即可插入當天日期或目前時間。兩個版本都內置這兩個快捷碼。
+在混合輸入模式打 `;date` 或 `;time`，看到候選後按 **Space**，即可插入當天日期或目前時間。各版本都內置這兩個快捷碼。
 
 **Mac**　可在「設定 → 個人字典 → 快捷短語」開啟「使用快捷短語」，並建立自己的簡碼。
 
@@ -422,6 +427,8 @@ Mac 在「設定 → 語言 → 翻譯候選」可選「跟隨輸入語言」或
 <img src="docs/images/snippet-result.png" width="334" alt="輸入 ;sig 時，候選窗預覽已填入日期和時間的短語">
 
 ## 設定
+
+**Linux**　在 [Fcitx 5 設定](linux/README.md#設定)選取 HoHo Type 旁的齒輪，可更改字形、標點、語言、候選數量、同音搜尋、碼提示、Shift 動作和選字學習。
 
 **Windows**　用 [PowerShell 指令](#windows)開啟設定視窗。可以選擇輸入方式、主要輸入法、語言、其他候選、英文和日文的連續輸入排序、字形、標點和左右 Shift 的操作。
 
@@ -445,8 +452,8 @@ Mac 在「設定 → 語言 → 翻譯候選」可選「跟隨輸入語言」或
 
 ## 原始碼與建置
 
-- [共用輸入引擎](crates/hoho-core) 處理按鍵、拼句和候選排序。[C 介面](include/hoho.h) 供 Mac 版呼叫引擎。
-- [macOS](mac/README.md) 使用 Swift 和 InputMethodKit。[Windows](windows/README.md) 使用 Rust 和 Text Services Framework。
+- [共用輸入引擎](crates/hoho-core) 處理按鍵、拼句和候選排序。[C 介面](include/hoho.h) 供 Mac 和 Linux 版呼叫引擎。
+- [macOS](mac/README.md) 使用 Swift 和 InputMethodKit。[Windows](windows/README.md) 使用 Rust 和 Text Services Framework。[Linux](linux/README.md) 使用 C++17 和 Fcitx 5。
 - [詞庫建置](data/README.md) 說明如何下載、核對及編譯資料。[輸入規則](docs/TYPING.md) 和[程式架構](docs/ARCHITECTURE.md) 說明輸入碼如何變成候選。
 
 從原始碼試用引擎，需要 Rust 1.91 或以上及 Python 3.11 或以上。下載或複製這個專案後，在根目錄執行以下指令。Windows 如使用 Python Launcher，可把 `python3` 換成 `py -3`。

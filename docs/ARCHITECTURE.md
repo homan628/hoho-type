@@ -7,7 +7,7 @@ Cargo.toml            workspace
 crates/hoho-core/     引擎：字典、讀法、候選、排序、學習、打字狀態
 crates/hoho-dictc/    把 data/tsv 編譯成字典檔
 crates/hoho-cli/      命令列 hoho：查碼、試打、跑劇本、量度
-crates/hoho-ffi/      C 介面，給 Swift、Kotlin 用
+crates/hoho-ffi/      C 介面，給 Swift、C++ 等平台外殼使用
 data/sources.toml     資料清單：每份來源的網址、版本、授權、sha256
 data/scripts/         下載和整理資料的 Python 腳本（只用標準庫）
 data/own/             自己的資料，入 git：英文字的中文、地名、emoji、標點
@@ -16,6 +16,7 @@ data/tsv/             整理好的文字表，不入 git，由腳本產生
 data/dict/            編譯好的字典檔，不入 git
 mac/                  Mac 輸入法（Swift）
 windows/              Windows x64 輸入法（Rust、TSF）
+linux/                Linux 輸入法（C++17、Fcitx 5）
 tests/scripts/        打字劇本
 ```
 
