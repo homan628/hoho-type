@@ -2609,6 +2609,12 @@ impl Session {
         let Some(duration) = event.time_ms.checked_sub(time) else {
             return false;
         };
+        // The press kept the same stretch of text as `keep_tail` leaves.
+        let now = event.before_caret.map(|text| {
+            let mut text = text.to_owned();
+            keep_tail(&mut text);
+            text
+        });
         if key != event.key
             || event.shift
             || event.control
@@ -2616,7 +2622,7 @@ impl Session {
             || event.command
             || event.caps_lock
             || duration > u64::from(engine.settings().shift_tap_ms)
-            || matches!((before.as_deref(), event.before_caret), (Some(a), Some(b)) if a != b)
+            || matches!((before.as_deref(), now.as_deref()), (Some(a), Some(b)) if a != b)
         {
             return false;
         }
@@ -2830,13 +2836,21 @@ impl Session {
                         || event.command
                         || event.caps_lock);
                     if !event.release {
-                        engine.shift_mut().down = alone.then(|| {
-                            (
-                                event.key,
-                                event.time_ms,
-                                event.before_caret.map(str::to_owned),
-                            )
+                        // A tap that waited for this press has just switched
+                        // and may have committed what was being typed. That
+                        // text is before the caret when the key goes up: it
+                        // is not a key the app took.
+                        let before = event.before_caret.map(|text| {
+                            let mut text = text.to_owned();
+                            for _ in 0..effect.delete_before {
+                                text.pop();
+                            }
+                            text.push_str(&effect.commit);
+                            keep_tail(&mut text);
+                            text
                         });
+                        engine.shift_mut().down =
+                            alone.then_some((event.key, event.time_ms, before));
                     } else if Session::shift_gesture(engine, event) && !self.caps {
                         // Shift pressed and let go with nothing in between:
                         // the switch waits for a key the app passes on late.
