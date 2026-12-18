@@ -5225,3 +5225,12 @@ ja2zh	お大事に	=	早日康復	保重
 ja2en	お大事に	=	get well soon
 ja2zh	お先に失礼します	=	我先走了
 ja2en	お先に失礼します	=	I'm heading out
+
+# 食材
+ja2zh	パクチー	+	芫茜	香菜	芫荽
+ja2en	パクチー	+	cilantro	coriander
+zh2ja	芫茜	+	パクチー
+zh2ja	芫荽	+	パクチー
+zh2ja	香菜	+	パクチー
+en2ja	cilantro	+	パクチー
+en2ja	coriander	+	パクチー

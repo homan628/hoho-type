@@ -860,6 +860,16 @@ def build_lexicon(own_chars, name_prior=None):
         if word.startswith("下下") and word[1:] in jp_table:
             jp_table[word] = [((reading[0], *reading), share) for reading, share in jp_table[word[1:]]]
     add_slang_readings(jp_table, slang, "hk")
+    # Alternative input keys are not pronunciations. Do not change tone
+    # lookup or redistribute the frequency of the attested readings.
+    alias_rows = list(read_tsv(own("jyutping-aliases.tsv")))
+    seen_aliases = set()
+    for key, word in alias_rows:
+        if (not re.fullmatch("[a-z]+", key) or key in seen_aliases or word not in jp_table
+                or any(toneless(r) == key for r, _ in jp_table[word])):
+            raise SystemExit(f"jyutping-aliases.tsv：無效或重複的別碼 {key} → {word}")
+        seen_aliases.add(key)
+    n_aliases = write_tsv("jyutping-aliases.tsv", source_header("own"), alias_rows)
     n_jp = write_tsv(
         "jyutping.tsv",
         source_header("rime-cantonese", "hkcancor", "zh-slang", "jieba", "aosp-latinime", "ecdict") + ["# 字詞<Tab>粵拼<Tab>份額（只有一個讀音時不寫）"],
@@ -916,4 +926,5 @@ def build_lexicon(own_chars, name_prior=None):
         source_header("aosp-pinyinime", "unihan", "zh-slang", "jieba", "aosp-latinime", "ecdict") + ["# 字詞<Tab>拼音<Tab>份額（只有一個讀音時不寫）"],
         reading_rows(py_table),
     )
-    return {"freq.tsv": n_freq, "jyutping.tsv": n_jp, "pinyin.tsv": n_py}, stats
+    return {"freq.tsv": n_freq, "jyutping.tsv": n_jp, "jyutping-aliases.tsv": n_aliases,
+            "pinyin.tsv": n_py}, stats
