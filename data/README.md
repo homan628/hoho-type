@@ -100,6 +100,8 @@ Wikidata 是活的資料，重取的內容每次不同：把印出的 sha256 和
 
 ## 香港簡碼和台灣用詞
 
+- `own/jyutping-aliases.tsv` 收錄整詞的粵語輸入別碼，如 `yamsai` 對應「芫茜」。別碼只供輸入，沿用原詞的詞頻，不改變正式讀音的比重或同音搜尋。
+
 - `own/hk-daily.tsv` 為「類別、輸入碼、香港用語、英文原名」四欄。額外別碼以空格分隔。類別 `station` 另補站名，`place` 和 `station` 跟隨地名開關，`brand` 跟隨品牌開關，`term` 為常用英譯中或縮寫。香港用語欄的 `-` 代表只收錄英文原名。
 - `own/zh-tw.tsv` 為「香港用語、台灣用語」兩欄，按最長的詞先轉換。每個輸入碼和來源詞只寫一次。
 - 兩表由 `hoho-core` 在編譯時讀入。編輯後執行 `cargo test -p hoho-core regional` 和 `cargo build --release -p hoho-ffi`，不需要重跑 Wikidata 或重編其他字典。

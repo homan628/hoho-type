@@ -20,7 +20,7 @@
 
 [英譯中底表](own/translations.tsv)沿用速成 Pro 2.1 的香港用詞。部分英文字頭參照 ECDICT，另有增補。保留 [Linwei 的 MIT 授權](own/ECDICT-LICENSE.txt)。
 
-對照 [ECDICT 39cfb96](https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a) 的 `word` 及 `exchange` 欄，10,308 個詞頭有 10,297 個直接吻合，存檔的 13,157 組詞形全部吻合。其餘 11 個拼寫（如 `chatbot`、`onboarding`）獨立列於 [`supplemental_keys`](sources.toml)。核對版本不代表原始匯入版本。建置不讀取 ECDICT 的釋義，也不需要下載整份 CSV。
+對照 [ECDICT 39cfb96](https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a) 的 `word` 及 `exchange` 欄，10,309 個詞頭有 10,298 個直接吻合，存檔的 13,157 組詞形全部吻合。其餘 11 個拼寫（如 `chatbot`、`onboarding`）獨立列於 [`supplemental_keys`](sources.toml)。核對版本不代表原始匯入版本。建置不讀取 ECDICT 的釋義，也不需要下載整份 CSV。
 
 ### 地名及 Emoji
 

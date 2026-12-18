@@ -779,3 +779,29 @@ fn rebuilding_with_a_removed_table_refuses_stale_output() {
     assert_eq!(std::fs::read(out.join("t2s.dict")).unwrap(), original);
     assert!(out.join("postal.dict").is_file());
 }
+
+#[test]
+fn cantonese_aliases_are_independent_of_reading_shares_and_pinyin() {
+    let dir = temp_dir("cantonese-aliases");
+    std::fs::write(dir.join("freq.tsv"), "芫茜\t2\n").unwrap();
+    std::fs::write(dir.join("jyutping.tsv"), "芫茜\tjim4 sai1\t0.5\n").unwrap();
+    std::fs::write(dir.join("pinyin.tsv"), "芫茜\tyuan qian\n").unwrap();
+    let before = entries(&dict(&dir, DictKind::Jyutping), "jimsai");
+    std::fs::write(
+        dir.join("jyutping-aliases.tsv"),
+        "yamsai\t芫茜\njimsai\t芫茜\nbad!\t芫茜\nother\t未知\n",
+    )
+    .unwrap();
+    let jp = dict(&dir, DictKind::Jyutping);
+    assert_eq!(texts(&jp, "yamsai"), ["芫茜"]);
+    assert_eq!(entries(&jp, "jimsai"), before);
+    assert!(texts(&jp, "other").is_empty());
+    assert!(texts(&dict(&dir, DictKind::Pinyin), "yamsai").is_empty());
+    let report = compile(&dir)
+        .unwrap()
+        .tables
+        .into_iter()
+        .find(|t| t.name == "jyutping-aliases.tsv")
+        .unwrap();
+    assert_eq!(report.skipped, 3);
+}

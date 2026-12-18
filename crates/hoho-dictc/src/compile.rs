@@ -366,7 +366,12 @@ fn input_assist_dict(
 
 /// Builds a Jyutping or Pinyin dictionary. The weight of a text under a key
 /// is its frequency times the share of the readings that give that key.
-fn sound_dict(kind: DictKind, table: &mut Table, freq: &Freq) -> Result<Compiled, CompileError> {
+fn sound_dict(
+    kind: DictKind,
+    table: &mut Table,
+    freq: &Freq,
+    aliases: Option<&mut Table>,
+) -> Result<Compiled, CompileError> {
     let mut shares: HashMap<(String, String), f64> = HashMap::new();
     table.each_row(|fields| {
         let (Some(text), Some(reading)) = (fields.first(), fields.get(1)) else {
@@ -388,6 +393,24 @@ fn sound_dict(kind: DictKind, table: &mut Table, freq: &Freq) -> Result<Compiled
         *shares.entry((key, (*text).to_owned())).or_insert(0.0) += share;
         true
     });
+
+    // Informal keyboard spellings are additional lookup keys, not readings.
+    // Never let an alias replace a real reading or dilute its share.
+    if let Some(aliases) = aliases {
+        aliases.each_row(|fields| {
+            let [key, text] = fields else { return false };
+            if !is_letters(key) || key.len() > MAX_KEY_LEN || !freq.of.contains_key(*text) {
+                return false;
+            }
+            let entry = shares.entry(((*key).to_owned(), (*text).to_owned()));
+            if let std::collections::hash_map::Entry::Vacant(slot) = entry {
+                slot.insert(1.0);
+                true
+            } else {
+                false
+            }
+        });
+    }
 
     let mut builder = DictBuilder::new(kind);
     builder.weight_total(FREQ_TOTAL);
@@ -791,10 +814,24 @@ pub(crate) fn compile(dir: &Path) -> Result<Output, CompileError> {
         }
     }
     if jyutping_table.found() {
-        dicts.push(sound_dict(DictKind::Jyutping, &mut jyutping_table, &freq)?);
+        let mut aliases = Table::read(dir, "jyutping-aliases.tsv")?;
+        dicts.push(sound_dict(
+            DictKind::Jyutping,
+            &mut jyutping_table,
+            &freq,
+            Some(&mut aliases),
+        )?);
+        if aliases.found() {
+            optional_reports.push(aliases.report());
+        }
     }
     if pinyin_table.found() {
-        dicts.push(sound_dict(DictKind::Pinyin, &mut pinyin_table, &freq)?);
+        dicts.push(sound_dict(
+            DictKind::Pinyin,
+            &mut pinyin_table,
+            &freq,
+            None,
+        )?);
     }
     let (english, english_builder) = read_english(&mut english_table);
     if english_table.found() {

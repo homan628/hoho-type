@@ -1,0 +1,69 @@
+規則：芫茜的香港輸入別碼、日文和中英文譯詞，保留原有讀音和翻譯開關。
+字典：完整
+設定：primary=quick
+
+【香港輸入別碼優先於不相關拼句】
+打 yamsai
+見到 芫茜
+第1位來源 粵拼
+選單有 cilantro パクチー
+按 空格
+文字 芫茜
+
+【關閉翻譯仍可輸入芫茜，關閉粵拼則停用別碼】
+設定 translation=off
+打 yamsai
+見到 芫茜
+選單沒有 パクチー
+按 Esc
+設定 readings.jyutping=false
+打 yamsai
+選單沒有 芫茜
+
+【原有讀音及常用拼法】
+打 jyunsai
+選單有 芫荽 芫茜
+按 Esc
+打 jinsai
+選單有 芫茜
+按 Esc
+打 jimsai
+選單有 芫茜
+按 Esc
+打 yimsai
+選單有 芫茜
+
+【日語長音和輸入途中可見中文譯詞】
+打 pakuchi-
+見到 パクチー
+選單沒有 パクチーー
+選單有 芫茜 cilantro
+按 Esc
+打 pakuchi
+選單有 パクチー 芫茜
+按 Esc
+打 pakuchii
+見到 パクチー
+選單有 芫茜
+
+【按需查譯列出中文異名】
+設定 translation=manual
+打 pakuchi-
+見到 パクチー
+選單沒有 芫茜
+按 Control+t
+選單有 芫茜 香菜 芫荽 cilantro coriander
+按 Esc
+按 Esc
+打 yamsai
+見到 芫茜
+按 Control+t
+選單有 パクチー コリアンダー
+
+【英文互查】
+上文 我
+打 cilantro
+選單有 芫茜 パクチー
+按 Esc
+打 coriander
+選單有 芫茜 パクチー

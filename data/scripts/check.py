@@ -26,7 +26,7 @@ LOWER = re.compile(r"[a-z]+")
 ENGLISH_WORD = re.compile(r"'?[A-Za-z]+(?:'[A-Za-z]+)*'?")  # 第一欄保留大小寫和撇號（don't、I'm）
 NUMBER = re.compile(r"\d+(\.\d+)?")
 TABLES = [
-    "cangjie.tsv", "jyutping.tsv", "pinyin.tsv", "tones.tsv", "freq.tsv", "english.tsv",
+    "cangjie.tsv", "jyutping.tsv", "jyutping-aliases.tsv", "pinyin.tsv", "tones.tsv", "freq.tsv", "english.tsv",
     "languages.tsv", "postal.tsv", "en2zh.tsv", "emoji.tsv", "t2s.tsv", "t2hk.tsv", "s2t.tsv",
 ]
 
@@ -204,6 +204,8 @@ def main():
     pinyin = reading_table("pinyin.tsv", load("pinyin.tsv"), lexicon.PINYIN, aliases["tw"])
 
     check_tones(jyutping, pinyin)
+    check(load("jyutping-aliases.tsv") == list(read_tsv(own("jyutping-aliases.tsv"))),
+          "粵語輸入別碼與原表不符")
 
     freq_rows = load("freq.tsv")
     count_bad("freq.tsv", freq_rows, lambda r: len(r) == 2, "欄數不是 2")
