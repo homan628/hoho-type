@@ -2,14 +2,14 @@
 
 HoHo Type 是 macOS、Windows 和 [Linux（Fcitx 5）](linux/README.md) 的輸入法。選好輸入方式和語言後，輸入一串字母，候選窗就會列出符合的字詞。可以只用一種輸入方式，也可以在同一句話裏混用多種語言。
 
-| 系統 | Beta 2.2 下載 | 校驗檔 |
+| 系統 | Beta 2.3 下載 | 校驗檔 |
 | --- | --- | --- |
-| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/hoho-type-0.1.0-beta.2.2-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/hoho-type-0.1.0-beta.2.2-macos-arm64.pkg.sha256) |
-| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/hoho-type-0.1.0-beta.2.2-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/hoho-type-0.1.0-beta.2.2-windows-x64.zip.sha256) |
-| Debian 12 · Intel / AMD 64 位元 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/fcitx5-hoho-type_0.1.0.beta.2.2%2Blinux1_amd64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/fcitx5-hoho-type_0.1.0.beta.2.2%2Blinux1_amd64.deb.sha256) |
-| Debian 12 · ARM64 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/fcitx5-hoho-type_0.1.0.beta.2.2%2Blinux1_arm64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.2/fcitx5-hoho-type_0.1.0.beta.2.2%2Blinux1_arm64.deb.sha256) |
+| macOS 13 或以上 · Apple 晶片 | [下載 .pkg](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/hoho-type-0.1.0-beta.2.3-macos-arm64.pkg) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/hoho-type-0.1.0-beta.2.3-macos-arm64.pkg.sha256) |
+| Windows 11 · x64 | [下載 .zip](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/hoho-type-0.1.0-beta.2.3-windows-x64.zip) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/hoho-type-0.1.0-beta.2.3-windows-x64.zip.sha256) |
+| Debian 12 · Intel / AMD 64 位元 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/fcitx5-hoho-type_0.1.0.beta.2.3%2Blinux1_amd64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/fcitx5-hoho-type_0.1.0.beta.2.3%2Blinux1_amd64.deb.sha256) |
+| Debian 12 · ARM64 | [下載 .deb](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/fcitx5-hoho-type_0.1.0.beta.2.3%2Blinux1_arm64.deb) | [SHA-256](https://github.com/homan628/hoho-type/releases/download/v0.1.0-beta.2.3/fcitx5-hoho-type_0.1.0.beta.2.3%2Blinux1_arm64.deb.sha256) |
 
-- **Mac**　Build 6 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
+- **Mac**　Build 7 已用 Developer ID 簽署並通過 Apple 公證，安裝包已附公證票證。
 - **Windows**　安裝包未簽署，尚未在 Windows 實機驗證安裝、輸入及移除。請保留原有鍵盤，在可還原的環境試用。
 - **Linux**　[安裝及設定 Fcitx 5](linux/README.md)。已在 Debian 12 的 X11 環境測試 GTK 3 和 Qt 5，Wayland 尚未實測。
 
@@ -74,7 +74,7 @@ HoHo Type 是 macOS、Windows 和 [Linux（Fcitx 5）](linux/README.md) 的輸�
 
 ### 桌面版本的差異
 
-| 功能 | macOS | Windows Beta 2.2 | Linux（Fcitx 5） |
+| 功能 | macOS | Windows Beta 2.3 | Linux（Fcitx 5） |
 | --- | --- | --- | --- |
 | 選字 | 鍵盤或滑鼠 | 鍵盤 | 鍵盤或滑鼠 |
 | 設定 | 選單列的 HoHo Type → 設定 | 執行 `settings.ps1` | Fcitx 5 設定 → HoHo Type |
@@ -220,7 +220,7 @@ Mac 也可從輸入法選單選擇「繁簡轉換」。輸入框須允許讀取�
 
 <img src="docs/images/homophones.png" width="334" alt="按 Shift + Space 查找「陳」的同音字">
 
-Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Linux 可在 Fcitx 5 的 HoHo Type 設定選擇。Windows Beta 2.2 使用粵語。
+Mac 可在「設定 → 語言 → 同音搜尋」選粵語、普通話或關閉。Linux 可在 Fcitx 5 的 HoHo Type 設定選擇。Windows Beta 2.3 使用粵語。
 
 ### 碼提示與候選來源
 

@@ -7,7 +7,7 @@
 Debian 12 使用 `amd64`（一般 Intel 或 AMD 電腦）或 `arm64` 版本。安裝包已包含詞庫。把相應的 `.deb` 和同名 `.sha256` 放在同一個資料夾，在該資料夾執行以下指令。
 
 ```sh
-pkg="fcitx5-hoho-type_0.1.0.beta.2.2+linux1_$(dpkg --print-architecture).deb"
+pkg="fcitx5-hoho-type_0.1.0.beta.2.3+linux1_$(dpkg --print-architecture).deb"
 sha256sum -c "$pkg.sha256" && sudo apt install "./$pkg" fcitx5-config-qt
 ```
 
