@@ -822,6 +822,16 @@ public enum SelfTest {
                 "smart_alphanumeric": true, "quick_phrases": true, "paired_punctuation": true,
                 "auto_punctuation": true, "learning": true,
             ]), "daily settings accepted")
+            gestures.type("hi")
+            check(gestures.field.marked != nil, "letters are marked before the first tap")
+            for _ in 0..<2 {
+                shiftEdge(true, down: true)
+                shiftEdge(true, down: false)
+            }
+            gestures.pause(350)
+            check(gestures.field.string == "hi" && gestures.field.marked == nil &&
+                  gestures.session.reportedMode == .mixed,
+                  "two quick single taps commit the letters once and return to mixed typing")
             let daily = Typist(engine: engine, mode: InputModes.mixed)
             for left in [false, true] {
                 daily.tapShift(left: left)

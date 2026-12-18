@@ -10,7 +10,7 @@ use crate::kind::Reading;
 use crate::learn::Learning;
 use crate::lexicon::Lexicon;
 use crate::rank::{primary_now, Tuning};
-use crate::session::{Key, Mode};
+use crate::session::{Key, Mode, ShiftContext};
 use crate::settings::{Punctuation, Settings};
 
 /// The file in the user's directory that holds the settings.
@@ -40,8 +40,8 @@ pub(crate) struct ShiftTap {
     /// Side and release time of the first tap. No mode change or timer yet.
     pub(crate) first: Option<(Key, u64)>,
     /// A Shift key went down with no other modifier: which, when, and the
-    /// text before the caret then.
-    pub(crate) down: Option<(Key, u64, Option<String>)>,
+    /// text expected before the caret on release.
+    pub(crate) down: Option<(Key, u64, Option<ShiftContext>)>,
     /// A Shift key was pressed alone and let go. The switch waits a moment
     /// for a key typed with it that the app passes on late.
     pub(crate) pending: Option<PendingTap>,

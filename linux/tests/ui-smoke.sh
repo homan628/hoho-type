@@ -113,6 +113,16 @@ sleep 0.4
 [[ $(fcitx5-remote -n) = hohotype ]]
 check '3|我|' h i space
 
+# The second tap may press Shift before the first tap's timer expires.
+# The first switch commits the letters. The second restores mixed typing.
+check '3||' ctrl+a BackSpace
+check '3||我' h i
+xdotool key --delay 40 Shift_L Shift_L
+sleep 0.4
+[[ $(fcitx5-remote -n) = hohotype ]]
+check '3|hi|我' h i
+check '3|hi我|' space
+
 check '3||' ctrl+a BackSpace
 check '3|神奈川県川崎市中原区丸子通|' semicolon 2 1 1 0 0 0 6 space
 check '3||' ctrl+a BackSpace

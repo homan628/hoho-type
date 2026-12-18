@@ -106,6 +106,33 @@ fn plain_shift_never_changes_mode_when_used_for_a_capital() {
 }
 
 #[test]
+fn plain_shift_rejects_caret_movement_outside_the_last_64_characters() {
+    let mut engine = Engine::new(
+        common::fixture_lexicon(),
+        Learning::in_memory(),
+        Settings::default(),
+    );
+    engine
+        .set_settings_json(r#"{"left_shift":"english"}"#)
+        .unwrap();
+    let mut session = Session::new(&mut engine, Mode::Mixed);
+
+    // TSF can report up to 128 UTF-16 units. The application handled Left
+    // itself, so there is no intervening key event for the engine to see.
+    let before = "a".repeat(70);
+    let after = "a".repeat(69);
+    let mut down = KeyEvent::new(Key::LeftShift, 10, Some(&before));
+    down.shift = true;
+    session.key(&mut engine, &down);
+    let mut up = KeyEvent::new(Key::LeftShift, 60, Some(&after));
+    up.release = true;
+    let answer = session.key(&mut engine, &up);
+    session.wake(&mut engine, 400, Some(&after));
+    assert_eq!(session.mode(&engine), hoho_core::ModeShown::Mixed);
+    assert_eq!(answer.wake_ms, None);
+}
+
+#[test]
 fn paired_closers_are_marked_not_inserted_and_never_duplicated() {
     let mut e = Engine::new(
         common::japanese_lexicon(),

@@ -320,6 +320,37 @@ struct Effect {
     wake_ms: Option<u64>,
 }
 
+/// A client can report more than the 64 characters used for ranking.
+/// Only our own edits can legitimately shift its window during a tap.
+#[derive(Clone, Debug)]
+pub(crate) enum ShiftContext {
+    Unchanged(String),
+    EditedTail(String),
+}
+
+impl ShiftContext {
+    fn after_press(before: &str, effect: &Effect) -> Self {
+        if effect.delete_before == 0 && effect.commit.is_empty() {
+            return Self::Unchanged(before.to_owned());
+        }
+        let mut chars = before.chars();
+        for _ in 0..effect.delete_before {
+            chars.next_back();
+        }
+        let mut tail = context_tail(chars.as_str()).to_owned();
+        tail.push_str(context_tail(&effect.commit));
+        keep_tail(&mut tail);
+        Self::EditedTail(tail)
+    }
+
+    fn matches(&self, now: &str) -> bool {
+        match self {
+            Self::Unchanged(before) => before == now,
+            Self::EditedTail(tail) => tail == context_tail(now),
+        }
+    }
+}
+
 /// What was true of the text before the caret when the input began.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 struct Flags {
@@ -673,13 +704,15 @@ fn no_space_after_english(c: char, chinese_english_space: bool) -> bool {
     no_space_before(c) && !(chinese_english_space && is_chinese_letter(c))
 }
 
+fn context_tail(text: &str) -> &str {
+    text.char_indices()
+        .nth_back(CONTEXT_CHARS - 1)
+        .map_or(text, |(i, _)| &text[i..])
+}
+
 fn keep_tail(text: &mut String) {
-    let count = text.chars().count();
-    if count > CONTEXT_CHARS {
-        let cut = text
-            .char_indices()
-            .nth(count - CONTEXT_CHARS)
-            .map_or(0, |(i, _)| i);
+    let cut = text.len() - context_tail(text).len();
+    if cut > 0 {
         text.drain(..cut);
     }
 }
@@ -2339,11 +2372,7 @@ impl Session {
 
     fn context(&self, before_caret: Option<&str>) -> Option<String> {
         match before_caret {
-            Some(text) => {
-                let mut text = text.to_owned();
-                keep_tail(&mut text);
-                Some(text)
-            }
+            Some(text) => Some(context_tail(text).to_owned()),
             None => self.shadow.clone(),
         }
     }
@@ -2609,12 +2638,6 @@ impl Session {
         let Some(duration) = event.time_ms.checked_sub(time) else {
             return false;
         };
-        // The press kept the same stretch of text as `keep_tail` leaves.
-        let now = event.before_caret.map(|text| {
-            let mut text = text.to_owned();
-            keep_tail(&mut text);
-            text
-        });
         if key != event.key
             || event.shift
             || event.control
@@ -2622,9 +2645,13 @@ impl Session {
             || event.command
             || event.caps_lock
             || duration > u64::from(engine.settings().shift_tap_ms)
-            || matches!((before.as_deref(), now.as_deref()), (Some(a), Some(b)) if a != b)
         {
             return false;
+        }
+        if let (Some(expected), Some(now)) = (before, event.before_caret) {
+            if !expected.matches(now) {
+                return false;
+            }
         }
         if action != ShiftAction::DoubleEnglish {
             return action != ShiftAction::None;
@@ -2840,17 +2867,12 @@ impl Session {
                         // and may have committed what was being typed. That
                         // text is before the caret when the key goes up: it
                         // is not a key the app took.
-                        let before = event.before_caret.map(|text| {
-                            let mut text = text.to_owned();
-                            for _ in 0..effect.delete_before {
-                                text.pop();
-                            }
-                            text.push_str(&effect.commit);
-                            keep_tail(&mut text);
-                            text
+                        engine.shift_mut().down = alone.then(|| {
+                            let before = event
+                                .before_caret
+                                .map(|text| ShiftContext::after_press(text, &effect));
+                            (event.key, event.time_ms, before)
                         });
-                        engine.shift_mut().down =
-                            alone.then_some((event.key, event.time_ms, before));
                     } else if Session::shift_gesture(engine, event) && !self.caps {
                         // Shift pressed and let go with nothing in between:
                         // the switch waits for a key the app passes on late.
@@ -3192,6 +3214,25 @@ impl Session {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn shift_accounts_for_edits_in_unicode_scalars_before_trimming() {
+        let prefix = "字".repeat(63);
+        let before = format!("A{prefix}𠀋");
+        let mut edit = Effect {
+            delete_before: 1,
+            ..Effect::default()
+        };
+        let deleted = ShiftContext::after_press(&before, &edit);
+        assert!(deleted.matches(&format!("A{prefix}")));
+        assert!(!deleted.matches(&before));
+
+        edit.commit = "🌸".into();
+        let replaced = ShiftContext::after_press(&before, &edit);
+        assert!(replaced.matches(&format!("A{prefix}🌸")));
+        assert!(replaced.matches(&format!("{prefix}🌸")));
+        assert!(!replaced.matches(&before));
+    }
 
     #[test]
     fn two_english_words_are_seen() {

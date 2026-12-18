@@ -245,6 +245,29 @@ mod tests {
     }
 
     #[test]
+    fn shift_checks_the_entire_context_supplied_by_tsf() {
+        use hoho_core::{Learning, Lexicon, Mode, ModeShown};
+        let mut engine = Engine::new(Lexicon::new(), Learning::in_memory(), crate::profile(None));
+        let mut session = Session::new(&mut engine, Mode::Mixed);
+        let suffix = "字".repeat(126);
+        let before = format!("𠀋{suffix}");
+        let changed = format!("🌸{suffix}");
+        assert_eq!(before.encode_utf16().count(), 128);
+        for (start, after, mode) in [
+            (10, &changed, ModeShown::Mixed),
+            (200, &before, ModeShown::English),
+        ] {
+            let mut down = KeyEvent::new(Key::LeftShift, start, Some(&before));
+            down.shift = true;
+            assert!(!dispatch(&mut session, &mut engine, &down).handled);
+            let mut up = KeyEvent::new(Key::LeftShift, start + 50, Some(after));
+            up.release = true;
+            assert!(!dispatch(&mut session, &mut engine, &up).handled);
+            assert_eq!(session.mode(&engine), mode);
+        }
+    }
+
+    #[test]
     fn capitals_do_not_switch_back_out_of_direct_english() {
         use hoho_core::{Learning, Lexicon, Mode, ModeShown, Settings};
         let mut engine = Engine::new(Lexicon::new(), Learning::in_memory(), Settings::default());
