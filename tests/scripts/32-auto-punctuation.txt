@@ -72,6 +72,17 @@
 按 .
 文字 shop@香港.
 
+【電郵帳號的第一段是中文輸入碼，句點會確認候選】
+打 hi.ok@example.com
+文字 的。ok@example.com
+沒有輸入碼
+
+【純英文保留相同電郵帳號的句點及字母】
+轉到 英文
+打 hi.ok@example.com
+文字 hi.ok@example.com
+沒有選單
+
 【配對括號和引號可以跨語言】
 上文 你好
 按 (
