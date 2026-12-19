@@ -390,10 +390,11 @@ impl Session {
                         .is_some_and(|s| s.ends_with(&prefix.inserted))
                         && self.typed.bytes().all(|b| b.is_ascii_alphabetic())
                         && prefix.letters.len() + 1 + self.typed.len() <= 64
+                        // An intervening choice in another session owns the
+                        // undo slot. Keep both commits and type the new label
+                        // normally instead of correcting stale input.
+                        && prefix.learned.is_none_or(|id| engine.learning_mut().undo(id))
                     {
-                        if let Some(id) = prefix.learned {
-                            engine.learning_mut().undo(id);
-                        }
                         effect.delete_before = prefix.inserted.chars().count();
                         effect.commit.push_str(&prefix.letters);
                         effect.commit.push('.');

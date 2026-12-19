@@ -22,6 +22,42 @@ fn type_code(engine: &mut Engine, session: &mut Session, code: &str, before: &st
 }
 
 #[test]
+fn a_dotted_address_may_only_retract_its_own_latest_learning() {
+    for interleaved in [false, true] {
+        let mut engine = Engine::new(
+            common::fixture_lexicon(),
+            Learning::in_memory(),
+            Settings {
+                primary: hoho_core::Primary::Fixed(hoho_core::Reading::Quick),
+                auto_punctuation: true,
+                ..Settings::default()
+            },
+        );
+        let mut first = Session::new(&mut engine, Mode::Mixed);
+        let mut second = Session::new(&mut engine, Mode::Mixed);
+        let prefix = type_code(&mut engine, &mut first, "hi.", "");
+        assert_eq!(prefix.commit, "的。");
+        assert_eq!(engine.learning().count("hi", "的"), 1);
+        if interleaved {
+            type_code(&mut engine, &mut second, "of", "");
+            second.key(&mut engine, &KeyEvent::new(Key::Space, 100, Some("")));
+            assert_eq!(engine.learning().count("of", "你"), 1);
+        }
+        let reply = type_code(&mut engine, &mut first, "ok@", &prefix.commit);
+        if interleaved {
+            assert_eq!(reply.delete_before, 0);
+            assert_eq!(reply.commit, "ok@");
+            assert_eq!(engine.learning().count("hi", "的"), 1);
+            assert_eq!(engine.learning().count("of", "你"), 1);
+        } else {
+            assert_eq!(reply.delete_before, 2);
+            assert_eq!(reply.commit, "hi.ok@");
+            assert_eq!(engine.learning().count("hi", "的"), 0);
+        }
+    }
+}
+
+#[test]
 fn the_width_tracks_a_choice_and_only_auto_mode_sets_the_json_flag() {
     let mut engine = engine();
     let mut session = Session::new(&mut engine, Mode::Mixed);

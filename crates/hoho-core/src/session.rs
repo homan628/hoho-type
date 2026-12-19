@@ -521,7 +521,8 @@ struct BeforeHomophones {
 }
 
 /// A short, automatically selected shape code followed by a period might
-/// instead be the first label of an email address. Keep no document text.
+/// instead be the first label of an email address. For this field only,
+/// remember the spelling and our two-character commit, never its surroundings.
 #[derive(Debug)]
 struct DottedPrefix {
     letters: String,
