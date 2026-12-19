@@ -72,6 +72,12 @@
 打 user@example.com
 文字 電郵user@example.com
 
+【混合輸入保留電郵帳號中與中文輸入碼相同的字母】
+設定 primary=quick auto_punctuation=true
+打 hi.ok@example.com
+文字 hi.ok@example.com
+沒有選單
+
 【純英文保留電郵帳號中與中文輸入碼相同的字母】
 轉到 英文
 打 hi.ok@example.com

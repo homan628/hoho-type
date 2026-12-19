@@ -520,9 +520,20 @@ struct BeforeHomophones {
     anchor: String,
 }
 
+/// A short, automatically selected shape code followed by a period might
+/// instead be the first label of an email address. Keep no document text.
+#[derive(Debug)]
+struct DottedPrefix {
+    letters: String,
+    inserted: String,
+    learned: Option<u64>,
+    at: u64,
+}
+
 /// The typing state of one text field.
 #[derive(Debug)]
 pub struct Session {
+    dotted_prefix: Option<DottedPrefix>,
     postal: Option<postal::Postal>,
     pairs: Vec<(char, char)>,
     word_semicolon: bool,
@@ -896,6 +907,7 @@ impl Session {
         engine.tell_entry(mode, false);
         engine.shift_mut().first = None;
         Session {
+            dotted_prefix: None,
             postal: None,
             pairs: Vec::new(),
             word_semicolon: false,
@@ -2197,7 +2209,35 @@ impl Session {
                                 .get(highlighted)
                                 .is_some_and(|item| item.consumed >= self.letters.len());
                             let mark = if whole { mark } else { String::new() };
+                            let dotted = c == '.'
+                                && matches!(mark.as_str(), "。" | ".")
+                                && highlighted == 0
+                                && self.picked.is_empty()
+                                && self.typed.bytes().all(|b| b.is_ascii_alphabetic())
+                                && engine.settings().smart_alphanumeric
+                                && engine.settings().reading_enabled(Reading::English)
+                                && engine.typing().only.is_none()
+                                && event.before_caret.is_some_and(|before| {
+                                    before.is_empty()
+                                        || before.ends_with(char::is_whitespace)
+                                        || before.ends_with([':', '：', '<', '(', '（'])
+                                });
                             self.choose_item(engine, highlighted, &mark, event.time_ms, effect);
+                            if dotted {
+                                if let Some(last) = &self.last {
+                                    if last.inserted.chars().count() == 2
+                                        && last.inserted.starts_with(is_ideograph)
+                                        && last.inserted.ends_with(&mark)
+                                    {
+                                        self.dotted_prefix = Some(DottedPrefix {
+                                            letters: last.restore.typed.clone(),
+                                            inserted: last.inserted.clone(),
+                                            learned: last.id,
+                                            at: event.time_ms,
+                                        });
+                                    }
+                                }
+                            }
                         }
                         if matches!(c, ';' | '；')
                             && engine.settings().quick_phrases
@@ -2794,6 +2834,24 @@ impl Session {
     /// A key press, or the press or release of a modifier key.
     pub fn key(&mut self, engine: &mut Engine, event: &KeyEvent) -> Answer {
         let context = self.context(event.before_caret);
+        // Only uninterrupted ASCII input in the very same field may turn a
+        // recent automatic commit back into its literal spelling. A shadow
+        // alone must never authorize an edit in a host application.
+        if self.dotted_prefix.as_ref().is_some_and(|prefix| {
+            event.before_caret.is_none()
+                || context != self.shadow
+                || event.time_ms.saturating_sub(prefix.at) > 5_000
+                || event.command
+                || event.control
+                || event.option
+                || event.caps_lock
+                || !matches!(
+                    event.key,
+                    Key::LeftShift | Key::RightShift | Key::UnspecifiedShift
+                ) && !matches!(event.key, Key::Character(c) if c.is_ascii_alphabetic() || c == '@')
+        }) {
+            self.dotted_prefix = None;
+        }
         let mut effect = Effect::default();
         self.follow_engine(engine, &mut effect);
         self.check_auto_space(event.before_caret);
@@ -3055,6 +3113,7 @@ impl Session {
         time_ms: u64,
         before_caret: Option<&str>,
     ) -> Answer {
+        self.dotted_prefix = None;
         let context = self.context(before_caret);
         let mut effect = Effect {
             handled: true,
@@ -3138,6 +3197,7 @@ impl Session {
     /// Ends the input: what is shown is committed, or with `as_typed` the
     /// letters as typed.
     fn finish_input(&mut self, engine: &mut Engine, as_typed: bool) -> Answer {
+        self.dotted_prefix = None;
         let mut effect = Effect {
             handled: true,
             ..Effect::default()

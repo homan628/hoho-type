@@ -283,7 +283,7 @@ impl Session {
 
     pub(super) fn alphanumeric_key(
         &mut self,
-        engine: &Engine,
+        engine: &mut Engine,
         event: &KeyEvent,
         context: Option<&str>,
         effect: &mut Effect,
@@ -383,7 +383,24 @@ impl Session {
                 }
                 prefix
             }
-            '@' => raw.clone(),
+            '@' => {
+                if let Some(prefix) = self.dotted_prefix.take() {
+                    if event
+                        .before_caret
+                        .is_some_and(|s| s.ends_with(&prefix.inserted))
+                        && self.typed.bytes().all(|b| b.is_ascii_alphabetic())
+                        && prefix.letters.len() + 1 + self.typed.len() <= 64
+                    {
+                        if let Some(id) = prefix.learned {
+                            engine.learning_mut().undo(id);
+                        }
+                        effect.delete_before = prefix.inserted.chars().count();
+                        effect.commit.push_str(&prefix.letters);
+                        effect.commit.push('.');
+                    }
+                }
+                raw.clone()
+            }
             '+' | '_'
                 if self
                     .menu
@@ -424,7 +441,7 @@ impl Session {
             }
             _ => return false,
         };
-        if self.flags.space || self.flags.after_chinese {
+        if effect.delete_before == 0 && (self.flags.space || self.flags.after_chinese) {
             effect.commit.push(' ');
         }
         effect.commit.push_str(&literal);

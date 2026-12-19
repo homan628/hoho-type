@@ -72,10 +72,61 @@
 按 .
 文字 shop@香港.
 
-【電郵帳號的第一段是中文輸入碼，句點會確認候選】
+【連續輸入電郵時，@ 確認第一段也是字母】
+打 hi.ok@example.com
+文字 hi.ok@example.com
+沒有輸入碼
+
+【一般句點仍即時確認中文候選】
+打 hi.
+文字 的。
+沒有輸入碼
+
+【中文句尾的字要保留】
+上文 這是我
+打 hi.ok@example.com
+文字 這是我的。ok@example.com
+
+【切換模式後不再更改之前輸入的句子】
+打 hi.
+轉到 英文
+轉到 中文
+打 ok@example.com
+文字 的。ok@example.com
+
+【冒號後可連續輸入電郵】
+上文 郵件：
+打 hi.ok@example.com
+文字 郵件：hi.ok@example.com
+
+【空格後可連續輸入電郵】
+上文 To␣
+打 hi.ok@example.com
+文字 To␣hi.ok@example.com
+
+【手動選字後保留中文句號】
+打 hi
+按 空格
+打 .ok@example.com
+文字 的。ok@example.com
+
+【沒有可靠游標上文時不可更改已確認的文字】
+上文 不提供
 打 hi.ok@example.com
 文字 的。ok@example.com
 沒有輸入碼
+
+【過了一段時間便保留原句】
+打 hi.
+過 10000 毫秒
+打 ok@example.com
+文字 的。ok@example.com
+
+【相同句尾前的文字不同，不回頭更改】
+打 hi.
+上文 新的。
+打 ok@example.com
+文字 新的。ok@example.com
 
 【純英文保留相同電郵帳號的句點及字母】
 轉到 英文

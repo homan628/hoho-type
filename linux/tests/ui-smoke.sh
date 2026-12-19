@@ -128,6 +128,12 @@ check '3|神奈川県川崎市中原区丸子通|' semicolon 2 1 1 0 0 0 6 space
 check '3||' ctrl+a BackSpace
 check '3|神奈川県川崎市中原区丸子通|' 2 1 1 0 0 0 6 space
 
+# An email may only replace its own automatic first choice.
+check '3||' ctrl+a BackSpace
+check '3|hi.ok@example.com|' h i period o k Shift_L+2 e x a m p l e period c o m
+check '3||' ctrl+a BackSpace
+check '3|我。ok@example.com|' h i space period o k Shift_L+2 e x a m p l e period c o m
+
 # The same keys must pass through literally in a password field.
 check 'password 3|hi |' Tab h i space
 SESSION
